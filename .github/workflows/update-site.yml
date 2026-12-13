@@ -1,0 +1,45 @@
+name: Update downloads and Quest
+
+# Keeps the site current with no tokens to manage:
+# - data/downloads.json lists the newest release of every public hdslave project
+# - quest/ is a copy of docs/quest from DriftOS main
+# Runs every hour, on any push to main, and from the Actions tab (Run workflow).
+on:
+  schedule:
+    - cron: "17 * * * *"
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sync the Quest manual from DriftOS main
+        run: bash scripts/sync_quest.sh
+
+      - name: Refresh the downloads list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_downloads.py
+
+      - name: Commit changes
+        run: |
+          git add quest data
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update downloads and Quest from latest releases"
+          git push

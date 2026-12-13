@@ -4,40 +4,58 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>hdslave</title>
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  body {
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-    background: #0d1117; color: #e6edf3;
-    min-height: 100vh; display: flex; align-items: center; justify-content: center;
-    padding: 2rem;
-  }
-  main { text-align: center; max-width: 560px; }
-  h1 { font-size: 3rem; letter-spacing: -0.02em; margin-bottom: 0.5rem; }
-  p { color: #8b949e; margin-bottom: 2rem; }
-  .links { display: flex; flex-direction: column; gap: 0.75rem; }
-  a {
-    display: block; padding: 0.9rem 1.25rem;
-    background: #161b22; border: 1px solid #30363d; border-radius: 10px;
-    color: #e6edf3; text-decoration: none; font-size: 1.05rem;
-    transition: border-color 0.15s, transform 0.15s;
-  }
-  a:hover { border-color: #58a6ff; transform: translateY(-1px); }
-  a small { display: block; color: #8b949e; font-size: 0.8rem; margin-top: 0.15rem; }
-  footer { margin-top: 2.5rem; color: #6e7681; font-size: 0.8rem; }
-</style>
+<meta name="description" content="DriftOS for the Pioneer TORAIZ SP-16, plus synths, drum machines and tools by hdslave, with the latest downloads.">
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
+<header class="nav"><div class="nav-inner">
+  <a class="brand" href="/">hdslave</a>
+  <a class="link" aria-current="page" href="/">Home</a>
+  <a class="link" href="/downloads/">Downloads</a>
+  <a class="link" href="/quest/">DriftOS Quest</a>
+  <a class="link" href="https://github.com/hdslave">GitHub</a>
+  <a class="link" href="https://discord.gg/vUWnj4nGCv">Discord</a>
+</div></header>
 <main>
-  <h1>hdslave</h1>
-  <p>Links and apps — this page is a starter, edit it to make it yours.</p>
+  <section class="hero">
+    <h1>hdslave</h1>
+    <p>DriftOS for the Pioneer TORAIZ SP-16, plus synths, drum machines and tools.</p>
+  </section>
+
+  <section class="card feature" aria-labelledby="driftos-title">
+    <div>
+      <h2 id="driftos-title">DriftOS</h2>
+      <p>An open-source sampler and groovebox app for the TORAIZ SP-16. It runs from a USB stick and opens projects made with the stock software.</p>
+      <div id="driftos-latest">
+        <p class="release-line">Get the newest version from the <a href="https://github.com/hdslave/DriftOS/releases">DriftOS releases page</a>.</p>
+      </div>
+      <div class="btns" style="margin-top:.8rem">
+        <a class="btn" href="/quest/">Read the Quest manual</a>
+        <a class="btn" href="/downloads/#driftos">All DriftOS files</a>
+        <a class="btn" href="https://github.com/hdslave/DriftOS">Source on GitHub</a>
+      </div>
+    </div>
+    <a href="/quest/"><img src="/quest/img/driftos-poster.webp" alt="The DriftOS poster: a chrome DriftOS wordmark above a TORAIZ SP-16 with its pads lit violet, blue and lime." width="260"></a>
+  </section>
+
+  <h2>Projects</h2>
+  <p class="lede">The newest release of each project. Pick one to see its files.</p>
+  <div class="grid" id="project-tiles">
+    <a class="card tile" href="/downloads/"><h3>All downloads</h3><p>DriftOS, DriftNet, synths and drum machines.</p></a>
+  </div>
+
+  <h2>Links</h2>
   <div class="links">
     <a href="https://github.com/hdslave">GitHub profile<small>github.com/hdslave</small></a>
     <a href="https://github.com/hdslave/DriftOS">DriftOS<small>Open-source sampler for the SP-16</small></a>
+    <a href="/quest/">DriftOS Quest<small>How DriftOS differs from the stock software</small></a>
     <a href="https://discord.gg/vUWnj4nGCv">Discord<small>MPC Sample, SP-16 &amp; plugins</small></a>
   </div>
-  <footer>Edit this page in the hdslave.github.io repo — changes go live in about a minute.</footer>
 </main>
+<footer><div class="inner">
+  <span>hdslave · <a href="https://github.com/hdslave">github.com/hdslave</a></span>
+  <span>Downloads come from each project's GitHub releases.</span>
+</div></footer>
+<script src="/assets/site.js"></script>
 </body>
 </html>
