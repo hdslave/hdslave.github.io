@@ -1,10 +1,10 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-13T23:50:19Z",
+ "updated_at": "2026-12-13T23:53:06Z",
  "projects": [
   {
    "name": "DriftOS",
-   "description": "DriftOS is an open-source sampler and groovebox for the TORAIZ SP-16 and Linux | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "DriftOS is an open-source sampler and groovebox for the TORAIZ SP-16 and Linux",
    "repo_url": "https://github.com/hdslave/DriftOS",
    "releases_url": "https://github.com/hdslave/DriftOS/releases",
    "release_count": 5,
@@ -147,7 +147,7 @@
   },
   {
    "name": "hdslave-Synths-and-Drum-Machines",
-   "description": "Ten instruments and one stereo effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Interface galleries, downloads and source. | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "Ten instruments and one stereo effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Interface galleries, downloads and source.",
    "repo_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines",
    "releases_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases",
    "release_count": 11,
@@ -249,7 +249,7 @@
   },
   {
    "name": "hdslave-Slink-Synth",
-   "description": "Slink is an acid bass synthesizer and generative TB-3PO sequencer for MPC Sample, DriftOS on SP-16, macOS and Windows. | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "Slink is an acid bass synthesizer and generative TB-3PO sequencer for MPC Sample, DriftOS on SP-16, macOS and Windows.",
    "repo_url": "https://github.com/hdslave/hdslave-Slink-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Slink-Synth/releases",
    "release_count": 26,
@@ -360,7 +360,7 @@
   },
   {
    "name": "hdslave-Cortex-Filter",
-   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen",
    "repo_url": "https://github.com/hdslave/hdslave-Cortex-Filter",
    "releases_url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases",
    "release_count": 9,
@@ -396,7 +396,7 @@
   },
   {
    "name": "hdslave-Anvil-Synth",
-   "description": "hdslave Anvil: an 8-step analog-style percussion synthesizer (DFAM/Edge panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Anvil: an 8-step analog-style percussion synthesizer (DFAM/Edge panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Anvil-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases",
    "release_count": 16,
@@ -461,7 +461,7 @@
   },
   {
    "name": "hdslave-MoonBass-Synth",
-   "description": "hdslave MoonBass: an analog-style kick drum synthesizer (Jomox ModBase 09 Mk I/II and MBase 11 style, every parameter paged out) as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave MoonBass: an analog-style kick drum synthesizer (Jomox ModBase 09 Mk I/II and MBase 11 style, every parameter paged out) as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-MoonBass-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases",
    "release_count": 6,
@@ -491,7 +491,7 @@
   },
   {
    "name": "hdslave-Reverie-Synth",
-   "description": "hdslave Reverie: a pad and chord CLAP synth for the Akai MPC Sample. The pads play jazzy, soulful chord progressions on morphing wavetables with an X/Y Motion path and shimmer reverb. | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Reverie: a pad and chord CLAP synth for the Akai MPC Sample. The pads play jazzy, soulful chord progressions on morphing wavetables with an X/Y Motion path and shimmer reverb.",
    "repo_url": "https://github.com/hdslave/hdslave-Reverie-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases",
    "release_count": 27,
@@ -732,7 +732,7 @@
   },
   {
    "name": "hdslave-Psychic-Synth",
-   "description": "hdslave Psychic: a generative analog-style synthesizer (Labyrinth panel and flow) with two corruptible 8-bit sequencers, as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Psychic: a generative analog-style synthesizer (Labyrinth panel and flow) with two corruptible 8-bit sequencers, as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Psychic-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases",
    "release_count": 4,
@@ -762,7 +762,7 @@
   },
   {
    "name": "hdslave-Mystik-Synth",
-   "description": "hdslave Mystik: a west-coast hand drum (membrane and complex oscillator struck through a modelled vactrol low-pass gate) with a six-mode sequencer, cheap effects and its own screen page, as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Mystik: a west-coast hand drum (membrane and complex oscillator struck through a modelled vactrol low-pass gate) with a six-mode sequencer, cheap effects and its own screen page, as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Mystik-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases",
    "release_count": 5,
@@ -792,7 +792,7 @@
   },
   {
    "name": "hdslave-Machine",
-   "description": "hdslave Machine: a multi-machine synthesizer in the style of Elektron's machines (4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices, a resonator kick) with its own page on the MPC's screen, as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Machine: a multi-machine synthesizer in the style of Elektron's machines (4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices, a resonator kick) with its own page on the MPC's screen, as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Machine",
    "releases_url": "https://github.com/hdslave/hdslave-Machine/releases",
    "release_count": 5,
@@ -845,7 +845,7 @@
   },
   {
    "name": "hdslave-Necronomicon-Synth",
-   "description": "hdslave Necronomicon: a polyrhythmic subharmonic synthesizer (Subharmonicon panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Necronomicon: a polyrhythmic subharmonic synthesizer (Subharmonicon panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Necronomicon-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases",
    "release_count": 5,
@@ -875,7 +875,7 @@
   },
   {
    "name": "hdslaveOS",
-   "description": "A techno OS for the Akai MPC Sample, built on Melodee by Kerem Kili\u00e7 (Ellic Studio): drum machines, acid bass and kick synths with their own screens, a kick-keyed sidechain, and more headroom with bit-identical sound. | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "A techno OS for the Akai MPC Sample, built on Melodee by Kerem Kili\u00e7 (Ellic Studio): drum machines, acid bass and kick synths with their own screens, a kick-keyed sidechain, and more headroom with bit-identical sound.",
    "repo_url": "https://github.com/hdslave/hdslaveOS",
    "releases_url": "https://github.com/hdslave/hdslaveOS/releases",
    "release_count": 16,
@@ -1025,7 +1025,7 @@
   },
   {
    "name": "sp16plugins",
-   "description": "sp16plugins: an app-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit. MIT. | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "sp16plugins: an app-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit. MIT.",
    "repo_url": "https://github.com/hdslave/sp16plugins",
    "releases_url": "https://github.com/hdslave/sp16plugins/releases",
    "release_count": 1,
@@ -1055,7 +1055,7 @@
   },
   {
    "name": "hdslave-Foundry-Drum-Machine",
-   "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor",
    "repo_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine",
    "releases_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases",
    "release_count": 3,
@@ -1085,7 +1085,7 @@
   },
   {
    "name": "hdslave-Nexus-Synth",
-   "description": "hdslave Nexus: Mutable Instruments Plaits' 24 models as a polyphonic CLAP synth (unison, two ADSRs, two LFOs, cycle and random sources, a filter, two modulation matrices, Slide/Tie) with its own screen page, for the Akai MPC Sample running Melodee | hdslave Discord (MPC Sample, SP-16 & plugins): https://discord.gg/vUWnj4nGCv",
+   "description": "hdslave Nexus: Mutable Instruments Plaits' 24 models as a polyphonic CLAP synth (unison, two ADSRs, two LFOs, cycle and random sources, a filter, two modulation matrices, Slide/Tie) with its own screen page, for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Nexus-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases",
    "release_count": 4,
