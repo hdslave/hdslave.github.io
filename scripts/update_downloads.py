@@ -46,6 +46,12 @@ def family(tag):
     return "" if prefix.lower() == "v" else prefix
 
 
+def clean(desc):
+    """Drop the shared ' | hdslave Discord (...): https://...' tail from repo descriptions."""
+    parts = [p for p in desc.split(" | ") if "discord" not in p.lower()]
+    return " | ".join(parts).strip()
+
+
 def slim(rel):
     return {
         "name": rel.get("name") or rel["tag_name"],
@@ -100,7 +106,7 @@ def main():
         ]
         projects.append({
             "name": repo["name"],
-            "description": repo.get("description") or "",
+            "description": clean(repo.get("description") or ""),
             "repo_url": repo["html_url"],
             "releases_url": repo["html_url"] + "/releases",
             "release_count": len(releases),
