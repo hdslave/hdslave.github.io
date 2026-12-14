@@ -9,7 +9,7 @@ The repository holds three sites that share one look and one top bar:
 | hdslave: portfolio of everything | https://hdslave.github.io/ | `index.html` |
 | DriftOS: the TORAIZ SP-16 system | https://hdslave.github.io/DriftOS/ | `DriftOS/index.html` |
 | Drift Quest (DriftOS manual) | https://hdslave.github.io/DriftOS/quest/ | `DriftOS/quest/` (copied from DriftOS, don't edit here) |
-| DriftOS-Sample: the MPC Sample system (repo hdslaveOS) | https://hdslave.github.io/hdslaveOS/ | `hdslaveOS/index.html`, `hdslaveOS/img/` |
+| hdslaveOS: the MPC Sample system | https://hdslave.github.io/hdslaveOS/ | `hdslaveOS/index.html`, `hdslaveOS/img/` |
 | Every download | https://hdslave.github.io/downloads/ | `downloads/index.html` |
 
 Shared files: `assets/rave.css` (look), `assets/fx.js` and `assets/orbit-still.webp`

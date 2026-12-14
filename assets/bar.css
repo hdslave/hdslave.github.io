@@ -1,5 +1,5 @@
 /* The one top bar used on every page of hdslave.github.io: the hdslave portfolio, the DriftOS site
-   (and its Quest), the DriftOS-Sample site, downloads and 404. Each site sets data-site on the bar.
+   (and its Quest), the hdslaveOS site, downloads and 404. Each site sets data-site on the bar.
    Self-contained, so it looks the same whatever stylesheet the page itself uses. */
 .sitebar {
   --sb-text: #e8e8e3; --sb-muted: #a3a39e; --sb-acid: #c5ee22; --sb-ink: #0b0b0c;

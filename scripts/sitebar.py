@@ -7,7 +7,7 @@
 hdslave.github.io holds three sites that share one look:
   /           hdslave's portfolio (plus /downloads/ and the 404 page)
   /DriftOS/   DriftOS for the TORAIZ SP-16, with the Drift Quest at /DriftOS/quest/
-  /hdslaveOS/ DriftOS-Sample for the Akai MPC Sample (the hdslaveOS repo)
+  /hdslaveOS/ hdslaveOS for the Akai MPC Sample
 Each site has its own logo and menu; every menu also links the other two sites.
 
 The bar sits between <!-- sitebar --> and <!-- /sitebar --> in each page. The Quest is copied
@@ -41,7 +41,7 @@ SITES = {
             ("Downloads", "/downloads/", "downloads", None, "Latest"),
         ],
         "chip": ("DriftOS", "/DriftOS/"),
-        "sites": [("DriftOS", "/DriftOS/", "SP-16"), ("DriftOS-Sample", "/hdslaveOS/", "MPC Sample")],
+        "sites": [("DriftOS", "/DriftOS/", "SP-16"), ("hdslaveOS", "/hdslaveOS/", "MPC Sample")],
     },
     "driftos": {
         "root": "/DriftOS/", "logo": "DriftOS", "aria": "DriftOS, home",
@@ -54,10 +54,10 @@ SITES = {
             ("DriftNet", "#driftnet", None, "driftnet", "Mac"),
         ],
         "chip": ("Drift Quest", "/DriftOS/quest/"),
-        "sites": [("hdslave", "/", "Home"), ("DriftOS-Sample", "/hdslaveOS/", "MPC Sample"), ("All downloads", "/downloads/", "Latest")],
+        "sites": [("hdslave", "/", "Home"), ("hdslaveOS", "/hdslaveOS/", "MPC Sample"), ("All downloads", "/downloads/", "Latest")],
     },
     "sample": {
-        "root": "/hdslaveOS/", "logo": "DriftOS-Sample", "aria": "DriftOS-Sample, home",
+        "root": "/hdslaveOS/", "logo": "hdslaveOS", "aria": "hdslaveOS, home",
         "items": [
             ("Overview", "/hdslaveOS/", "home", None, ""),
             ("Features", "#features", None, "features", "Techno"),
@@ -137,7 +137,7 @@ def quest(path):
     html = path.read_text()
     if "<!-- sitebar -->" in html:
         return
-    head = FONTS + '\n<link rel="stylesheet" href="/assets/bar.css?v=3t">\n'
+    head = FONTS + '\n<link rel="stylesheet" href="/assets/bar.css?v=3u">\n'
     if "</head>" not in html or "<body>" not in html:
         print("quest: page layout changed; top bar not added", file=sys.stderr)
         return
@@ -152,7 +152,7 @@ def quest(path):
     html, n = re.subn(r'(<header class="bar">\s*<div class="wrap">)', lambda m: m.group(1) + "\n    " + chip, html, count=1)
     if not n:
         print("quest: chapter bar not found; home chip not added", file=sys.stderr)
-    html = html.replace("</body>", '<script src="/assets/bar.js?v=3t" defer></script>\n</body>', 1)
+    html = html.replace("</body>", '<script src="/assets/bar.js?v=3u" defer></script>\n</body>', 1)
     path.write_text(html)
 
 
