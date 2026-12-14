@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DriftOS-Sample · A techno OS for the Akai MPC Sample</title>
+<meta name="description" content="DriftOS-Sample (hdslaveOS on GitHub) is a techno OS for the Akai MPC Sample, built on Melodee, with eleven hdslave drum machines, synths and effects that draw their own screens. Features, screens, plug-ins and the latest SD card install.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://hdslave.github.io/hdslaveOS/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono&family=Silkscreen&display=swap">
+<link rel="stylesheet" href="/assets/bar.css?v=3s">
+<link rel="stylesheet" href="/assets/rave.css?v=3s">
+<link rel="preload" as="image" href="/assets/orbit-still.webp">
+</head>
+<body>
+<div class="aura" aria-hidden="true"></div>
+
+<!-- sitebar -->
+<header class="sitebar" data-site="sample"><div class="sb-wrap">
+  <a class="sb-logo" href="/hdslaveOS/" aria-label="DriftOS-Sample, home"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.6-1.6 9 0 1.6 1.6 0 9-1.6 1.6-9 0-1.6-1.6Z" fill="#c5ee22"/></svg><span>DriftOS-Sample</span><small class="sb-by">by hdslave</small></a>
+  <nav class="sb-nav" aria-label="DriftOS-Sample"><a href="#features" data-sec="features">Features</a><a href="#screens" data-sec="screens">Screens</a><a href="#plugins" data-sec="plugins">Plug-ins</a><a href="#get" data-sec="get">Get it</a></nav>
+  <div class="sb-ext"><a class="sb-site sb-back" href="/"><span aria-hidden="true">←</span> hdslave</a></div>
+  <a class="sb-quest" href="/hdslaveOS/#get">Get it</a>
+  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="DriftOS-Sample menu"><a href="/hdslaveOS/" aria-current="page">Overview</a><a href="#features" data-sec="features">Features<small>Techno</small></a><a href="#screens" data-sec="screens">Screens<small>Palettes</small></a><a href="#plugins" data-sec="plugins">Plug-ins<small>Eleven</small></a><a href="#get" data-sec="get">Get it<small>SD card</small></a><hr><a href="/">hdslave<small>Home</small></a><a href="/DriftOS/">DriftOS<small>SP-16</small></a><a href="/downloads/">All downloads<small>Latest</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
+</div></header>
+<!-- /sitebar -->
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="copy">
+        <p class="kicker mono"><span>Akai MPC Sample</span><span>Built on Melodee</span><span>AGPL-3.0</span></p>
+        <h1 class="flyer two"><span class="echo" aria-hidden="true"><span class="line">DriftOS-</span><span class="line">Sample</span></span><span class="chrome"><span class="line">DriftOS-</span><span class="line">Sample</span></span></h1>
+        <p class="lede">A <b>techno OS</b> for the Akai MPC Sample: <b>drum machines, acid bass and kick synths</b> with their own screens, on a 16-track groovebox built on Melodee.</p>
+        <div class="actions">
+          <a class="btn acid" href="#get">Get it <span class="arrow">↓</span></a>
+          <a class="btn glassy" href="#plugins">The plug-ins</a>
+        </div>
+      </div>
+      <figure class="orbit">
+        <img class="orbit-still" src="/assets/orbit-still.webp" width="1040" height="1040" alt="" decoding="async">
+        <figcaption class="px"><span>Figure-eight three-body orbit</span><span class="orbit-n">still</span></figcaption>
+      </figure>
+    </div>
+    <nav class="index-strip" aria-label="Sections"><ol>
+      <li><a href="#features"><span class="mono">01</span>Features</a></li>
+      <li><a href="#screens"><span class="mono">02</span>Screens</a></li>
+      <li><a href="#plugins"><span class="mono">03</span>Plug-ins</a></li>
+      <li><a href="#get"><span class="mono">04</span>Get it</a></li>
+    </ol></nav>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div><span>Eleven instruments</span><span>Kick sidechain</span><span>Freeze keeps the tails</span><span>HDSLAVE palette</span><span>MONO palette</span><span>Multi MIDI channel</span><span>41 effects</span><span>Built on Melodee</span><span>Eleven instruments</span><span>Kick sidechain</span><span>Freeze keeps the tails</span><span>HDSLAVE palette</span><span>MONO palette</span><span>Multi MIDI channel</span><span>41 effects</span><span>Built on Melodee</span></div></div>
+
+  <div class="wrap">
+    <section class="sec" data-reveal=":scope > :not(.feats):not(.rows)" id="features">
+      <div class="sec-head"><span class="num">01</span><h2>Features</h2><span class="meta mono">Built for techno</span></div>
+      <p class="lead">DriftOS-Sample runs on the MPC Sample from the microSD card, in place of the stock app. It keeps everything Melodee does and sets it up for making and playing techno. It changes nothing on the MPC itself.</p>
+      <ul class="feats" data-reveal=":scope > li">
+          <li><span class="mono">Eleven instruments</span><h4>Its own instruments and effects</h4><p>The Complete SD Card Install comes with eleven hdslave plug-ins, each drawing its own hardware-style page on the MPC's screen.</p></li>
+          <li><span class="mono">Sidechain</span><h4>The kick drives the sidechain</h4><p>The master compressor's <b>Sidechain</b> can listen to a plug-in's second output. Foundry's SC Key bus carries its kick alone, so the mix ducks to the kick.</p></li>
+          <li><span class="mono">Timing</span><h4>Plug-in sequencers stay in time</h4><p>A plug-in with its own sequencer is woken when the transport starts or stops, told when a song loops, and keeps its place while it sleeps.</p></li>
+          <li><span class="mono">Engine</span><h4>Headroom for stacked synths</h4><p>Idle and background work is gone from the engine and the screen, and the audio stays bit-identical to Melodee's.</p></li>
+          <li><span class="mono">Projects</span><h4>Old projects find their files</h4><p>A project whose samples or plug-ins have moved finds them and plays, instead of playing silent. What it can't find, it offers to search for.</p></li>
+          <li><span class="mono">Freeze</span><h4>Freeze keeps the tails</h4><p>A printed track keeps its delay repeats, reverb tails and kit pad sends. Deep Freeze unloads the plug-ins too.</p></li>
+          <li><span class="mono">Step Edit</span><h4>Long patterns, quickly</h4><p>On Step Edit, <kbd>SHIFT</kbd> + encoder moves the caret a bar at a time, on the same step of the bar.</p></li>
+          <li><span class="mono">Presets</span><h4>Your own synth presets</h4><p><kbd>SHIFT</kbd> + <kbd>SAMPLE SELECT</kbd> saves a plug-in synth's sound as a user preset to load in any project.</p></li>
+          <li><span class="mono">MIDI</span><h4>One channel per pad</h4><p>Set a MIDI track's CHANNEL to Multi and each pad plays on its own channel, with a step lane per pad, for an external drum machine or a modular rig.</p></li>
+          <li><span class="mono">Screen</span><h4>A screen for a dark room</h4><p>Two palettes: HDSLAVE, a purple flare on black, and MONO, high-contrast black and white. Kit pads light as vividly as the screen shows them.</p></li>
+          <li><span class="mono">Boot</span><h4>Its own boot film</h4><p>The hdslave intro plays in place of the default splash before the interface fades in.</p></li>
+          <li><span class="mono">Melodee</span><h4>Everything Melodee does</h4><p>16 tracks, kits, sampling, plug-ins, sequencing, Song, the looper and 41 effects.</p></li>
+      </ul>
+    </section>
+
+    <section class="sec" data-reveal=":scope > :not(.gallery)" id="screens">
+      <div class="sec-head"><span class="num">02</span><h2>Screens</h2><span class="meta mono">Two palettes, one mixer</span></div>
+      <div class="gallery three" data-reveal=":scope > .screen">
+        <figure class="screen r-4x3"><div class="well"><img src="/hdslaveOS/img/palette.webp" srcset="/hdslaveOS/img/palette-720.webp 720w, /hdslaveOS/img/palette.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="The HDSLAVE palette on the Palette, Mixer, Step Edit and Deep Freeze screens." width="1280" height="960" loading="lazy" decoding="async"></div><figcaption><b>HDSLAVE palette</b><span>Four screens</span></figcaption></figure>
+        <figure class="screen r-4x3"><div class="well"><img src="/hdslaveOS/img/mixer.webp" srcset="/hdslaveOS/img/mixer-720.webp 720w, /hdslaveOS/img/mixer.webp 1280w" sizes="(max-width: 760px) 92vw, 30vw" alt="Four views of the mixer: submix sends, insert effects, channel EQ and compression." width="1280" height="960" loading="lazy" decoding="async"></div><figcaption><b>Mixer</b><span>Sends, inserts, EQ</span></figcaption></figure>
+        <figure class="screen r-4x3"><div class="well"><img src="/hdslaveOS/img/mono.webp" srcset="/hdslaveOS/img/mono-720.webp 720w, /hdslaveOS/img/mono.webp 1600w" sizes="(max-width: 760px) 92vw, 30vw" alt="The MONO black-and-white palette across 16 screens, including the mixer." width="1600" height="1200" loading="lazy" decoding="async"></div><figcaption><b>MONO palette</b><span>16 screens</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="plugins">
+      <div class="sec-head"><span class="num">03</span><h2>Plug-ins</h2><span class="meta mono">Eleven CLAP plug-ins for the MPC Sample</span></div>
+      <p class="lead">Eleven hdslave plug-ins come with the Complete SD Card Install, or on their own in the 11-plug-in collection. Each draws its own interface on the MPC Sample's screen.</p>
+      <div class="group" data-reveal=":scope > .plugs > .plug">
+        <div class="plugs">
+        <a class="plug" href="https://github.com/hdslave/hdslave-Foundry-Drum-Machine">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/foundry.webp" alt="Foundry's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">01</span><span class="ver" data-latest="hdslave-Foundry-Drum-Machine"></span></div>
+          <h4>Foundry</h4>
+          <p>A 16-voice 808/909/606-style drum machine with kick side chain, reverb, delay and a bus compressor. Its SC Key bus carries the kick alone.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-MoonBass-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/moonbass.webp" alt="MoonBass's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">02</span><span class="ver" data-latest="hdslave-MoonBass-Synth"></span></div>
+          <h4>MoonBass</h4>
+          <p>An analog-style kick drum synthesizer in the ModBase 09 and MBase 11 style, with every parameter paged out.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Slink-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/slink.webp" alt="Slink's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">03</span><span class="ver" data-latest="hdslave-Slink-Synth"></span></div>
+          <h4>Slink</h4>
+          <p>A 303-style acid bass with a generative TB-3PO sequencer.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16</span><span>Mac</span><span>Windows</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Reverie-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/reverie.webp" alt="Reverie's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">04</span><span class="ver" data-latest="hdslave-Reverie-Synth"></span></div>
+          <h4>Reverie</h4>
+          <p>A pad and chord synth. The pads play jazzy, soulful chord progressions on morphing wavetables.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16</span><span>Mac</span><span>Windows</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Anvil-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/anvil.webp" alt="Anvil's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">05</span><span class="ver" data-latest="hdslave-Anvil-Synth"></span></div>
+          <h4>Anvil</h4>
+          <p>An 8-step analog-style percussion synthesizer with a DFAM/Edge panel and flow.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Mystik-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/mystik.webp" alt="Mystik's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">06</span><span class="ver" data-latest="hdslave-Mystik-Synth"></span></div>
+          <h4>Mystik</h4>
+          <p>A west-coast hand drum struck through a modelled vactrol low-pass gate, with a six-mode sequencer.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Machine">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/machine.webp" alt="Machine's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">07</span><span class="ver" data-latest="hdslave-Machine"></span></div>
+          <h4>Machine</h4>
+          <p>A multi-machine synth in the style of Elektron's machines: 4-op FM, drum machines and an eight-slot KIT.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Psychic-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/psychic.webp" alt="Psychic's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">08</span><span class="ver" data-latest="hdslave-Psychic-Synth"></span></div>
+          <h4>Psychic</h4>
+          <p>A generative analog-style synthesizer with a Labyrinth panel and flow and two corruptible 8-bit sequencers.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Necronomicon-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/necronomicon.webp" alt="Necronomicon's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">09</span><span class="ver" data-latest="hdslave-Necronomicon-Synth"></span></div>
+          <h4>Necronomicon</h4>
+          <p>A polyrhythmic subharmonic synthesizer with a Subharmonicon panel and flow.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Nexus-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/nexus.webp" alt="Nexus's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">10</span><span class="ver" data-latest="hdslave-Nexus-Synth"></span></div>
+          <h4>Nexus</h4>
+          <p>Mutable Instruments Plaits' 24 models as a polyphonic synth, with two ADSRs, two LFOs, a filter and two modulation matrices.</p>
+          <div class="tags"><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Cortex-Filter">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/cortex-filter.webp" alt="Cortex Filter's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">11</span><span class="ver" data-latest="hdslave-Cortex-Filter"></span></div>
+          <h4>Cortex Filter</h4>
+          <p>A stereo 3D morphing filter effect, with a 3D cube and response readout on the MPC's screen.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        </div>
+      </div>
+      <a class="rack-link glass" href="https://github.com/hdslave/hdslave-Synths-and-Drum-Machines">
+        <div><strong>The whole collection <span class="ver" data-latest="hdslave-Synths-and-Drum-Machines"></span></strong><p>All eleven MPC Sample plug-ins in one download, with desktop builds for macOS and Windows, interface galleries and source.</p></div>
+        <span class="mono">Open →</span>
+      </a>
+    </section>
+
+    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="get">
+      <div class="sec-head"><span class="num">04</span><h2>Get it</h2><span class="meta mono">Released on GitHub as hdslaveOS</span></div>
+      <div class="cols">
+        <div class="prose">
+          <h3>Install on the card</h3>
+          <ol class="steps">
+            <li><span><b>Back up the card</b>, then extract the ZIP on your computer. With the complete installer, open <code>START-HERE.txt</code> and use the files inside <code>SD-Card/</code>.</span></li>
+            <li><span>On a direct-boot card, back up the existing <code>autorun/</code> and <code>autorun.sh</code> and replace both with the copies from the ZIP. On a SampleBoot card, keep its launcher and follow the SampleBoot steps in the quickstart.</span></li>
+            <li><span>If you downloaded the plug-ins on their own, copy them into <code>Melodee/Plugins/hdslave/</code> and keep the supplied filenames, so saved projects find them.</span></li>
+            <li><span>Start the MPC with the card inserted. On firmware 1.4, choose <b>Yes</b> at the autorun prompt.</span></li>
+          </ol>
+          <p style="margin-top:1rem">To go back to the stock app, choose <b>MPC APP</b> on the Exit screen, or remove the <code>autorun</code> folder from the card.</p>
+          <div class="actions">
+            <a class="btn glassy" href="https://github.com/hdslave/hdslaveOS/blob/main/docs/QUICKSTART.md">Quickstart</a>
+            <a class="btn glassy" href="https://github.com/hdslave/hdslaveOS/blob/main/docs/GUIDE.md">User guide</a>
+          </div>
+        </div>
+        <div class="stack">
+          <div class="glass dl">
+            <h3>Latest release <span class="ver" data-latest="hdslaveOS"></span></h3>
+            <p class="release-line" data-release="hdslaveOS">Get the newest version from the <a href="https://github.com/hdslave/hdslaveOS/releases/latest">releases page</a>.</p>
+            <div class="dl-btns">
+              <a class="primary" href="https://github.com/hdslave/hdslaveOS/releases/latest">Complete SD Card Install <small>OS and all eleven plug-ins</small></a>
+              <a href="https://github.com/hdslave/hdslaveOS/releases/latest">OS-only ZIP <small>Update an existing install</small></a>
+              <a href="https://github.com/hdslave/hdslaveOS/releases/latest">11-plug-in collection <small>The plug-ins on their own</small></a>
+            </div>
+            <p class="note">Each button opens the latest release on GitHub. The ZIPs are unsigned and installed by hand. Back up Melodee/Projects before you update.</p>
+          </div>
+          <div class="glass dl">
+            <h3>You need</h3>
+            <ul class="req">
+              <li>An <b>Akai MPC Sample</b> on firmware 1.3.0.12, 1.4.0.7 or 1.4.0.8. On other firmware the stock app keeps running.</li>
+              <li>On firmware 1.4, <b>Developer Mode</b> on, on the DEV ENHANCEMENTS (BETA) page of the stock app's Settings.</li>
+              <li>A <b>microSD card</b>.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <p class="credit">DriftOS-Sample is a work in progress, built on <a href="https://github.com/keremimo/melodee-sample">Melodee</a> by Kerem Kiliç (Ellic Studio), currently Melodee v0.11.0. Melodee and DriftOS-Sample are licensed under AGPL-3.0-only. The hdslave plug-ins have their own <a href="https://github.com/hdslave/hdslaveOS/blob/main/LICENSE-hdslave-plugins.txt">plug-in license</a>.</p>
+    </section>
+
+    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="links">
+      <div class="sec-head"><span class="num">05</span><h2>Links</h2><span class="meta mono">Source, help and the rest</span></div>
+      <ul class="rows" data-reveal>
+        <li><a href="https://github.com/hdslave/hdslaveOS"><span class="name">Source</span><span class="desc">hdslaveOS on GitHub, with the README, release notes and issues.</span><span class="mono">→</span></a></li>
+        <li><a href="https://discord.gg/vUWnj4nGCv"><span class="name">Discord</span><span class="desc">Questions and bug reports on hdslave's Discord server.</span><span class="mono">→</span></a></li>
+        <li><a href="/DriftOS/"><span class="name">DriftOS</span><span class="desc">The sister project for the Pioneer DJ TORAIZ SP-16.</span><span class="mono">→</span></a></li>
+        <li><a href="/"><span class="name">hdslave</span><span class="desc">Everything else hdslave makes.</span><span class="mono">→</span></a></li>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer class="end"><div class="wrap">
+  <span class="mono">DriftOS-Sample · by hdslave · built on Melodee</span>
+  <nav>
+    <a href="#get">Get it</a>
+    <a href="/downloads/#hdslaveos">Downloads</a>
+    <a href="/">hdslave</a>
+    <a href="https://github.com/hdslave/hdslaveOS">GitHub</a>
+    <a href="https://discord.gg/vUWnj4nGCv">Discord</a>
+  </nav>
+</div></footer>
+
+<script src="/assets/site.js?v=3s" defer></script>
+<script src="/assets/bar.js?v=3s" defer></script>
+<script src="/assets/fx.js" defer></script>
+</body>
+</html>

@@ -188,6 +188,15 @@
       var p = by[n.getAttribute("data-latest")];
       if (p && p.latest) n.textContent = p.latest.tag;
     });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-release]"), function (n) {
+      var p = by[n.getAttribute("data-release")];
+      if (!p || !p.latest) return;
+      var rel = p.latest;
+      n.textContent = "";
+      n.appendChild(document.createTextNode("Latest: "));
+      n.appendChild(el("a", { href: rel.url, text: show(rel.name) }));
+      n.appendChild(document.createTextNode(" · " + date(rel.published_at) + (rel.prerelease ? " (pre-release)" : "")));
+    });
     Array.prototype.forEach.call(document.querySelectorAll("a[data-asset][data-match]"), function (a) {
       var p = by[a.getAttribute("data-asset")], re;
       try { re = new RegExp(a.getAttribute("data-match"), "i"); } catch (e) { return; }
@@ -201,7 +210,7 @@
     downloads: document.getElementById("downloads"),
     tiles: document.getElementById("project-tiles"),
     driftos: document.getElementById("driftos-latest"),
-    live: document.querySelector("[data-latest], a[data-asset]")
+    live: document.querySelector("[data-latest], [data-release], a[data-asset]")
   };
   if (!targets.downloads && !targets.tiles && !targets.driftos && !targets.live) return;
   load().then(function (data) {
