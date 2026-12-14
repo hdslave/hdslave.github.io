@@ -297,10 +297,8 @@ body { background: transparent; }
 .chapters a:hover { color: var(--acid); }
 .sec-head h2 { overflow-wrap: anywhere; }
 
-/* ---------- three sites: hub (/), DriftOS (/DriftOS/), DriftOS-Sample (/hdslaveOS/) ---------- */
-.flyer.two { font-size: clamp(2.3rem, 8.4vw, 6rem); }
-.flyer.two .line { display: block; white-space: nowrap; }
-.flyer.two .chrome { display: block; }
+/* ---------- three sites: hub (/), DriftOS (/DriftOS/), hdslaveOS (/hdslaveOS/) ---------- */
+.flyer.wide { font-size: clamp(2.4rem, 9.4vw, 6.2rem); white-space: nowrap; }
 .index-strip.n5 ol { --n: 5; }
 @media (max-width: 860px) {
   .index-strip.n5 ol { --n: 2; }

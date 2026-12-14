@@ -29,10 +29,8 @@
     return new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
   }
   function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
-  // Names shown on the site where they differ from the GitHub repo or release name.
-  // The repos keep their names, so links and anchors still use the original.
-  // hdslaveOS-SP16 is DriftOS's older name and stays as it is.
-  function show(text) { return (text || "").replace(/\bhdslaveOS\b(?!-SP16)/g, "DriftOS-Sample"); }
+  // Names are shown as the repos and releases give them.
+  function show(text) { return text || ""; }
   function platform(name) {
     if (/stick.*\.zip$/i.test(name)) return "USB stick ZIP";
     if (/mac|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac";
