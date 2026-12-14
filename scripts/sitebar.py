@@ -137,7 +137,7 @@ def quest(path):
     html = path.read_text()
     if "<!-- sitebar -->" in html:
         return
-    head = FONTS + '\n<link rel="stylesheet" href="/assets/bar.css?v=3s">\n'
+    head = FONTS + '\n<link rel="stylesheet" href="/assets/bar.css?v=3t">\n'
     if "</head>" not in html or "<body>" not in html:
         print("quest: page layout changed; top bar not added", file=sys.stderr)
         return
@@ -152,7 +152,7 @@ def quest(path):
     html, n = re.subn(r'(<header class="bar">\s*<div class="wrap">)', lambda m: m.group(1) + "\n    " + chip, html, count=1)
     if not n:
         print("quest: chapter bar not found; home chip not added", file=sys.stderr)
-    html = html.replace("</body>", '<script src="/assets/bar.js?v=3s" defer></script>\n</body>', 1)
+    html = html.replace("</body>", '<script src="/assets/bar.js?v=3t" defer></script>\n</body>', 1)
     path.write_text(html)
 
 

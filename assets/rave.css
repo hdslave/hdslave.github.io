@@ -300,6 +300,7 @@ body { background: transparent; }
 /* ---------- three sites: hub (/), DriftOS (/DriftOS/), DriftOS-Sample (/hdslaveOS/) ---------- */
 .flyer.two { font-size: clamp(2.3rem, 8.4vw, 6rem); }
 .flyer.two .line { display: block; white-space: nowrap; }
+.flyer.two .chrome { display: block; }
 .index-strip.n5 ol { --n: 5; }
 @media (max-width: 860px) {
   .index-strip.n5 ol { --n: 2; }
