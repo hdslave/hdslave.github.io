@@ -9,6 +9,7 @@
 (function () {
   "use strict";
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var st = window.fxStatus = { bg: "pending", orbit: "pending" };
   var small = (window.matchMedia && matchMedia("(max-width: 640px)").matches) || (navigator.hardwareConcurrency || 8) <= 4;
 
   function ctx(canvas) {
@@ -67,9 +68,10 @@
     if (!host) return;
     var cv = document.createElement("canvas");
     var gl = ctx(cv);
-    if (!gl) return;
+    if (!gl) { st.bg = "no webgl"; return; }
     var prog, buf;
-    try { prog = program(gl, QUAD_VS, BG_FS); buf = quad(gl); } catch (e) { return; }
+    try { prog = program(gl, QUAD_VS, BG_FS); buf = quad(gl); } catch (e) { st.bg = "shader: " + e.message; return; }
+    st.bg = "running";
     host.appendChild(cv);
     var scale = small ? 0.4 : 0.5, fps = small ? 24 : 30, w = 0, h = 0, t0 = performance.now(), last = 0, raf = 0, slow = 0;
     function size(force) {
@@ -124,13 +126,14 @@
     var fig = document.querySelector(".orbit");
     if (!fig) return;
     var cap = fig.querySelector(".orbit-n");
-    if (reduce) { if (cap) cap.textContent = "still"; return; }
+    if (reduce) { st.orbit = "reduced motion"; if (cap) cap.textContent = "still"; return; }
     var cv = document.createElement("canvas");
     cv.setAttribute("aria-hidden", "true");
     var gl = ctx(cv);
-    if (!gl) return;
+    if (!gl) { st.orbit = "no webgl"; return; }
     var fb, pt, out, qb;
-    try { fb = program(gl, QUAD_VS, FB_FS); pt = program(gl, PT_VS, PT_FS, "p"); out = program(gl, QUAD_VS, OUT_FS); qb = quad(gl); } catch (e) { return; }
+    try { fb = program(gl, QUAD_VS, FB_FS); pt = program(gl, PT_VS, PT_FS, "p"); out = program(gl, QUAD_VS, OUT_FS); qb = quad(gl); } catch (e) { st.orbit = "shader: " + e.message; return; }
+    st.orbit = "running";
     fig.appendChild(cv);
 
     /* --- physics: G = 1, three unit masses, softened test particles --- */
@@ -298,6 +301,9 @@
     cv.addEventListener("webglcontextlost", function (e) { e.preventDefault(); visible = false; run(); fig.classList.remove("live"); if (cap) cap.textContent = "still"; });
   }
 
-  function start() { try { background(); } catch (e) {} try { orbit(); } catch (e) {} }
+  function start() {
+    try { background(); } catch (e) { st.bg = "error: " + e.message; }
+    try { orbit(); } catch (e) { st.orbit = "error: " + e.message; }
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
