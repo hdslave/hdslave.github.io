@@ -3,26 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DriftOS · DriftNet and plug-ins by hdslave</title>
-<meta name="description" content="DriftOS for the Pioneer TORAIZ SP-16, DriftNet for recording it on a Mac, and hdslave's CLAP synths and drum machines. Read the DriftOS Quest and get the latest downloads.">
+<title>hdslave · Creator, now developer</title>
+<meta name="description" content="hdslave: creator, now developer. DriftOS for the Pioneer DJ TORAIZ SP-16, DriftOS-Sample for the Akai MPC Sample, twelve CLAP synths, drum machines and effects, DriftNet and more.">
 <meta name="theme-color" content="#0b0b0c">
+<link rel="canonical" href="https://hdslave.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono&family=Silkscreen&display=swap">
-<link rel="stylesheet" href="/assets/bar.css">
-<link rel="stylesheet" href="/assets/rave.css?v=dn2">
+<link rel="stylesheet" href="/assets/bar.css?v=3s">
+<link rel="stylesheet" href="/assets/rave.css?v=3s">
 <link rel="preload" as="image" href="/assets/orbit-still.webp">
 </head>
 <body>
 <div class="aura" aria-hidden="true"></div>
 
 <!-- sitebar -->
-<header class="sitebar"><div class="sb-wrap">
-  <a class="sb-logo" href="/" aria-label="hdslave, home"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.6-1.6 9 0 1.6 1.6 0 9-1.6 1.6-9 0-1.6-1.6Z" fill="#c5ee22"/></svg>hdslave</a>
-  <nav class="sb-nav" aria-label="Site"><a href="/" aria-current="page">Home</a><a href="/quest/">Drift Quest</a><a href="#driftos" data-sec="driftos">DriftOS</a><a href="#driftnet" data-sec="driftnet">DriftNet</a><a href="#plugins" data-sec="plugins">Plug-ins</a><a href="/downloads/">Downloads</a></nav>
-  <div class="sb-ext"><a href="https://github.com/hdslave">GitHub <span aria-hidden="true">↗</span></a><a href="https://discord.gg/vUWnj4nGCv">Discord <span aria-hidden="true">↗</span></a></div>
-  <a class="sb-quest" href="/quest/">Drift Quest</a>
-  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="Site menu"><a href="/" aria-current="page">Home</a><a href="/quest/">Drift Quest<small>Manual</small></a><a href="#driftos" data-sec="driftos">DriftOS<small>SP-16</small></a><a href="#driftnet" data-sec="driftnet">DriftNet<small>Mac</small></a><a href="#plugins" data-sec="plugins">Plug-ins<small>CLAP</small></a><a href="/downloads/">Downloads<small>Latest</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
+<header class="sitebar" data-site="hub"><div class="sb-wrap">
+  <a class="sb-logo" href="/" aria-label="hdslave, home"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.6-1.6 9 0 1.6 1.6 0 9-1.6 1.6-9 0-1.6-1.6Z" fill="#c5ee22"/></svg><span>hdslave</span></a>
+  <nav class="sb-nav" aria-label="hdslave"><a href="#systems" data-sec="systems">Systems</a><a href="#instruments" data-sec="instruments">Instruments</a><a href="#tools" data-sec="tools">Apps and tools</a><a href="/downloads/">Downloads</a></nav>
+  <div class="sb-ext"><a class="sb-site" href="/DriftOS/">DriftOS</a><a class="sb-site" href="/hdslaveOS/">DriftOS-Sample</a><a href="https://github.com/hdslave">GitHub <span aria-hidden="true">↗</span></a><a href="https://discord.gg/vUWnj4nGCv">Discord <span aria-hidden="true">↗</span></a></div>
+  <a class="sb-quest" href="/DriftOS/">DriftOS</a>
+  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="hdslave menu"><a href="/" aria-current="page">Home</a><a href="#systems" data-sec="systems">Systems<small>OS</small></a><a href="#instruments" data-sec="instruments">Instruments<small>CLAP</small></a><a href="#tools" data-sec="tools">Apps and tools<small>More</small></a><a href="/downloads/">Downloads<small>Latest</small></a><hr><a href="/DriftOS/">DriftOS<small>SP-16</small></a><a href="/hdslaveOS/">DriftOS-Sample<small>MPC Sample</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
 </div></header>
 <!-- /sitebar -->
 
@@ -30,11 +31,12 @@
   <section class="hero">
     <div class="wrap">
       <div class="copy">
-        <p class="kicker mono"><span>TORAIZ SP-16</span><span>MPC Sample</span><span>Mac</span><span>Windows</span></p>
-        <h1 class="flyer"><span class="echo" aria-hidden="true">DriftOS</span><span class="chrome">DriftOS</span></h1>
-        <p class="lede">An open-source <b>sampler and groovebox</b> for the Pioneer DJ TORAIZ SP-16, with DriftNet, a Mac app that <b>records all 16 of its tracks</b>, and a rack of <b>CLAP synths and drum machines</b>.</p>
+        <p class="kicker mono"><span>Creator</span><span>Developer</span><span>SP-16</span><span>MPC Sample</span></p>
+        <h1 class="flyer"><span class="echo" data-t="hdslave" aria-hidden="true">hdslave</span><span class="chrome">hdslave</span></h1>
+        <p class="lede">Creator, now developer. hdslave builds <b>operating systems</b>, <b>instruments</b> and <b>tools</b> for two grooveboxes, the Pioneer DJ TORAIZ SP-16 and the Akai MPC Sample, and shares them on GitHub.</p>
         <div class="actions">
-          <a class="btn acid" href="/quest/">Enter the Drift Quest <span class="arrow">→</span></a>
+          <a class="btn acid" href="/DriftOS/">DriftOS <span class="arrow">→</span></a>
+          <a class="btn acid" href="/hdslaveOS/">DriftOS-Sample <span class="arrow">→</span></a>
           <a class="btn glassy" href="/downloads/">Downloads</a>
         </div>
       </div>
@@ -44,163 +46,101 @@
       </figure>
     </div>
     <nav class="index-strip" aria-label="Sections"><ol>
-      <li><a href="#quest"><span class="mono">01</span>Drift Quest</a></li>
-      <li><a href="#driftos"><span class="mono">02</span>DriftOS</a></li>
-      <li><a href="#driftnet"><span class="mono">03</span>DriftNet</a></li>
-      <li><a href="#plugins"><span class="mono">04</span>Plug-ins</a></li>
+      <li><a href="#systems"><span class="mono">01</span>Systems</a></li>
+      <li><a href="#instruments"><span class="mono">02</span>Instruments</a></li>
+      <li><a href="#tools"><span class="mono">03</span>Apps and tools</a></li>
+      <li><a href="#more"><span class="mono">04</span>Elsewhere</a></li>
     </ol></nav>
   </section>
 
-  <div class="ticker" aria-hidden="true"><div><span>128 steps</span><span>CLAP + LV2</span><span>Ableton Link</span><span>Six inserts a track</span><span>Four themes</span><span>16 tracks over Ethernet</span><span>Open source</span><span>Slink</span><span>Reverie</span><span>Anvil</span><span>Kerf</span><span>Machine</span><span>Cortex Filter</span><span>128 steps</span><span>CLAP + LV2</span><span>Ableton Link</span><span>Six inserts a track</span><span>Four themes</span><span>16 tracks over Ethernet</span><span>Open source</span><span>Slink</span><span>Reverie</span><span>Anvil</span><span>Kerf</span><span>Machine</span><span>Cortex Filter</span></div></div>
+  <div class="ticker" aria-hidden="true"><div><span>DriftOS</span><span>DriftOS-Sample</span><span>DriftNet</span><span>SPante</span><span>Slink</span><span>Reverie</span><span>Anvil</span><span>Machine</span><span>Cortex Filter</span><span>Kerf</span><span>Foundry</span><span>MoonBass</span><span>Psychic</span><span>Mystik</span><span>Necronomicon</span><span>Nexus</span><span>DriftOS</span><span>DriftOS-Sample</span><span>DriftNet</span><span>SPante</span><span>Slink</span><span>Reverie</span><span>Anvil</span><span>Machine</span><span>Cortex Filter</span><span>Kerf</span><span>Foundry</span><span>MoonBass</span><span>Psychic</span><span>Mystik</span><span>Necronomicon</span><span>Nexus</span></div></div>
 
   <div class="wrap">
-    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="quest">
-      <div class="sec-head"><span class="num">01</span><h2>Drift Quest</h2><span class="meta mono">The manual, as a trip</span></div>
-      <div class="quest glass">
-        <div class="art">
-          <figure class="screen r-poster"><a class="well" href="/quest/"><img src="/quest/img/driftos-poster.webp" alt="The DriftOS poster: a chrome DriftOS wordmark above a TORAIZ SP-16 with its pads lit violet, blue and lime." width="1024" height="1536" loading="lazy" decoding="async"></a><figcaption><b>Poster</b><span>DriftOS</span></figcaption></figure>
-        </div>
-        <div class="body">
-          <p class="mono">Web manual · DriftOS</p>
-          <h3 class="chrome">Ten chapters, stock vs DriftOS</h3>
-          <p>How DriftOS differs from the stock TORAIZ SP-16 software, in ten short chapters. Each one compares stock and DriftOS on one topic, then shows you the buttons to press.</p>
-          <ol class="chapters"><li><span class="mono">01</span>Start from a stick</li><li><span class="mono">02</span>Pick a theme</li><li><span class="mono">03</span>Longer patterns</li><li><span class="mono">04</span>Build the rack</li><li><span class="mono">05</span>Add instruments</li><li><span class="mono">06</span>Bend the sample</li><li><span class="mono">07</span>Speak MIDI</li><li><span class="mono">08</span>Move everything</li><li><span class="mono">09</span>Leave the box</li><li><span class="mono">10</span>The way back</li></ol>
-          <div class="actions"><a class="btn acid" href="/quest/">Start the Quest <span class="arrow">→</span></a></div>
-        </div>
+    <section class="sec" data-reveal=":scope > :not(.works):not(.rows)" id="systems">
+      <div class="sec-head"><span class="num">01</span><h2>Systems</h2><span class="meta mono">Two operating systems, two sites</span></div>
+      <div class="works" data-reveal=":scope > .work">
+        <a class="work glass" href="/DriftOS/">
+          <figure class="screen r-5x3"><div class="well"><img src="/DriftOS/quest/img/home-themes.gif" alt="The DriftOS home screen cycling through its four themes." width="800" height="480" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">Pioneer DJ TORAIZ SP-16</span><span class="ver" data-latest="DriftOS"></span></div>
+          <h3 class="chrome">DriftOS</h3>
+          <p>An open-source sampler and groovebox for the SP-16. It starts from a USB stick, opens stock projects, and adds 128-step patterns, six effects a track, plug-in tracks and Ableton Link.</p>
+          <ul class="facts"><li>Drift Quest</li><li>CLAP + LV2</li><li>DriftNet</li><li>AGPL-3.0</li></ul>
+          <span class="go">Open the DriftOS site →</span>
+        </a>
+        <a class="work glass" href="/hdslaveOS/">
+          <figure class="screen r-5x3"><div class="well"><img src="/hdslaveOS/img/palette-720.webp" alt="DriftOS-Sample's HDSLAVE palette on the Palette, Mixer, Step Edit and Deep Freeze screens." width="720" height="540" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">Akai MPC Sample</span><span class="ver" data-latest="hdslaveOS"></span></div>
+          <h3 class="chrome">DriftOS-Sample</h3>
+          <p>A techno OS for the MPC Sample, built on Melodee by Kerem Kiliç: drum machines, acid bass and kick synths with their own screens, a kick-keyed sidechain and more headroom.</p>
+          <ul class="facts"><li>Eleven plug-ins</li><li>Two palettes</li><li>Built on Melodee</li><li>AGPL-3.0</li></ul>
+          <span class="go">Open the DriftOS-Sample site →</span>
+        </a>
       </div>
+      <p class="credit">DriftOS ports and combines work from the SP-16 community: <a href="https://github.com/freesp16/freesp16">freesp16</a>, labestiaroot's <a href="https://github.com/labestiaroot/livesp16">LiveSP16</a> and tristantinus's EMBER16. hdslave also started freesp16's plug-in tracks branch.</p>
     </section>
 
-    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="driftos">
-      <div class="sec-head"><span class="num">02</span><h2>DriftOS</h2><span class="meta mono">For the TORAIZ SP-16 · AGPL-3.0</span></div>
-      <div class="cols">
-        <div class="prose">
-          <h3>Sampler and groovebox <span class="ver" data-latest="DriftOS"></span></h3>
-          <p>An open-source sampler and groovebox for the Pioneer DJ TORAIZ SP-16 and Linux. On the SP-16 it runs from a USB stick through the boot menu, and it opens the projects and samples made with the instrument's own software.</p>
-          <p>Longer patterns, six effect devices on every track, CLAP and LV2 plug-ins, more time-stretch modes, and Ableton Link over Ethernet.</p>
-          <div id="driftos-latest">
-            <p class="release-line">Get the newest version from the <a href="https://github.com/hdslave/DriftOS/releases">DriftOS releases page</a>.</p>
-          </div>
-          <div class="actions">
-            <a class="btn glassy" href="https://github.com/hdslave/DriftOS">DriftOS on GitHub</a>
-            <a class="btn glassy" href="/downloads/#driftos">All DriftOS files</a>
-          </div>
-        </div>
-        <div class="stack">
-          <div class="glass device">
-            <figure class="screen r-5x3"><div class="well"><img src="/quest/img/home-themes.gif" alt="The DriftOS home screen cycling through its four themes." width="800" height="480" loading="lazy" decoding="async"></div><figcaption><b>Home screen</b><span>Four themes</span></figcaption></figure>
-            <div class="shots">
-              <figure class="screen r-5x3"><div class="well"><img src="/quest/img/shot-sequence.webp" alt="The DriftOS step sequencer." width="1280" height="768" loading="lazy" decoding="async"></div><figcaption><b>Sequence</b></figcaption></figure>
-              <figure class="screen r-5x3"><div class="well"><img src="/quest/img/shot-device-chain.webp" alt="A DriftOS track's device chain." width="1280" height="768" loading="lazy" decoding="async"></div><figcaption><b>Device chain</b></figcaption></figure>
-              <figure class="screen r-5x3"><div class="well"><img src="/quest/img/shot-grain.webp" alt="The DriftOS grain time-stretch page." width="1280" height="768" loading="lazy" decoding="async"></div><figcaption><b>Grain</b></figcaption></figure>
-            </div>
-          </div>
-          <div class="spec glass">
-            <div class="spec-head"><span class="mono">Stock <span class="sep">vs</span> <span class="acid">DriftOS</span></span><span class="mono">From the Quest</span></div>
-            <ul><li><span class="label">Steps in a pattern</span><span class="val"><span class="was">64</span>128</span><span class="bar"><i style="width:100%"></i><b style="width:50%"></b></span></li><li><span class="label">Effect devices on a track</span><span class="val"><span class="was">2</span>6</span><span class="bar"><i style="width:100%"></i><b style="width:33%"></b></span></li><li><span class="label">Time-stretch modes</span><span class="val"><span class="was">3</span>6</span><span class="bar"><i style="width:100%"></i><b style="width:50%"></b></span></li><li><span class="label">Track types</span><span class="val"><span class="was">4</span>5</span><span class="bar"><i style="width:100%"></i><b style="width:80%"></b></span></li><li><span class="label">Plug-in formats (CLAP + LV2)</span><span class="val"><span class="was">0</span>2</span><span class="bar"><i style="width:100%"></i><b style="width:0%"></b></span></li><li><span class="label">Screen themes</span><span class="val"><span class="was">1</span>4</span><span class="bar"><i style="width:100%"></i><b style="width:25%"></b></span></li></ul>
-            <p class="note mono">Plus Ableton Link and 17 more effects.</p>
-          </div>
-        </div>
+    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="instruments">
+      <div class="sec-head"><span class="num">02</span><h2>Instruments</h2><span class="meta mono">Twelve CLAP synths, drums and effects</span></div>
+      <p class="lead">Each plug-in draws its own hardware-style page on the groovebox's screen. The green tags show where it runs.</p>
+      <div class="actions" style="margin-bottom:clamp(1.4rem,3.5vw,2rem)">
+        <a class="btn glassy" href="/DriftOS/#plugins">SP-16 plug-ins</a>
+        <a class="btn glassy" href="/hdslaveOS/#plugins">MPC Sample plug-ins</a>
       </div>
-    </section>
-
-    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="driftnet">
-      <div class="sec-head"><span class="num">03</span><h2>DriftNet</h2><span class="meta mono">For the Mac · Apple silicon, macOS 14+</span></div>
-      <div class="cols">
-        <div class="prose">
-          <h3>Record all 16 tracks <span class="ver" data-latest="DriftNet"></span></h3>
-          <p>Record all 16 tracks from a TORAIZ SP-16 running DriftOS on a Mac over wired Ethernet. DriftNet finds the sampler and receives audio over the SPante protocol. One installer includes DriftNet and the DriftNet SP-16 CoreAudio device for your DAW.</p>
-          <ul class="ticks">
-            <li>Sixteen mono inputs in your DAW at 48 kHz</li>
-            <li>Stereo preview on Mac speakers or headphones</li>
-            <li>Opens the SP-16 screen in a browser with Web Display and an eight-digit code</li>
-            <li>The preview targets Apple silicon and macOS 14 or newer, and the installer is unsigned</li>
-          </ul>
-          <div class="actions">
-            <a class="btn acid" data-asset="DriftNet" data-match="\.pkg$" href="https://github.com/hdslave/DriftNet/releases/latest">Download for Mac <span class="arrow">↓</span></a>
-            <a class="btn glassy" href="https://github.com/hdslave/DriftNet">DriftNet on GitHub</a>
-            <a class="btn glassy" href="https://github.com/hdslave/SPante">SPante protocol</a>
-          </div>
-        </div>
-        <div class="stack">
-          <div class="glass device">
-            <figure class="screen app r-app"><div class="well"><img src="/assets/driftnet-mac.webp" srcset="/assets/driftnet-mac-800.webp 800w, /assets/driftnet-mac.webp 1580w" sizes="(max-width: 860px) 92vw, 40vw" alt="The DriftNet app on a Mac, previewing an SP-16 over Ethernet, with level meters for all 16 network tracks." width="1580" height="1352" loading="lazy" decoding="async"></div><figcaption><b>DriftNet for Mac</b><span>16 tracks over Ethernet</span></figcaption></figure>
-            <figure class="screen r-web sub"><div class="well"><img src="/assets/web-display.webp" alt="DriftOS Web Display in a browser, showing the SP-16's XY FX page with the reverb selected." width="1250" height="880" loading="lazy" decoding="async"></div><figcaption><b>Web Display</b><span>The SP-16 screen in a browser</span></figcaption></figure>
-          </div>
-          <div class="figures glass">
-            <div><strong class="chrome">16</strong><span class="mono">Tracks over Ethernet</span></div>
-            <div><strong class="chrome">48k</strong><span class="mono">Sample rate in your DAW</span></div>
-            <div><strong class="chrome">8</strong><span class="mono">Digit Web Display code</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="plugins">
-      <div class="sec-head"><span class="num">04</span><h2>Plug-ins</h2><span class="meta mono">CLAP synths, drums and an effect</span></div>
-      <p class="lead">Instruments and an effect for the SP-16 running DriftOS, the Akai MPC Sample, and Mac and Windows.</p>
-
-      <div class="group" data-reveal=":scope > .group-head, :scope > .plugs > .plug">
-        <div class="group-head"><h3>On the DriftOS stick</h3><span class="mono">Six plug-ins, ready on the SP-16</span></div>
+      <div class="group" data-reveal=":scope > .plugs > .plug">
         <div class="plugs">
         <a class="plug" href="https://github.com/hdslave/hdslave-Slink-Synth">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/slink.webp" alt="Slink's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/slink.webp" alt="Slink's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">01</span><span class="ver" data-latest="hdslave-Slink-Synth"></span></div>
           <h4>Slink</h4>
-          <p>An acid bass synthesizer and generative TB-3PO sequencer.</p>
-          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span><span>Mac</span><span>Windows</span></div>
+          <p>Acid bass synthesizer with a generative TB-3PO sequencer.</p>
+          <div class="tags"><span class="on">SP-16</span><span class="on">MPC Sample</span><span>Mac</span><span>Windows</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         <a class="plug" href="https://github.com/hdslave/hdslave-Reverie-Synth">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/reverie.webp" alt="Reverie's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/reverie.webp" alt="Reverie's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">02</span><span class="ver" data-latest="hdslave-Reverie-Synth"></span></div>
           <h4>Reverie</h4>
-          <p>A pad and chord synth: jazzy, soulful chord progressions on morphing wavetables with an X/Y Motion path and shimmer reverb.</p>
-          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span><span>Mac</span><span>Windows</span></div>
+          <p>Pad and chord synth on morphing wavetables, with an X/Y Motion path and shimmer reverb.</p>
+          <div class="tags"><span class="on">SP-16</span><span class="on">MPC Sample</span><span>Mac</span><span>Windows</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         <a class="plug" href="https://github.com/hdslave/hdslave-Anvil-Synth">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/anvil.webp" alt="Anvil's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/anvil.webp" alt="Anvil's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">03</span><span class="ver" data-latest="hdslave-Anvil-Synth"></span></div>
           <h4>Anvil</h4>
-          <p>An 8-step analog-style percussion synthesizer with a DFAM/Edge panel and flow.</p>
-          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
-          <span class="go">View on GitHub →</span>
-        </a>
-        <a class="plug" href="https://github.com/hdslave/hdslave-Cortex-Filter">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/cortex-filter.webp" alt="Cortex Filter's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
-          <div class="top"><span class="mono">04</span><span class="ver" data-latest="hdslave-Cortex-Filter"></span></div>
-          <h4>Cortex Filter</h4>
-          <p>A stereo 3D morphing filter effect, with a 3D cube and response readout on the MPC's screen.</p>
-          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
-          <span class="go">View on GitHub →</span>
-        </a>
-        <a class="plug" href="https://github.com/hdslave/kerf">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/kerf.webp" alt="Kerf's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
-          <div class="top"><span class="mono">05</span><span class="ver" data-latest="kerf"></span></div>
-          <h4>Kerf</h4>
-          <p>Kerf for the SP-16. An ultra-optimized synth experiment.</p>
-          <div class="tags"><span class="on">SP-16</span></div>
+          <p>8-step analog-style percussion synthesizer with a DFAM/Edge panel and flow.</p>
+          <div class="tags"><span class="on">SP-16</span><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         <a class="plug" href="https://github.com/hdslave/hdslave-Machine">
-          <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/machine.webp" alt="Machine's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
-          <div class="top"><span class="mono">06</span><span class="ver" data-latest="hdslave-Machine"></span></div>
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/machine.webp" alt="Machine's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">04</span><span class="ver" data-latest="hdslave-Machine"></span></div>
           <h4>Machine</h4>
-          <p>A multi-machine synthesizer in the style of Elektron's machines: 4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices and a resonator kick.</p>
-          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
+          <p>Multi-machine synth in the style of Elektron's machines: 4-op FM, drum machines and a KIT.</p>
+          <div class="tags"><span class="on">SP-16</span><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
-        </div>
-      </div>
-
-      <div class="group" data-reveal=":scope > .group-head, :scope > .plugs > .plug">
-        <div class="group-head"><h3>For the MPC Sample</h3><span class="mono">Six more instruments</span></div>
-        <div class="plugs">
+        <a class="plug" href="https://github.com/hdslave/hdslave-Cortex-Filter">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/cortex-filter.webp" alt="Cortex Filter's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">05</span><span class="ver" data-latest="hdslave-Cortex-Filter"></span></div>
+          <h4>Cortex Filter</h4>
+          <p>Stereo 3D morphing filter effect with a 3D cube and response readout.</p>
+          <div class="tags"><span class="on">SP-16</span><span class="on">MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/kerf">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/sp-16/kerf.webp" alt="Kerf's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">06</span><span class="ver" data-latest="kerf"></span></div>
+          <h4>Kerf</h4>
+          <p>An ultra-optimized synth experiment for the SP-16.</p>
+          <div class="tags"><span class="on">SP-16</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
         <a class="plug" href="https://github.com/hdslave/hdslave-Foundry-Drum-Machine">
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/foundry.webp" alt="Foundry's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">07</span><span class="ver" data-latest="hdslave-Foundry-Drum-Machine"></span></div>
           <h4>Foundry</h4>
-          <p>A 16-voice 808/909/606-style drum machine with kick side chain, reverb, delay and a bus compressor.</p>
+          <p>16-voice 808/909/606-style drum machine with a kick side chain.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
@@ -208,7 +148,7 @@
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/moonbass.webp" alt="MoonBass's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">08</span><span class="ver" data-latest="hdslave-MoonBass-Synth"></span></div>
           <h4>MoonBass</h4>
-          <p>An analog-style kick drum synthesizer in the ModBase 09 and MBase 11 style, with every parameter paged out.</p>
+          <p>Analog-style kick drum synthesizer in the ModBase 09 and MBase 11 style.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
@@ -216,7 +156,7 @@
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/psychic.webp" alt="Psychic's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">09</span><span class="ver" data-latest="hdslave-Psychic-Synth"></span></div>
           <h4>Psychic</h4>
-          <p>A generative analog-style synthesizer with a Labyrinth panel and flow and two corruptible 8-bit sequencers.</p>
+          <p>Generative analog-style synth with two corruptible 8-bit sequencers.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
@@ -224,7 +164,7 @@
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/mystik.webp" alt="Mystik's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">10</span><span class="ver" data-latest="hdslave-Mystik-Synth"></span></div>
           <h4>Mystik</h4>
-          <p>A west-coast hand drum struck through a modelled vactrol low-pass gate, with a six-mode sequencer and its own screen page.</p>
+          <p>West-coast hand drum through a modelled vactrol low-pass gate.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
@@ -232,7 +172,7 @@
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/necronomicon.webp" alt="Necronomicon's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">11</span><span class="ver" data-latest="hdslave-Necronomicon-Synth"></span></div>
           <h4>Necronomicon</h4>
-          <p>A polyrhythmic subharmonic synthesizer with a Subharmonicon panel and flow.</p>
+          <p>Polyrhythmic subharmonic synthesizer with a Subharmonicon panel and flow.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
@@ -240,45 +180,55 @@
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/nexus.webp" alt="Nexus's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">12</span><span class="ver" data-latest="hdslave-Nexus-Synth"></span></div>
           <h4>Nexus</h4>
-          <p>Mutable Instruments Plaits' 24 models as a polyphonic synth, with two ADSRs, two LFOs, a filter and two modulation matrices.</p>
+          <p>Mutable Instruments Plaits' 24 models as a polyphonic synth.</p>
           <div class="tags"><span class="on">MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         </div>
       </div>
-
       <a class="rack-link glass" href="https://github.com/hdslave/hdslave-Synths-and-Drum-Machines">
-        <div><strong>The whole rack <span class="ver" data-latest="hdslave-Synths-and-Drum-Machines"></span></strong><p>Ten instruments and one stereo effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter. Interface galleries, downloads and source.</p></div>
+        <div><strong>The whole rack <span class="ver" data-latest="hdslave-Synths-and-Drum-Machines"></span></strong><p>Ten instruments and one stereo effect for MPC Sample, macOS and Windows, with SP-16 editions of Slink, Reverie, Anvil and Cortex Filter.</p></div>
         <span class="mono">Open →</span>
       </a>
     </section>
 
+    <section class="sec" data-reveal=":scope > :not(.tools):not(.rows)" id="tools">
+      <div class="sec-head"><span class="num">03</span><h2>Apps and tools</h2><span class="meta mono">Around the instruments</span></div>
+      <div class="tools" data-reveal=":scope > .tool">
+        <a class="tool" href="/DriftOS/#driftnet"><span class="kind">Mac app</span><h4>DriftNet <span class="ver" data-latest="DriftNet"></span></h4><p>Records all 16 tracks of an SP-16 running DriftOS on a Mac over wired Ethernet, with a CoreAudio device for your DAW.</p><span class="go">Open →</span></a>
+        <a class="tool" href="https://github.com/hdslave/SPante"><span class="kind">Protocol</span><h4>SPante</h4><p>Network audio for the SP-16: a paired 16-track RTP/L24 transport, receiver engine and test tools for DriftOS and DriftNet.</p><span class="go">Open →</span></a>
+        <a class="tool" href="https://github.com/hdslave/sp16plugins"><span class="kind">Standard</span><h4>sp16plugins</h4><p>An app-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit. MIT licensed.</p><span class="go">Open →</span></a>
+        <a class="tool" href="https://github.com/hdslave/sp16-projects"><span class="kind">Directory</span><h4>sp16-projects</h4><p>A community directory of TORAIZ SP-16 apps, tools, emulators and plug-ins.</p><span class="go">Open →</span></a>
+        <a class="tool" href="https://github.com/hdslave/hdslave-Synths-and-drum-machines-Mac-Win"><span class="kind">Gallery</span><h4>Desktop previews</h4><p>Animated desktop previews of 11 hdslave synths, drum machines and effects for macOS and Windows.</p><span class="go">Open →</span></a>
+        <a class="tool" href="/downloads/"><span class="kind">Downloads</span><h4>Every download</h4><p>The newest release of each project on one page, checked against GitHub every hour.</p><span class="go">Open →</span></a>
+      </div>
+    </section>
+
     <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="more">
-      <div class="sec-head"><span class="num">05</span><h2>Elsewhere</h2><span class="meta mono">More projects and links</span></div>
+      <div class="sec-head"><span class="num">04</span><h2>Elsewhere</h2><span class="meta mono">Earlier work and links</span></div>
       <ul class="rows" data-reveal>
-        <li><a href="https://github.com/hdslave/hdslaveOS"><span class="name">DriftOS-Sample</span><span class="desc">A techno OS for the Akai MPC Sample, built on Melodee.</span><span class="mono">→</span></a></li>
-        <li><a href="https://github.com/hdslave/sp16plugins"><span class="name">sp16plugins</span><span class="desc">An app-neutral standard for CLAP plug-ins on the SP-16, with a template, guides and a conformance kit.</span><span class="mono">→</span></a></li>
-        <li><a href="https://github.com/hdslave/SPante"><span class="name">SPante</span><span class="desc">Sends the 16 post-fader tracks of an SP-16 running DriftOS over wired Ethernet.</span><span class="mono">→</span></a></li>
-        <li><a href="/downloads/"><span class="name">Every download</span><span class="desc">The latest release of each project, checked against GitHub every hour.</span><span class="mono">→</span></a></li>
-        <li><a href="https://github.com/hdslave"><span class="name">GitHub</span><span class="desc">All of hdslave's repositories.</span><span class="mono">→</span></a></li>
-        <li><a href="https://discord.gg/vUWnj4nGCv"><span class="name">Discord</span><span class="desc">hdslave's Discord server.</span><span class="mono">→</span></a></li>
+        <li><a href="https://github.com/hdslave/old-k-diffusion"><span class="name">old-k-diffusion</span><span class="desc">From 2022: an older update of k-diffusion that works with older Deforum versions.</span><span class="mono">→</span></a></li>
+        <li><a href="https://github.com/hdslave/sample-base"><span class="name">sample-base</span><span class="desc">A fork of sample-base, the runtime under Melodee, for DriftOS-Sample.</span><span class="mono">→</span></a></li>
+        <li><a href="https://github.com/hdslave"><span class="name">GitHub</span><span class="desc">All of hdslave's public repositories.</span><span class="mono">→</span></a></li>
+        <li><a href="https://discord.gg/vUWnj4nGCv"><span class="name">Discord</span><span class="desc">hdslave's Discord server for the MPC Sample, the SP-16 and the plug-ins.</span><span class="mono">→</span></a></li>
       </ul>
     </section>
   </div>
 </main>
 
 <footer class="end"><div class="wrap">
-  <span class="mono">hdslave · DriftOS, DriftNet and plug-ins</span>
+  <span class="mono">hdslave · creator, now developer</span>
   <nav>
-    <a href="/quest/">Drift Quest</a>
+    <a href="/DriftOS/">DriftOS</a>
+    <a href="/hdslaveOS/">DriftOS-Sample</a>
     <a href="/downloads/">Downloads</a>
     <a href="https://github.com/hdslave">GitHub</a>
     <a href="https://discord.gg/vUWnj4nGCv">Discord</a>
   </nav>
 </div></footer>
 
-<script src="/assets/site.js?v=ds1" defer></script>
-<script src="/assets/bar.js" defer></script>
+<script src="/assets/site.js?v=3s" defer></script>
+<script src="/assets/bar.js?v=3s" defer></script>
 <script src="/assets/fx.js" defer></script>
 </body>
 </html>
