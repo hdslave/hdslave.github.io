@@ -29,6 +29,10 @@
     return new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
   }
   function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
+  // Names shown on the site where they differ from the GitHub repo or release name.
+  // The repos keep their names, so links and anchors still use the original.
+  // hdslaveOS-SP16 is DriftOS's older name and stays as it is.
+  function show(text) { return (text || "").replace(/\bhdslaveOS\b(?!-SP16)/g, "DriftOS-Sample"); }
   function platform(name) {
     if (/stick.*\.zip$/i.test(name)) return "USB stick ZIP";
     if (/mac|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac";
@@ -83,7 +87,7 @@
   function releaseBlock(rel) {
     var frag = document.createDocumentFragment();
     var line = el("p", { cls: "release-line" }, [
-      el("a", { href: rel.url, text: rel.name }), " · " + date(rel.published_at)
+      el("a", { href: rel.url, text: show(rel.name) }), " · " + date(rel.published_at)
     ]);
     if (rel.prerelease) { line.appendChild(document.createTextNode(" ")); line.appendChild(el("span", { cls: "badge pre", text: "pre-release" })); }
     frag.appendChild(line);
@@ -108,15 +112,15 @@
   function renderDownloads(root, data) {
     root.textContent = "";
     root.appendChild(el("nav", { cls: "toc", "aria-label": "Projects" }, data.projects.map(function (p) {
-      return el("a", { href: "#" + slug(p.name), text: p.name });
+      return el("a", { href: "#" + slug(p.name), text: show(p.name) });
     })));
     data.projects.forEach(function (p) {
       var card = el("section", { cls: "card project", id: slug(p.name) }, [
         el("div", { cls: "project-head" }, [
-          el("h3", null, [el("a", { href: p.repo_url, text: p.name })]),
+          el("h3", null, [el("a", { href: p.repo_url, text: show(p.name) })]),
           el("span", { cls: "badge ver", text: p.latest.tag })
         ]),
-        p.description ? el("p", { text: p.description }) : null
+        p.description ? el("p", { text: show(p.description) }) : null
       ]);
       card.appendChild(releaseBlock(p.latest));
       if (p.builds && p.builds.length) {
@@ -138,8 +142,8 @@
     root.textContent = "";
     data.projects.forEach(function (p) {
       root.appendChild(el("a", { cls: "card tile", href: "/downloads/#" + slug(p.name) }, [
-        el("h3", { text: p.name }),
-        p.description ? el("p", { text: p.description }) : null,
+        el("h3", { text: show(p.name) }),
+        p.description ? el("p", { text: show(p.description) }) : null,
         el("div", { cls: "meta" }, [
           el("span", { cls: "badge ver", text: p.latest.tag }), " ",
           el("span", { cls: "badge", text: date(p.latest.published_at) })
@@ -161,7 +165,7 @@
       });
     root.textContent = "";
     root.appendChild(el("p", { cls: "release-line" }, [
-      "Latest: ", el("a", { href: rel.url, text: rel.name }), " · " + date(rel.published_at),
+      "Latest: ", el("a", { href: rel.url, text: show(rel.name) }), " · " + date(rel.published_at),
       rel.prerelease ? " (pre-release)" : ""
     ]));
     if (picks.length) root.appendChild(el("div", { cls: "btns" }, picks));

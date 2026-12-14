@@ -243,7 +243,7 @@ body { background: transparent; }
 .flyer { position: relative; display: inline-block; isolation: isolate; }
 .flyer .echo { position: absolute; left: .06em; top: .06em; z-index: -1; color: transparent; -webkit-text-stroke: 1px rgba(197,238,34,.55);
   text-shadow: none; pointer-events: none; }
-.flyer .echo::after { content: "hdslave"; position: absolute; left: .06em; top: .06em; -webkit-text-stroke: 1px rgba(255,79,216,.4); }
+.flyer .echo::after { content: "DriftOS"; position: absolute; left: .06em; top: .06em; -webkit-text-stroke: 1px rgba(255,79,216,.4); }
 .sec-head .num, .index-strip a .mono, .hero .kicker, .screen figcaption { font-family: "Silkscreen", var(--mono); letter-spacing: .06em; }
 .sec-head { position: relative; }
 .sec-head::after { /* copper bar: a raster line in the palette under each heading */
