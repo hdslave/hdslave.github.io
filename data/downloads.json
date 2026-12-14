@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-14T14:00:57Z",
+ "updated_at": "2026-12-14T17:04:39Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -19,19 +19,19 @@
       "name": "driftos",
       "size": 10085524,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos",
-      "downloads": 3
+      "downloads": 5
      },
      {
       "name": "driftos-0.0.6-alpha-source.tar.gz",
       "size": 35117596,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-source.tar.gz",
-      "downloads": 1
+      "downloads": 2
      },
      {
       "name": "driftos-0.0.6-alpha-stick.zip",
       "size": 41442909,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-stick.zip",
-      "downloads": 11
+      "downloads": 14
      },
      {
       "name": "driftos-0.0.6-alpha.sha256",
@@ -49,7 +49,7 @@
       "name": "DriftOS-Setup-macOS-universal.zip",
       "size": 20435700,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-macOS-universal.zip",
-      "downloads": 6
+      "downloads": 7
      },
      {
       "name": "DriftOS-Setup-Windows-x64.exe",
@@ -120,7 +120,7 @@
       "name": "DriftNet-0.3.7-macOS-arm64.pkg",
       "size": 1648768,
       "url": "https://github.com/hdslave/DriftNet/releases/download/v0.3.7/DriftNet-0.3.7-macOS-arm64.pkg",
-      "downloads": 3
+      "downloads": 5
      },
      {
       "name": "DriftNet-0.3.7-Setup.md",
@@ -476,7 +476,7 @@
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.2.zip",
       "size": 1318933,
       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.2/hdslave-MoonBass-MPC-Sample-v0.2.2.zip",
-      "downloads": 24
+      "downloads": 25
      },
      {
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.2.zip.sha256",
@@ -1070,7 +1070,7 @@
       "name": "hdslave-Foundry-MPC-Sample-v0.7.0.zip",
       "size": 1226627,
       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.0/hdslave-Foundry-MPC-Sample-v0.7.0.zip",
-      "downloads": 57
+      "downloads": 58
      },
      {
       "name": "hdslave-Foundry-MPC-Sample-v0.7.0.zip.sha256",
