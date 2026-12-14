@@ -3,6 +3,7 @@ name: Update downloads and Quest
 # Keeps the site current with no tokens to manage:
 # - data/downloads.json lists the newest release of every public hdslave project
 # - quest/ is a copy of docs/quest from DriftOS main
+# - assets/previews/ holds the plug-in screens from hdslave-Synths-and-Drum-Machines
 # Runs every hour, on any push to main, and from the Actions tab (Run workflow).
 on:
   schedule:
@@ -27,6 +28,9 @@ jobs:
       - name: Sync the Quest manual from DriftOS main
         run: bash scripts/sync_quest.sh
 
+      - name: Sync the plug-in previews from the rack repo
+        run: bash scripts/sync_previews.sh
+
       - name: Refresh the downloads list
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -34,12 +38,12 @@ jobs:
 
       - name: Commit changes
         run: |
-          git add quest data
+          git add quest data assets/previews
           if git diff --cached --quiet; then
             echo "Nothing changed."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update downloads and Quest from latest releases"
+          git commit -m "Update downloads, Quest and plug-in previews from latest releases"
           git push
