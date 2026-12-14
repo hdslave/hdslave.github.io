@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-14T01:28:10Z",
+ "updated_at": "2026-12-14T01:55:22Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -583,7 +583,7 @@
        "name": "SHA256SUMS.txt",
        "size": 98,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/SHA256SUMS.txt",
-       "downloads": 6
+       "downloads": 7
       }
      ],
      "family": "sp16"
