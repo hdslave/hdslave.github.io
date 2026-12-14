@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-14T01:55:22Z",
+ "updated_at": "2026-12-14T04:09:40Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -186,7 +186,7 @@
       "name": "hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip",
       "size": 22154388,
       "url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v0.11.0-hdslave.1/hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip",
-      "downloads": 27
+      "downloads": 31
      },
      {
       "name": "hdslave-MPC-Sample-11-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip.sha256",
@@ -276,37 +276,37 @@
       "name": "Slink-0.9.28-macOS-universal-CLAP.zip",
       "size": 312129301,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-CLAP.zip",
-      "downloads": 7
+      "downloads": 8
      },
      {
       "name": "Slink-0.9.28-macOS-universal-VST3.zip",
       "size": 312608031,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-VST3.zip",
-      "downloads": 9
+      "downloads": 10
      },
      {
       "name": "Slink-0.9.28-MPC-Sample.zip",
       "size": 7045238,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-MPC-Sample.zip",
-      "downloads": 45
+      "downloads": 46
      },
      {
       "name": "Slink-0.9.28-SP-16.zip",
       "size": 30948639,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip",
-      "downloads": 137
+      "downloads": 138
      },
      {
       "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
       "size": 155040241,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-CLAP.zip",
-      "downloads": 6
+      "downloads": 7
      },
      {
       "name": "Slink-0.9.28-Windows-x64-VST3.zip",
       "size": 156092954,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-VST3.zip",
-      "downloads": 6
+      "downloads": 7
      }
     ],
     "family": ""
@@ -417,7 +417,7 @@
       "name": "hdslave-Anvil-MPC-Sample-v0.11.5.zip",
       "size": 1647875,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-MPC-Sample-v0.11.5.zip",
-      "downloads": 17
+      "downloads": 18
      },
      {
       "name": "SHA256SUMS.txt",
@@ -440,7 +440,7 @@
        "name": "hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
        "size": 245491,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
-       "downloads": 11
+       "downloads": 13
       },
       {
        "name": "hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip",
@@ -807,7 +807,7 @@
       "name": "hdslave-Machine-MPC-Sample-v0.2.1.zip",
       "size": 281806,
       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.1/hdslave-Machine-MPC-Sample-v0.2.1.zip",
-      "downloads": 41
+      "downloads": 42
      },
      {
       "name": "hdslave-Machine-MPC-Sample-v0.2.1.zip.sha256",
