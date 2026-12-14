@@ -122,18 +122,30 @@
   var OUT_FS = PREC + "uniform sampler2D P;varying vec2 v;void main(){vec2 d=v-.5;vec2 o=d*dot(d,d)*.06;" +
     "vec3 c=vec3(texture2D(P,v+o).r,texture2D(P,v).g,texture2D(P,v-o).b);c=1.-exp(-c*1.7);" +
     "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
+  /* data-look="refined" (the home page only). The same output with two changes: a soft five-tap blur, 1.5 texels
+     wide (T is the trail texture's texel size), takes the hard edge off each particle; and one gain for all three
+     channels keeps the bright cores in their colour, where the original curve washes them out to white. */
+  var OUT_FS_REFINED = PREC + "uniform sampler2D P;uniform vec2 T;varying vec2 v;void main(){vec2 d=v-.5;vec2 o=d*dot(d,d)*.06;" +
+    "vec2 x=vec2(T.x*1.5,0.),y=vec2(0.,T.y*1.5);" +
+    "vec3 c=vec3(" +
+    "(2.*texture2D(P,v+o).r+texture2D(P,v+o+x).r+texture2D(P,v+o-x).r+texture2D(P,v+o+y).r+texture2D(P,v+o-y).r)/6.," +
+    "(2.*texture2D(P,v).g+texture2D(P,v+x).g+texture2D(P,v-x).g+texture2D(P,v+y).g+texture2D(P,v-y).g)/6.," +
+    "(2.*texture2D(P,v-o).b+texture2D(P,v-o+x).b+texture2D(P,v-o-x).b+texture2D(P,v-o+y).b+texture2D(P,v-o-y).b)/6.);" +
+    "float m=max(c.r,max(c.g,c.b));c*=(1.-exp(-m*1.7))/max(m,1e-6);" +
+    "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
 
   function orbit() {
     var fig = document.querySelector(".orbit");
     if (!fig) return;
     var cap = fig.querySelector(".orbit-n");
+    var refined = fig.getAttribute("data-look") === "refined"; /* the home page's look, see OUT_FS_REFINED */
     if (reduce) { st.orbit = "reduced motion"; if (cap) cap.textContent = "still"; return; }
     var cv = document.createElement("canvas");
     cv.setAttribute("aria-hidden", "true");
     var gl = ctx(cv);
     if (!gl) { st.orbit = "no webgl"; return; }
     var fb, pt, out, qb;
-    try { fb = program(gl, QUAD_VS, FB_FS); pt = program(gl, PT_VS, PT_FS, "p"); out = program(gl, QUAD_VS, OUT_FS); qb = quad(gl); } catch (e) { st.orbit = "shader: " + e.message; return; }
+    try { fb = program(gl, QUAD_VS, FB_FS); pt = program(gl, PT_VS, PT_FS, "p"); out = program(gl, QUAD_VS, refined ? OUT_FS_REFINED : OUT_FS); qb = quad(gl); } catch (e) { st.orbit = "shader: " + e.message; return; }
     st.orbit = "running";
     fig.appendChild(cv);
 
@@ -249,6 +261,7 @@
       gl.disable(gl.BLEND);
       gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H);
       gl.useProgram(out.p); gl.bindTexture(gl.TEXTURE_2D, tex[nxt]); gl.uniform1i(out.u.P, 0);
+      if (refined) gl.uniform2f(out.u.T, 1 / W, 1 / H);
       drawQuad();
       cur = nxt;
     }
