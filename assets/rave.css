@@ -63,7 +63,7 @@ img, svg { max-width: 100%; display: block; }
 .hero .lede b { color: var(--text); font-weight: 500; }
 @keyframes spinlon { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
 .index-strip { position: relative; border-top: 1px solid var(--line); }
-.index-strip ol { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.index-strip ol { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: var(--max); margin: 0 auto; }
 .index-strip li + li { border-left: 1px solid var(--line); }
 .index-strip a { display: flex; gap: .8rem; align-items: baseline; padding: 1.1rem var(--pad); text-decoration: none; font-family: var(--display); font-size: .9rem; font-weight: 500; }
 .index-strip a .mono { color: var(--acid); }
@@ -106,7 +106,7 @@ section.sec { padding: clamp(3.5rem, 9vw, 6.5rem) 0 0; scroll-margin-top: 58px; 
 .quest .art { position: relative; border-right: 1px solid rgba(255,255,255,.08); display: grid; place-items: center; padding: clamp(1rem, 3vw, 2rem); }
 .quest .art .screen { width: 100%; max-width: 380px; }
 .quest .body { padding: clamp(1.4rem, 4vw, 2.8rem); display: flex; flex-direction: column; gap: 1.2rem; }
-.quest h3 { font-family: var(--display); font-weight: 700; font-size: clamp(2.1rem, 6.5vw, 4.2rem); line-height: .95; letter-spacing: -.02em; }
+.quest h3 { font-family: var(--display); font-weight: 700; font-size: clamp(1.8rem, 4.4vw, 3rem); line-height: 1; letter-spacing: -.02em; }
 .quest .body > p { color: var(--muted); max-width: 52ch; }
 .chapters { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; border-top: 1px solid var(--line); }
 .chapters li { display: flex; gap: .8rem; padding: .55rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
@@ -114,7 +114,7 @@ section.sec { padding: clamp(3.5rem, 9vw, 6.5rem) 0 0; scroll-margin-top: 58px; 
 @media (max-width: 860px) {
   .quest { grid-template-columns: minmax(0, 1fr); }
   .quest .art { border-right: 0; border-bottom: 1px solid rgba(255,255,255,.08); }
-  .quest .art .screen { max-width: 280px; }
+  .quest .art .screen { max-width: 210px; }
 }
 @media (max-width: 480px) { .chapters { grid-template-columns: minmax(0, 1fr); } }
 
