@@ -1,0 +1,75 @@
+/* The one top bar used on every page of hdslave.github.io: home, downloads, the Quest and 404.
+   Self-contained, so it looks the same whatever stylesheet the page itself uses. */
+.sitebar {
+  --sb-text: #e8e8e3; --sb-muted: #a3a39e; --sb-acid: #c5ee22; --sb-ink: #0b0b0c;
+  --sb-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --sb-display: "Unbounded", "Arial Black", sans-serif;
+  --sb-px: "Silkscreen", "JetBrains Mono", ui-monospace, monospace;
+  position: sticky; top: 0; z-index: 40; color: var(--sb-text);
+  font: 400 16px/1.4 var(--sb-mono); -webkit-font-smoothing: antialiased;
+  background: rgba(11, 11, 12, .62);
+  -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%);
+  box-shadow: inset 0 -1px 0 rgba(255, 255, 255, .08);
+}
+.sitebar.static { position: relative; }
+.sitebar *, .sitebar *::before, .sitebar *::after { box-sizing: border-box; }
+.sitebar::after { /* a thin copper-bar raster under the bar */
+  content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 1px; pointer-events: none;
+  background: linear-gradient(90deg, transparent, #c5ee22 18%, #3ff0ff 40%, #9b6bff 62%, #ff4fd8 82%, transparent); opacity: .55;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) { .sitebar { background: #0b0b0c; } }
+.sb-wrap { max-width: 1200px; margin: 0 auto; padding: 0 clamp(1.1rem, 4vw, 2.5rem); height: 58px; display: flex; align-items: center; gap: 1.25rem; }
+.sb-logo { display: flex; align-items: center; gap: .55rem; margin-right: auto; text-decoration: none; color: var(--sb-text);
+  font: 600 .95rem/1 var(--sb-display); letter-spacing: .02em; }
+.sb-logo svg { width: 16px; height: 16px; flex: none; }
+.sb-nav { display: flex; align-items: center; gap: .2rem; }
+.sb-nav a, .sb-ext a { position: relative; display: block; padding: .55rem .6rem; border-radius: 999px; text-decoration: none; white-space: nowrap;
+  font: 400 .7rem/1 var(--sb-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sb-muted); transition: color .2s, background .2s; }
+.sb-nav a:hover, .sb-ext a:hover { color: var(--sb-text); background: rgba(255, 255, 255, .06); }
+.sb-nav a[aria-current] { color: var(--sb-text); }
+.sb-nav a[aria-current]::after { content: ""; position: absolute; left: 50%; bottom: .15rem; width: 4px; height: 4px; margin-left: -2px; background: var(--sb-acid); }
+.sb-ext { display: flex; gap: .1rem; padding-left: .8rem; border-left: 1px solid rgba(255, 255, 255, .12); }
+.sb-ext a span { opacity: .6; }
+.sb-quest { display: none; }
+.sitebar a:hover { text-decoration: none; }
+.sitebar a:focus-visible, .sitebar summary:focus-visible { outline: 2px solid var(--sb-acid); outline-offset: 2px; }
+
+/* menu for narrow screens: a native disclosure, so it works without scripts */
+.sb-menu { display: none; position: relative; }
+.sb-menu > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: .55rem; height: 40px; padding: 0 .9rem; border-radius: 999px;
+  font: 400 .7rem/1 var(--sb-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sb-text);
+  border: 1px solid rgba(255, 255, 255, .18); background: rgba(255, 255, 255, .06); }
+.sb-menu > summary::-webkit-details-marker { display: none; }
+.sb-burger { position: relative; width: 14px; height: 10px; }
+.sb-burger::before, .sb-burger::after { content: ""; position: absolute; left: 0; right: 0; height: 1.5px; background: currentColor; transition: transform .25s; }
+.sb-burger::before { top: 1px; } .sb-burger::after { bottom: 1px; }
+.sb-menu[open] .sb-burger::before { transform: translateY(3.25px) rotate(45deg); }
+.sb-menu[open] .sb-burger::after { transform: translateY(-3.25px) rotate(-45deg); }
+.sb-panel { position: absolute; right: 0; top: calc(100% + 10px); width: min(300px, calc(100vw - 2rem)); padding: .5rem; border-radius: 18px;
+  background: rgba(18, 18, 20, .92); border: 1px solid rgba(255, 255, 255, .14);
+  -webkit-backdrop-filter: blur(20px) saturate(160%); backdrop-filter: blur(20px) saturate(160%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .16), 0 30px 60px -20px rgba(0, 0, 0, .8); }
+.sb-panel a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 .9rem; border-radius: 12px; text-decoration: none;
+  font: 500 .95rem/1 var(--sb-display); color: var(--sb-text); }
+.sb-panel a:hover { background: rgba(255, 255, 255, .06); }
+.sb-panel a small { font: 400 .62rem/1 var(--sb-px); letter-spacing: .06em; color: var(--sb-muted); text-transform: uppercase; }
+.sb-panel a[aria-current] { color: var(--sb-ink); background: var(--sb-acid); }
+.sb-panel a[aria-current] small { color: var(--sb-ink); }
+.sb-panel hr { border: 0; height: 1px; margin: .4rem .6rem; background: rgba(255, 255, 255, .1); }
+
+@media (max-width: 1020px) { .sb-ext { display: none; } }
+@media (max-width: 860px) {
+  .sb-nav { display: none; }
+  .sb-menu { display: block; }
+  .sb-quest { display: block; padding: .62rem .85rem; border-radius: 999px; text-decoration: none; white-space: nowrap;
+    font: 400 .68rem/1 var(--sb-mono); letter-spacing: .1em; text-transform: uppercase; color: var(--sb-ink); background: var(--sb-acid); }
+  .sb-quest[aria-current] { display: none; }
+  .sb-wrap { gap: .6rem; }
+}
+@media (prefers-reduced-motion: reduce) { .sb-burger::before, .sb-burger::after { transition: none; } }
+
+/* in the Quest copy: a home chip inside the Quest's own sticky bar, so home is always one tap away */
+.sb-home-chip { flex: none; display: inline-flex; align-items: center; gap: .4rem; padding: 8px 12px 7px; border-radius: 999px; text-decoration: none; white-space: nowrap;
+  font: 400 10.5px/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing: .1em; text-transform: uppercase;
+  color: #0b0b0c !important; background: #c5ee22; }
+.sb-home-chip:hover { background: #d8ff3a; }

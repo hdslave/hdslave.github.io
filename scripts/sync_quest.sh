@@ -14,4 +14,6 @@ mkdir -p "$root/quest"
 cp "$src/index.html" "$root/quest/index.html"
 cp -R "$src/img" "$root/quest/img"
 git -C "$tmp/DriftOS" rev-parse HEAD > "$root/quest/.source-commit"
+# the site's top bar and a home link go into the site's copy only
+python3 "$root/scripts/sitebar.py" --quest
 echo "Quest synced from DriftOS $(cat "$root/quest/.source-commit")"

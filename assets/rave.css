@@ -1,6 +1,6 @@
 /* hdslave.github.io landing. Contemporary acid graphics: graphite and off-white,
-   one acid accent, chrome type, thin linework, liquid glass panels and slow
-   mandala linework with iridescent hues. */
+   one acid accent, chrome type, liquid glass panels, a shader background and a
+   three-body orbit in the hero (assets/fx.js), with a few 1992 rave-flyer touches. */
 :root {
   color-scheme: dark;
   --bg: #0b0b0c; --panel: #121214; --panel-2: #17171a;
@@ -15,7 +15,7 @@
   --max: 1200px;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; -webkit-text-size-adjust: 100%; }
 html, body { overflow-x: clip; }
 body { background: var(--bg); color: var(--text); font: 400 16px/1.6 var(--body); }
 a { color: inherit; }
@@ -26,16 +26,6 @@ img, svg { max-width: 100%; display: block; }
 .mono { font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .chrome { background: var(--chrome); -webkit-background-clip: text; background-clip: text; color: transparent; }
 
-/* top bar */
-.bar { position: sticky; top: 0; z-index: 20; background: rgba(11,11,12,.78); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
-.bar .wrap { display: flex; align-items: center; gap: 1.5rem; height: 58px; }
-.bar .logo { font-family: var(--display); font-weight: 600; font-size: .95rem; letter-spacing: .02em; text-decoration: none; margin-right: auto; display: flex; align-items: center; gap: .55rem; }
-.bar .logo svg { width: 16px; height: 16px; }
-.bar nav { display: flex; gap: 1.4rem; align-items: center; }
-.bar nav a { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); text-decoration: none; }
-.bar nav a:hover { color: var(--text); }
-.bar .quest-link { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; color: var(--acid-ink); background: var(--acid); padding: .5rem .85rem; border-radius: 999px; white-space: nowrap; }
-@media (max-width: 860px) { .bar nav { display: none; } }
 
 /* buttons */
 .btn { display: inline-flex; align-items: center; gap: .6rem; font-family: var(--mono); font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; padding: .85rem 1.2rem; border-radius: 999px; border: 1px solid var(--line-2); color: var(--text); transition: background .2s, color .2s, border-color .2s; }
@@ -61,7 +51,6 @@ img, svg { max-width: 100%; display: block; }
 .hero h1 { font-family: var(--display); font-weight: 700; font-size: clamp(2.6rem, 10.5vw, 7.4rem); line-height: .92; letter-spacing: -.02em; }
 .hero .lede { font-size: clamp(1.05rem, 2.2vw, 1.3rem); color: var(--muted); max-width: 34ch; margin: 1.4rem 0 2rem; }
 .hero .lede b { color: var(--text); font-weight: 500; }
-@keyframes spinlon { from { transform: scaleX(1); } to { transform: scaleX(-1); } }
 .index-strip { position: relative; border-top: 1px solid var(--line); }
 .index-strip ol { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: var(--max); margin: 0 auto; }
 .index-strip li + li { border-left: 1px solid var(--line); }
@@ -193,16 +182,18 @@ footer.end a { font-family: var(--mono); font-size: .72rem; letter-spacing: .1em
 footer.end a:hover { color: var(--acid); }
 
 
-/* ---------- DMT layer: fixed aura behind everything ---------- */
+/* ---------- background: gradients now, the shader once it runs (assets/fx.js) ---------- */
 .aura { position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
   background:
-    radial-gradient(40vmax 40vmax at 85% 8%, rgba(197,238,34,.16), transparent 70%),
-    radial-gradient(38vmax 38vmax at 8% 45%, rgba(155,107,255,.13), transparent 70%),
-    radial-gradient(34vmax 34vmax at 80% 85%, rgba(63,240,255,.09), transparent 70%),
+    radial-gradient(40vmax 40vmax at 85% 8%, rgba(197,238,34,.14), transparent 70%),
+    radial-gradient(38vmax 38vmax at 8% 45%, rgba(155,107,255,.12), transparent 70%),
+    radial-gradient(34vmax 34vmax at 80% 85%, rgba(63,240,255,.08), transparent 70%),
     var(--bg); }
-.aura img { position: absolute; left: 50%; top: 50%; width: max(130vmax, 900px); height: auto; max-width: none;
-  translate: -50% -50%; opacity: .07; animation: turn 420s linear infinite; }
-@keyframes turn { to { rotate: 360deg; } }
+.aura canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s ease; }
+.aura.on canvas { opacity: 1; }
+.aura::after { /* fine scanlines over the shader, a 1992 monitor in the corner of the eye */
+  content: ""; position: absolute; inset: 0; opacity: .5;
+  background: repeating-linear-gradient(0deg, rgba(0,0,0,.22) 0 1px, transparent 1px 3px); }
 body { background: transparent; }
 
 /* ---------- liquid glass, used on a few large panels ---------- */
@@ -221,12 +212,10 @@ body { background: transparent; }
   opacity: .55; }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .glass { background: #141416; }
-  .bar { background: #0b0b0c; }
 }
 @media (max-width: 640px) { /* lighter on phones */
   .glass { -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
 }
-.bar { background: rgba(11,11,12,.55); -webkit-backdrop-filter: blur(16px) saturate(160%); backdrop-filter: blur(16px) saturate(160%); box-shadow: inset 0 -1px 0 rgba(255,255,255,.06); }
 .btn.glassy { background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.18); box-shadow: inset 0 1px 0 rgba(255,255,255,.18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 
 /* ---------- iridescent type ---------- */
@@ -234,27 +223,39 @@ body { background: transparent; }
   -webkit-background-clip: text; background-clip: text; color: transparent; animation: sheen 18s ease-in-out infinite alternate; }
 @keyframes sheen { to { background-position: 100% 0; } }
 
-/* ---------- hero mandala ---------- */
-.mandala { width: 100%; max-width: 460px; margin-left: auto; aspect-ratio: 1; overflow: visible; animation: hue 40s linear infinite; }
-.mandala .d { fill: none; stroke: var(--text); stroke-width: .7; opacity: .32; vector-effect: non-scaling-stroke; }
-.mandala .i { fill: none; stroke: url(#iri); stroke-width: 1.1; vector-effect: non-scaling-stroke; }
-.mandala .acid { fill: none; stroke: var(--acid); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
-.mandala .dot { fill: var(--acid); }
-.mandala g { transform-box: view-box; transform-origin: 50% 50%; }
-.mandala .m-a { animation: turn 160s linear infinite; }
-.mandala .m-b { animation: turn 120s linear infinite reverse; }
-.mandala .m-c { animation: turn 90s linear infinite; }
-.mandala .m-d { animation: breathe 14s ease-in-out infinite alternate; }
-.mandala .lon { animation: spinlon 9s ease-in-out infinite alternate; }
-@keyframes hue { to { filter: hue-rotate(360deg); } }
-@keyframes breathe { to { scale: 1.18; } }
-.hero .halo { position: absolute; inset: 12%; border-radius: 50%; z-index: -1; filter: blur(40px); opacity: .5;
-  background: conic-gradient(from 0deg, rgba(197,238,34,.5), rgba(63,240,255,.35), rgba(155,107,255,.45), rgba(255,79,216,.3), rgba(197,238,34,.5)); }
-.mandala-wrap { position: relative; isolation: isolate; }
+/* ---------- hero: the three-body orbit ---------- */
+.orbit { position: relative; margin: 0 0 0 auto; width: 100%; max-width: 520px; aspect-ratio: 1; min-width: 0; touch-action: pan-y; }
+.orbit img, .orbit canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block;
+  -webkit-mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); mask-image: radial-gradient(closest-side, #000 62%, transparent 100%); }
+.orbit img { mix-blend-mode: screen; transition: opacity 1.4s ease; }
+.orbit canvas { opacity: 0; transition: opacity 1.4s ease; }
+.orbit.live canvas { opacity: 1; }
+.orbit.live img { opacity: 0; }
+.orbit figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 1rem; color: var(--dim); }
+.orbit figcaption .orbit-n { color: var(--acid); }
 @media (max-width: 860px) {
-  .mandala-wrap { order: -1; width: min(240px, 62vw); }
-  .mandala { margin: 0; }
+  .orbit { order: -1; margin: 0 auto; max-width: none; aspect-ratio: 4 / 3; max-height: 340px; }
+  .orbit img, .orbit canvas { -webkit-mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 100%); mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 100%); }
 }
+
+/* ---------- 1992: pixel labels, flyer type, copper bars ---------- */
+.px { font-family: "Silkscreen", var(--mono); font-size: .68rem; letter-spacing: .06em; text-transform: uppercase; line-height: 1.3; }
+.flyer { position: relative; display: inline-block; isolation: isolate; }
+.flyer .echo { position: absolute; left: .06em; top: .06em; z-index: -1; color: transparent; -webkit-text-stroke: 1px rgba(197,238,34,.55);
+  text-shadow: none; pointer-events: none; }
+.flyer .echo::after { content: "hdslave"; position: absolute; left: .06em; top: .06em; -webkit-text-stroke: 1px rgba(255,79,216,.4); }
+.sec-head .num, .index-strip a .mono, .hero .kicker, .screen figcaption { font-family: "Silkscreen", var(--mono); letter-spacing: .06em; }
+.sec-head { position: relative; }
+.sec-head::after { /* copper bar: a raster line in the palette under each heading */
+  content: ""; position: absolute; left: 0; top: -1px; width: min(220px, 40%); height: 2px;
+  background: linear-gradient(90deg, #c5ee22, #3ff0ff, #9b6bff, #ff4fd8); }
+.ticker { background:
+  linear-gradient(180deg, rgba(197,238,34,.10), rgba(63,240,255,.06) 30%, rgba(155,107,255,.06) 70%, rgba(255,79,216,.10)),
+  repeating-linear-gradient(0deg, rgba(255,255,255,.035) 0 1px, transparent 1px 3px); }
+
+/* ---------- scroll reveals: only with scripts on, never with reduced motion ---------- */
+.js-reveal .rv { opacity: 0; transform: translate3d(0, 22px, 0); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); transition-delay: var(--rv-d, 0s); }
+.js-reveal .rv.in { opacity: 1; transform: none; }
 
 /* ---------- framed screenshots ---------- */
 .screen { position: relative; margin: 0; min-width: 0; }
