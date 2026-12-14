@@ -57,9 +57,10 @@
     "float f=fbm(p+2.4*r);" +
     /* plasma hue through the warp, contour lines with a slight split per colour channel */
     "vec3 film=pal(f*1.6+.7*length(q)-.3*r.x+t*.2);" +
-    "vec3 k=abs(fract((vec3(f)+vec3(-.005,0.,.005))*17.)-.5);vec3 line=1.-smoothstep(0.,.075,k);" +
+    "float line=1.-smoothstep(0.,.07,abs(fract(f*17.)-.5));" +
+    "float edge=1.-smoothstep(0.,.05,abs(fract(f*17.+.09)-.5));" + /* a thin second line in the next hue: oil-film shimmer */
     "float glow=smoothstep(.42,.95,f);" +
-    "vec3 bg=vec3(.043,.043,.047);vec3 col=bg+film*glow*glow*.2+line*film*(.07+.3*glow);" +
+    "vec3 bg=vec3(.043,.043,.047);vec3 col=bg+film*glow*glow*.24+line*film*(.06+.3*glow)+edge*pal(f*1.6+.7*length(q)+.28+t*.2)*(.03+.12*glow);" +
     "float vg=1.-smoothstep(.15,1.2,length((uv-vec2(.35,.25))*vec2(.75,1.)));col=mix(bg,col,.3+.7*vg);" +
     "col+=(h(gl_FragCoord.xy+fract(T*7.))-.5)/255.;gl_FragColor=vec4(col,1.);}";
 
@@ -111,8 +112,8 @@
   /* ---------------- 2. hero: figure-eight three-body orbit ---------------- */
   var FB_FS = PREC + "uniform sampler2D P;uniform float Z,A,D,K;varying vec2 v;" +
     "void main(){vec2 d=v-.5;d.x*=K;float c=cos(A),s=sin(A);d=mat2(c,-s,s,c)*d/Z;d.x/=K;" +
-    "vec3 col=texture2D(P,d+.5).rgb;col=mix(col,col.gbr,.012);" + /* old light slowly drifts in hue */
-    "gl_FragColor=vec4(max(col*D-1.6/255.,0.),1.);}";
+    "vec3 col=texture2D(P,d+.5).rgb;col=mix(col,col.gbr,.003);" + /* old light slowly drifts in hue */
+    "gl_FragColor=vec4(max(col*D-.6/255.,0.),1.);}";
   var PT_VS = "attribute vec4 p;uniform vec2 S;uniform mat2 M;uniform float Z;varying vec3 c;" +
     "void main(){gl_Position=vec4((M*p.xy)*S,0.,1.);gl_PointSize=Z;" +
     "vec3 A=vec3(.77,.93,.13),B=vec3(.25,.94,1.),C=vec3(1.,.31,.85);float w=p.z;" +
@@ -235,7 +236,7 @@
       gl.bindFramebuffer(gl.FRAMEBUFFER, fbo[nxt]); gl.viewport(0, 0, W, H);
       gl.disable(gl.BLEND);
       gl.useProgram(fb.p); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex[cur]);
-      gl.uniform1i(fb.u.P, 0); gl.uniform1f(fb.u.Z, 1.0018); gl.uniform1f(fb.u.A, 0.0011); gl.uniform1f(fb.u.D, 0.962); gl.uniform1f(fb.u.K, aspect);
+      gl.uniform1i(fb.u.P, 0); gl.uniform1f(fb.u.Z, 1.0006); gl.uniform1f(fb.u.A, 0.0005); gl.uniform1f(fb.u.D, 0.993); gl.uniform1f(fb.u.K, aspect);
       drawQuad();
       gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE);
       gl.useProgram(pt.p);
