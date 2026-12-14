@@ -4,7 +4,7 @@ The hdslave website, served free by GitHub Pages at https://hdslave.github.io
 
 | Page | File |
 | --- | --- |
-| Home | `index.html` |
+| Home (acid landing: DriftOS, DriftNet, plug-ins, Quest) | `index.html`, `assets/rave.css` |
 | Downloads | `downloads/index.html` |
 | DriftOS Quest manual | `quest/` (copied from DriftOS, don't edit here) |
 | Styles and download lists | `assets/site.css`, `assets/site.js` |
