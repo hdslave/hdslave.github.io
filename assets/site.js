@@ -175,16 +175,36 @@
       : "This list is checked against GitHub every hour" + (data.updated_at ? " and last changed " + new Date(data.updated_at).toLocaleString() : "") + ".";
   }
 
+  // Landing page: version tags on [data-latest="Repo"], and download buttons
+  // a[data-asset="Repo"][data-match="regex"] pointed at the newest matching file.
+  function renderLive(data) {
+    var by = {};
+    data.projects.forEach(function (p) { by[p.name] = p; });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-latest]"), function (n) {
+      var p = by[n.getAttribute("data-latest")];
+      if (p && p.latest) n.textContent = p.latest.tag;
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("a[data-asset][data-match]"), function (a) {
+      var p = by[a.getAttribute("data-asset")], re;
+      try { re = new RegExp(a.getAttribute("data-match"), "i"); } catch (e) { return; }
+      if (!p || !p.latest) return;
+      var hit = p.latest.assets.filter(function (x) { return re.test(x.name); })[0];
+      if (hit) { a.href = hit.url; a.title = hit.name + " (" + size(hit.size) + ")"; }
+    });
+  }
+
   var targets = {
     downloads: document.getElementById("downloads"),
     tiles: document.getElementById("project-tiles"),
-    driftos: document.getElementById("driftos-latest")
+    driftos: document.getElementById("driftos-latest"),
+    live: document.querySelector("[data-latest], a[data-asset]")
   };
-  if (!targets.downloads && !targets.tiles && !targets.driftos) return;
+  if (!targets.downloads && !targets.tiles && !targets.driftos && !targets.live) return;
   load().then(function (data) {
     if (targets.downloads) renderDownloads(targets.downloads, data);
     if (targets.tiles) renderTiles(targets.tiles, data);
     if (targets.driftos) renderDriftOS(targets.driftos, data);
+    if (targets.live) renderLive(data);
   }).catch(function () {
     var s = document.getElementById("data-status");
     if (s) s.textContent = "Couldn't reach GitHub just now. The Releases links above still work.";
