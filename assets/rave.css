@@ -150,7 +150,7 @@ h2.big em { font-style: normal; color: var(--acid); }
 .chip.sp { border-color: var(--acid); color: var(--acid); }
 .chip.mpc { border-color: var(--magenta); color: var(--magenta); }
 .chip.desk { border-color: var(--cyan); color: var(--cyan); }
-.plug .ver { position: absolute; top: .9rem; right: 1rem; font-size: .72rem; color: var(--muted); }
+.plug .ver { font-size: .72rem; color: var(--muted); letter-spacing: .04em; min-height: 1em; }
 .plug.all { border: 2px dashed var(--acid); background: rgba(197,238,34,.06); }
 
 .more { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; margin-top: 1.5rem; }
