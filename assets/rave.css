@@ -272,6 +272,13 @@ body { background: transparent; }
 .r-4x3 .well { aspect-ratio: 4 / 3; }
 .r-web .well { aspect-ratio: 1250 / 880; }
 .r-poster .well { aspect-ratio: 2 / 3; }
+.r-app .well { aspect-ratio: 1580 / 1352; }
+/* a Mac window: its own rounded corners and shadow, no screen bezel */
+.screen.app .well { overflow: visible; border: 0; border-radius: 0; background: none; box-shadow: none; }
+.screen.app .well::after { display: none; }
+.screen.app img { filter: drop-shadow(0 18px 36px rgba(0,0,0,.55)) drop-shadow(0 0 1px rgba(255,255,255,.18)); }
+.screen.sub { width: 62%; margin: clamp(.9rem, 2.4vw, 1.3rem) 0 0 auto; }
+@media (max-width: 480px) { .screen.sub { width: 100%; } }
 .plug .screen .well { border-radius: 12px; }
 .shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: .8rem; }
 @media (max-width: 480px) { .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } .shots .screen:nth-child(3) { display: none; } }
