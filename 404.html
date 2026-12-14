@@ -5,17 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Not found · hdslave</title>
 <meta name="description" content="Page not found.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=JetBrains+Mono&family=Silkscreen&display=swap">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/bar.css">
 </head>
 <body>
-<header class="nav"><div class="nav-inner">
-  <a class="brand" href="/">hdslave</a>
-  <a class="link" href="/">Home</a>
-  <a class="link" href="/downloads/">Downloads</a>
-  <a class="link" href="/quest/">DriftOS Quest</a>
-  <a class="link" href="https://github.com/hdslave">GitHub</a>
-  <a class="link" href="https://discord.gg/vUWnj4nGCv">Discord</a>
+<!-- sitebar -->
+<header class="sitebar"><div class="sb-wrap">
+  <a class="sb-logo" href="/" aria-label="hdslave, home"><svg viewBox="-10 -10 20 20" aria-hidden="true"><path d="M0-9 1.6-1.6 9 0 1.6 1.6 0 9-1.6 1.6-9 0-1.6-1.6Z" fill="#c5ee22"/></svg>hdslave</a>
+  <nav class="sb-nav" aria-label="Site"><a href="/">Home</a><a href="/quest/">Drift Quest</a><a href="/#driftos" data-sec="driftos">DriftOS</a><a href="/#driftnet" data-sec="driftnet">DriftNet</a><a href="/#plugins" data-sec="plugins">Plug-ins</a><a href="/downloads/">Downloads</a></nav>
+  <div class="sb-ext"><a href="https://github.com/hdslave">GitHub <span aria-hidden="true">↗</span></a><a href="https://discord.gg/vUWnj4nGCv">Discord <span aria-hidden="true">↗</span></a></div>
+  <a class="sb-quest" href="/quest/">Drift Quest</a>
+  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="Site menu"><a href="/">Home</a><a href="/quest/">Drift Quest<small>Manual</small></a><a href="/#driftos" data-sec="driftos">DriftOS<small>SP-16</small></a><a href="/#driftnet" data-sec="driftnet">DriftNet<small>Mac</small></a><a href="/#plugins" data-sec="plugins">Plug-ins<small>CLAP</small></a><a href="/downloads/">Downloads<small>Latest</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
 </div></header>
+<!-- /sitebar -->
 <main>
   <section class="hero">
     <h1>Not found</h1>
@@ -26,5 +31,6 @@
   <span>hdslave · <a href="https://github.com/hdslave">github.com/hdslave</a></span>
   <span>Downloads come from each project's GitHub releases.</span>
 </div></footer>
+<script src="/assets/bar.js" defer></script>
 </body>
 </html>
