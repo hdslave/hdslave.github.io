@@ -11,6 +11,9 @@
   if (bench) {
     /* time every animation frame, GPU included (finish waits for it), and show the result.
        ?fxbench=old runs the hero from before the flow-line engine, for comparison. */
+    /* a timing run always animates, even where the system asks for reduced motion */
+    var mm0 = window.matchMedia && window.matchMedia.bind(window);
+    if (mm0) window.matchMedia = function (q) { var r = mm0(q); return /reduced-motion/.test(q) ? { matches: false, media: q, addListener: function () {}, removeListener: function () {}, addEventListener: function () {}, removeEventListener: function () {} } : r; };
     var gls = [], ms = [], og = HTMLCanvasElement.prototype.getContext, raf0 = window.requestAnimationFrame.bind(window), cur = -1, acc = 0, t0b = performance.now();
     HTMLCanvasElement.prototype.getContext = function (t, o) { var c = og.call(this, t, o); if (c && /webgl/.test(t) && gls.indexOf(c) < 0) gls.push(c); return c; };
     window.requestAnimationFrame = function (cb) {
