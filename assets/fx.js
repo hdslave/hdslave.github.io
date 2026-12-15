@@ -28,7 +28,8 @@
       var m = ms.slice().sort(function (a, b) { return a - b; }), sum = 0;
       for (var i = 0; i < m.length; i++) sum += m[i];
       var r = m.length ? "frames " + m.length + " · avg " + (sum / m.length).toFixed(2) + " ms · p95 " + m[Math.floor(m.length * 0.95)].toFixed(2) + " ms" : "no frames";
-      var d = document.createElement("output"); d.id = "fxbench"; d.textContent = "fxbench " + (/fxbench=old/.test(location.search) ? "old" : "new") + " · " + r;
+      var d = document.createElement("output"); d.id = "fxbench"; var fs = window.fxStatus || {};
+      d.textContent = "fxbench " + (/fxbench=old/.test(location.search) ? "old" : "new") + " · " + r + " · hero " + (fs.orbit || "?") + " · bg " + (fs.bg || "?") + (document.hidden ? " · hidden" : "") + (mm0 && mm0("(prefers-reduced-motion: reduce)").matches ? " · system asks reduced motion" : "");
       d.style.cssText = "position:fixed;left:8px;bottom:8px;z-index:99;background:#000;color:#c5ee22;font:12px monospace;padding:6px 8px";
       document.body.appendChild(d);
     }, 9000);
