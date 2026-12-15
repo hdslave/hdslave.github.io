@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono&family=Silkscreen&display=swap">
-<link rel="stylesheet" href="/assets/bar.css?v=3u">
-<link rel="stylesheet" href="/assets/rave.css?v=3u">
+<link rel="stylesheet" href="/assets/bar.css?v=3v">
+<link rel="stylesheet" href="/assets/rave.css?v=3v">
 <link rel="preload" as="image" href="/assets/orbit-still.webp">
 </head>
 <body>
@@ -39,9 +39,8 @@
           <a class="btn glassy" href="#get">Get DriftOS</a>
         </div>
       </div>
-      <figure class="orbit">
-        <img class="orbit-still" src="/assets/orbit-still.webp" width="1040" height="1040" alt="" decoding="async">
-        <figcaption class="px"><span>Figure-eight three-body orbit</span><span class="orbit-n">still</span></figcaption>
+      <figure class="orbit" data-system="vortex">
+        <figcaption class="px"><span>16 vortices on a 16-step pattern</span><span class="orbit-n">still</span></figcaption>
       </figure>
     </div>
     <nav class="index-strip n5" aria-label="Sections"><ol>
@@ -123,7 +122,7 @@
 
     <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="plugins">
       <div class="sec-head"><span class="num">03</span><h2>Plug-ins</h2><span class="meta mono">CLAP instruments for the SP-16</span></div>
-      <p class="lead">Six hdslave plug-ins come on the DriftOS stick, each with its own page on the SP-16 screen. Each one links to its source, builds and release notes.</p>
+      <p class="lead">Six hdslave plug-ins come on the DriftOS stick, each with its own page on the SP-16 screen, and six more MPC Sample plug-ins are planned as ports. Each one links to its source, builds and release notes.</p>
 
       <div class="group" data-reveal=":scope > .group-head, :scope > .plugs > .plug">
         <div class="group-head"><h3>On the DriftOS stick</h3><span class="mono">Six plug-ins, ready on the SP-16</span></div>
@@ -174,6 +173,61 @@
           <h4>Machine</h4>
           <p>A multi-machine synthesizer in the style of Elektron's machines: 4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices and a resonator kick.</p>
           <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        </div>
+      </div>
+
+      <div class="group" style="margin-top:clamp(1.6rem,4vw,2.6rem)" data-reveal=":scope > .group-head, :scope > .lead, :scope > .plugs > .plug">
+        <div class="group-head"><h3>Coming soon: SP-16 ports</h3><span class="mono">Six MPC Sample plug-ins, planned for DriftOS</span></div>
+        <p class="lead">These six run on the Akai MPC Sample today. They are shown here because SP-16 ports are planned; they are not on the DriftOS stick yet.</p>
+        <div class="plugs">
+        <a class="plug" href="https://github.com/hdslave/hdslave-Foundry-Drum-Machine">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/foundry.webp" alt="Foundry's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">07</span><span class="ver" data-latest="hdslave-Foundry-Drum-Machine"></span></div>
+          <h4>Foundry</h4>
+          <p>A 16-voice 808/909/606-style drum machine with kick side chain, reverb, delay and a bus compressor.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-MoonBass-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/moonbass.webp" alt="MoonBass's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">08</span><span class="ver" data-latest="hdslave-MoonBass-Synth"></span></div>
+          <h4>MoonBass</h4>
+          <p>An analog-style kick drum synthesizer in the ModBase 09 and MBase 11 style, with every parameter paged out.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Psychic-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/psychic.webp" alt="Psychic's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">09</span><span class="ver" data-latest="hdslave-Psychic-Synth"></span></div>
+          <h4>Psychic</h4>
+          <p>A generative analog-style synthesizer with a Labyrinth panel and flow and two corruptible 8-bit sequencers.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Mystik-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/mystik.webp" alt="Mystik's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">10</span><span class="ver" data-latest="hdslave-Mystik-Synth"></span></div>
+          <h4>Mystik</h4>
+          <p>A west-coast hand drum struck through a modelled vactrol low-pass gate, with a six-mode sequencer and its own screen page.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Necronomicon-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/necronomicon.webp" alt="Necronomicon's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">11</span><span class="ver" data-latest="hdslave-Necronomicon-Synth"></span></div>
+          <h4>Necronomicon</h4>
+          <p>A polyrhythmic subharmonic synthesizer with a Subharmonicon panel and flow.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
+          <span class="go">View on GitHub →</span>
+        </a>
+        <a class="plug" href="https://github.com/hdslave/hdslave-Nexus-Synth">
+          <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/nexus.webp" alt="Nexus's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
+          <div class="top"><span class="mono">12</span><span class="ver" data-latest="hdslave-Nexus-Synth"></span></div>
+          <h4>Nexus</h4>
+          <p>Mutable Instruments Plaits' 24 models as a polyphonic synth, with two ADSRs, two LFOs, a filter and two modulation matrices.</p>
+          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 port planned</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         </div>
@@ -274,8 +328,8 @@
   </nav>
 </div></footer>
 
-<script src="/assets/site.js?v=3u" defer></script>
-<script src="/assets/bar.js?v=3u" defer></script>
-<script src="/assets/fx.js" defer></script>
+<script src="/assets/site.js?v=3v" defer></script>
+<script src="/assets/bar.js?v=3v" defer></script>
+<script src="/assets/fx.js?v=4a" defer></script>
 </body>
 </html>
