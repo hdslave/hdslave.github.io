@@ -3,7 +3,7 @@
       rendered at a fraction of screen size and capped at 30 frames a second.
    2. The hero: one flow-line engine shared by every page, with a different physical system
       and its own look on each (see SYSTEMS and LOOKS below): long-exposure streaks on hdslave,
-      glowing ink on DriftOS, an LED dot-matrix on hdslaveOS. Physics runs on the CPU, drawing on the GPU.
+      lit water on DriftOS, an LED dot-matrix on hdslaveOS. Physics runs on the CPU, drawing on the GPU.
    Both stop when the tab is hidden, the hero stops when it is off screen, and with reduced
    motion each draws one still frame. Add ?fxbench to a page to time its frames. */
 (function () {
@@ -164,11 +164,21 @@
   var OUT2_FS = PREC + "uniform sampler2D P;varying vec2 v;void main(){vec2 d=v-.5;vec2 o=d*dot(d,d)*.07;" +
     "vec3 c=vec3(texture2D(P,v+o).r,texture2D(P,v).g,texture2D(P,v-o).b);c=1.-exp(-c*1.8);" +
     "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
-  /* ink: dots that glow into each other, with the brightest parts lifting toward white like liquid chrome */
-  var OUT_INK_FS = PREC + "uniform sampler2D P;uniform vec2 TX;varying vec2 v;vec3 t(vec2 o){return texture2D(P,v+o*TX).rgb;}" +
-    "void main(){vec3 c=t(vec2(0.));vec3 b=(t(vec2(3.,0.))+t(vec2(-3.,0.))+t(vec2(0.,3.))+t(vec2(0.,-3.))+t(vec2(5.,5.))+t(vec2(-5.,-5.))+t(vec2(5.,-5.))+t(vec2(-5.,5.)))*.125;" +
-    "c=1.-exp(-(c*1.7+b*1.5));float l=max(c.r,max(c.g,c.b));c=mix(c,vec3(.94,1.,.98),smoothstep(.55,1.,l)*.55);" +
-    "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
+  /* water: the particles are drawn as soft dots into a half-size picture, which this pass reads as the
+     height of a water surface. Five reads give the slope (for the light and the sheen at the edges) and the
+     curvature (bright where the surface would focus light, as caustics do). A few sine ripples move on top. */
+  var OUT_WATER_FS = PREC + "uniform sampler2D P;uniform vec2 TX;uniform float T;varying vec2 v;" +
+    "vec3 s(vec2 o){return texture2D(P,v+o*TX).rgb;}float L(vec3 c){return c.r+c.g+c.b;}" +
+    "void main(){vec3 c0=s(vec2(0.));float h=L(c0),a1=L(s(vec2(1.5,0.))),a0=L(s(vec2(-1.5,0.))),b1=L(s(vec2(0.,1.5))),b0=L(s(vec2(0.,-1.5)));" +
+    "float d=1.-exp(-h*1.6),lap=a1+a0+b1+b0-4.*h;" +
+    "vec2 w=v*vec2(TX.y/TX.x,1.)*11.;" +
+    "vec2 rp=vec2(sin(w.y*1.7+T*1.3)+sin((w.x+w.y)*1.1-T*.9),cos(w.x*1.5-T*1.1)+sin((w.x-w.y)*1.3+T*.7))*.04;" +
+    "vec3 n=normalize(vec3((a0-a1)*1.1+rp.x*d,(b0-b1)*1.1+rp.y*d,.42));" +
+    "vec3 Lg=normalize(vec3(-.45,.55,.7));float sp=pow(max(dot(reflect(-Lg,n),vec3(0.,0.,1.)),0.),56.);" +
+    "float fr=pow(1.-n.z,2.5),ca=clamp(-lap*1.8,0.,1.);" +
+    "vec3 tint=c0*(3./max(h,1e-3));" +
+    "vec3 col=mix(vec3(.004,.06,.09),mix(vec3(.07,.55,.72),tint*.6,.3),d)+ca*vec3(.5,1.,.92)*(.35+d)+fr*vec3(.3,.7,.85)+sp*vec3(1.,1.,.96)*1.2;" +
+    "float a=clamp(smoothstep(.015,.3,d)+sp,0.,1.);gl_FragColor=vec4(col*a,a);}";
   /* LED panel: the picture is drawn at low resolution, then each pixel lights one square LED with a dark gap,
      in five brightness steps, and the unlit LEDs stay faintly visible */
   var OUT_LCD_FS = PREC + "uniform sampler2D P;uniform vec2 G;varying vec2 v;" +
@@ -181,9 +191,9 @@
     /* hdslave: long-exposure hairline streaks in the full acid palette */
     streak: { pal: [.77, .93, .13, .25, .94, 1, .61, .42, 1, 1, .31, .85], draw: "lines", keep: 0.991, guide: 0.0058, gain: 1, out: "disp",
       rgb: ["197,238,34", "64,240,255", "156,107,255", "255,79,216"] },
-    /* DriftOS: glowing dots in aqua, ice and lime that bleed into each other like ink in water */
-    ink: { pal: [.25, .94, 1, .72, 1, .96, .77, .93, .13, .16, .6, .86], draw: "dots", keep: 0.982, guide: 0.0022, gain: 0.55, out: "ink",
-      rgb: ["64,240,255", "184,255,245", "197,238,34", "41,153,219"] },
+    /* DriftOS: a lit water surface, aqua and ice with a touch of lime, at half resolution */
+    water: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .16, .6, .86], draw: "dots", dot: 20, keep: 0.94, guide: 0, gain: 0.16, out: "water", scale: 0.5, markers: false,
+      rgb: ["64,240,255", "153,242,255", "197,238,34", "41,153,219"] },
     /* hdslaveOS: a warm LED dot-matrix panel, amber to red to magenta, like a drum machine's display */
     lcd: { pal: [1, .62, .12, 1, .3, .16, 1, .31, .85, 1, .86, .5], draw: "lines", keep: 0.86, guide: 0.012, gain: 0.5, out: "lcd", cell: 7,
       rgb: ["255,158,31", "255,77,41", "255,79,216", "255,219,128"] }
@@ -284,7 +294,7 @@
         P.put(i, r * Math.cos(th), r * Math.sin(th), 0, 0, 2.5 + 6 * rnd());
       }
       return {
-        name: "16-step vortex ring", look: "ink", half: 1.45, rate: 1, h: 1 / 120, spin: -0.02, spawn: spawn, guide: guide,
+        name: "16-step vortex ring", look: "water", half: 1.45, rate: 1, h: 1 / 120, spin: -0.02, spawn: spawn, guide: guide,
         step: function (dt) {
           t += dt;
           var s = Math.floor(t / STEP) % 16;
@@ -404,7 +414,7 @@
     P.ox.set(P.x); P.oy.set(P.y); P.fresh.fill(0);
     if (!gl) { st.orbit = "no webgl"; still2d(fig, cv, sys, P, cap, look); return; }
     var ln, mk, dc, out, qb;
-    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, look.out === "ink" ? OUT_INK_FS : look.out === "lcd" ? OUT_LCD_FS : OUT2_FS); qb = quad(gl); }
+    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, look.out === "water" ? OUT_WATER_FS : look.out === "lcd" ? OUT_LCD_FS : OUT2_FS); qb = quad(gl); }
     catch (e) { st.orbit = "shader: " + e.message; return; }
     fig.appendChild(cv);
 
@@ -427,11 +437,11 @@
       W = cv.width = w; H = cv.height = h;
       /* the LED look draws into a small picture, one pixel per LED */
       cell = look.cell ? Math.max(4, Math.round(look.cell * dpr)) : 1;
-      FW = Math.ceil(W / cell); FH = Math.ceil(H / cell);
+      FW = Math.ceil(W / cell * (look.scale || 1)); FH = Math.ceil(H / cell * (look.scale || 1));
       if (!tex) { tex = gl.createTexture(); fbo = gl.createFramebuffer(); }
       gl.bindTexture(gl.TEXTURE_2D, tex);
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, FW, FH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-      var filt = cell > 1 ? gl.NEAREST : gl.LINEAR;
+      var filt = cell > 1 ? gl.NEAREST : gl.LINEAR; /* the water's half-size picture is smoothed when stretched */
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filt); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filt);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
@@ -467,15 +477,15 @@
       var c = Math.cos(view), s = Math.sin(view);
       gl.useProgram(ln.p); colours(ln);
       gl.uniformMatrix2fv(ln.u.M, false, [c, s, -s, c]); gl.uniform2f(ln.u.S, sx, sy); gl.uniform1f(ln.u.Z, 1);
-      if (pathBuf) { attrib(pathBuf.b); gl.drawArrays(gl.LINES, 0, pathBuf.n); }
+      if (pathBuf && look.guide) { attrib(pathBuf.b); gl.drawArrays(gl.LINES, 0, pathBuf.n); }
       attrib(vb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, verts.subarray(0, active * 8));
       if (look.draw === "dots") {
         /* each particle as a soft dot where it is now: the second vertex of its streak */
         gl.useProgram(mk.p); colours(mk);
-        gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy); gl.uniform1f(mk.u.Z, 2.6 * dpr); gl.uniform1f(mk.u.Q, 0);
+        gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy); gl.uniform1f(mk.u.Z, (look.dot || 2.6) * dpr * (look.scale || 1)); gl.uniform1f(mk.u.Q, 0);
         gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 32, 16); gl.drawArrays(gl.POINTS, 0, active);
       } else gl.drawArrays(gl.LINES, 0, active * 2);
-      var nm = sys.markers(mbuf);
+      var nm = look.markers === false ? 0 : sys.markers(mbuf);
       gl.useProgram(mk.p); colours(mk);
       gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy);
       gl.uniform1f(mk.u.Z, cell > 1 ? 3 : (sys.square ? 9 : 5) * dpr); gl.uniform1f(mk.u.Q, sys.square ? 1 : 0);
@@ -485,6 +495,7 @@
       gl.useProgram(out.p); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex); gl.uniform1i(out.u.P, 0);
       if (out.u.TX) gl.uniform2f(out.u.TX, 1 / FW, 1 / FH);
       if (out.u.G) gl.uniform2f(out.u.G, FW, FH);
+      if (out.u.T) gl.uniform1f(out.u.T, (performance.now() / 1000) % 3600);
       attrib(qb); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
     function advance(real) {
