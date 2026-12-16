@@ -3,7 +3,7 @@
       rendered at a fraction of screen size and capped at 30 frames a second.
    2. The hero: one flow-line engine shared by every page, with a different physical system
       and its own look on each (see SYSTEMS and LOOKS below): long-exposure streaks on hdslave,
-      lit water on DriftOS, an LED dot-matrix on hdslaveOS. Physics runs on the CPU, drawing on the GPU.
+      16 water pads on DriftOS, an LED dot-matrix on hdslaveOS. Physics runs on the CPU, drawing on the GPU.
    Both stop when the tab is hidden, the hero stops when it is off screen, and with reduced
    motion each draws one still frame. Add ?fxbench to a page to time its frames. */
 (function () {
@@ -147,16 +147,18 @@
      frame draws the segment from where a particle was to where it is), the streaks fade in
      place, and a last pass adds a little chromatic dispersion. Only the physics differs:
        orbit    the figure-eight three-body orbit, with its path traced faintly (hdslave)
-       vortex   sixteen point vortices on a ring, kicked by a 16-step sequence (DriftOS, SP-16)
+       vortex   sixteen point vortices on a ring, kicked by a 16-step sequence (not on a page now)
        pads     a 4x4 lattice of attracting pads that fire bursts on a drum pattern (hdslaveOS)
+       pool     the same 16 pads drawn as water, with each pad a raised square of water (DriftOS, SP-16)
      The page picks one with data-system on the figure, and each system brings its own look (LOOKS). */
   var LINE_VS = "attribute vec4 p;uniform vec2 S;uniform mat2 M;uniform float Z;uniform vec3 A,B,C,D;varying vec3 c;" +
     "void main(){gl_Position=vec4((M*p.xy)*S,0.,1.);gl_PointSize=Z;" +
     "float w=fract(p.z/4.)*4.;" +
     "c=(w<1.?mix(A,B,w):w<2.?mix(B,C,w-1.):w<3.?mix(C,D,w-2.):mix(D,A,w-3.))*p.w;}";
   var LINE_FS = PREC + "varying vec3 c;void main(){gl_FragColor=vec4(c,1.);}";
-  /* markers: a soft dot, or a rounded square for the pads */
+  /* markers: a soft dot, a rounded square for the pads, or (Q 2) a soft rounded mound of water for the water pads */
   var MARK_FS = PREC + "uniform float Q;varying vec3 c;void main(){vec2 d=abs(gl_PointCoord-.5);" +
+    "if(Q>1.5){d*=d;float r=sqrt(sqrt(dot(d,d)));gl_FragColor=vec4(c*(1.-smoothstep(.22,.5,r)),1.);return;}" +
     "float r=Q>.5?max(d.x,d.y):length(d);gl_FragColor=vec4(c*(1.-smoothstep(.2,.5,r))*(Q>.5?.6+.4*smoothstep(.3,.42,r):1.),1.);}";
   var DECAY_FS = PREC + "uniform float K;void main(){gl_FragColor=vec4(K,K,K,0.);}";
   /* Each page has its own look over the same engine (LOOKS below): this pass is the long-exposure
@@ -194,6 +196,10 @@
     /* DriftOS: a lit water surface, aqua and ice with a touch of lime, at half resolution */
     water: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .16, .6, .86], draw: "dots", dot: 20, keep: 0.94, guide: 0, gain: 0.16, out: "water", scale: 0.5, markers: false,
       rgb: ["64,240,255", "153,242,255", "197,238,34", "41,153,219"] },
+    /* DriftOS: hdslaveOS's 16 pads drawn in the water look. pad is each pad's size in world units, drawn as a
+       raised rounded square of water that swells when the pad fires; padGain scales how much water it holds */
+    pool: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .85, .45, 1], draw: "dots", dot: 14, keep: 0.9, guide: 0, gain: 0.065, out: "water", scale: 0.5,
+      pad: 0.32, padGain: 0.09, rgb: ["64,240,255", "153,242,255", "197,238,34", "216,115,255"] },
     /* hdslaveOS: a warm LED dot-matrix panel, amber to red to magenta, like a drum machine's display */
     lcd: { pal: [1, .62, .12, 1, .3, .16, 1, .31, .85, 1, .86, .5], draw: "lines", keep: 0.86, guide: 0.012, gain: 0.5, out: "lcd", cell: 7,
       rgb: ["255,158,31", "255,77,41", "255,79,216", "255,219,128"] }
@@ -385,6 +391,9 @@
     }
   };
 
+  /* DriftOS: the hdslaveOS pads, as water */
+  SYSTEMS.pool = function (P) { var s = SYSTEMS.pads(P); s.name = "16 water pads"; s.look = "pool"; s.spin = 0.004; return s; };
+
   function particles(N) {
     var P = { n: N, x: new Float32Array(N), y: new Float32Array(N), ox: new Float32Array(N), oy: new Float32Array(N),
       vx: new Float32Array(N), vy: new Float32Array(N), life: new Float32Array(N), hue: new Float32Array(N),
@@ -420,6 +429,7 @@
 
     var active = N, verts = new Float32Array(N * 8), mbuf = new Float32Array(16 * 4), pathBuf = null;
     var vb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, vb); gl.bufferData(gl.ARRAY_BUFFER, verts.byteLength, gl.DYNAMIC_DRAW);
+    var maxPt = gl.getParameter(gl.ALIASED_POINT_SIZE_RANGE)[1] || 64;
     var mb = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, mb); gl.bufferData(gl.ARRAY_BUFFER, mbuf.byteLength, gl.DYNAMIC_DRAW);
     if (sys.guide) {
       /* the faint hairline drawing under the streaks; steady because it is redrawn every frame */
@@ -486,9 +496,10 @@
         gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 32, 16); gl.drawArrays(gl.POINTS, 0, active);
       } else gl.drawArrays(gl.LINES, 0, active * 2);
       var nm = look.markers === false ? 0 : sys.markers(mbuf);
+      if (look.pad) for (var j = 0; j < nm; j++) mbuf[4 * j + 3] *= look.padGain;
       gl.useProgram(mk.p); colours(mk);
       gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy);
-      gl.uniform1f(mk.u.Z, cell > 1 ? 3 : (sys.square ? 9 : 5) * dpr); gl.uniform1f(mk.u.Q, sys.square ? 1 : 0);
+      gl.uniform1f(mk.u.Z, look.pad ? Math.min(maxPt, look.pad * sx * FW / 2) : cell > 1 ? 3 : (sys.square ? 9 : 5) * dpr); gl.uniform1f(mk.u.Q, look.pad ? 2 : sys.square ? 1 : 0);
       attrib(mb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, mbuf.subarray(0, nm * 4)); gl.drawArrays(gl.POINTS, 0, nm);
       gl.disable(gl.BLEND);
       gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H);
