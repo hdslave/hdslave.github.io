@@ -181,6 +181,28 @@
     "vec3 tint=c0*(3./max(h,1e-3));" +
     "vec3 col=mix(vec3(.004,.06,.09),mix(vec3(.07,.55,.72),tint*.6,.3),d)+ca*vec3(.5,1.,.92)*(.35+d)+fr*vec3(.3,.7,.85)+sp*vec3(1.,1.,.96)*1.2;" +
     "float a=clamp(smoothstep(.015,.3,d)+sp,0.,1.);gl_FragColor=vec4(col*a,a);}";
+  /* DriftOS pool: the same height-field water as above, now filling a rounded-square pool. Under it lies a
+     lit floor with a moving web of caustics (two layers of a warped sin grid), seen through the surface so
+     the pads and splashes bend it. The pads are soft mounds of water; the edge fades into the page. */
+  var OUT_POOL_FS = PREC + "uniform sampler2D P;uniform vec2 TX;uniform float T;varying vec2 v;" +
+    "vec3 s(vec2 o){return texture2D(P,v+o*TX).rgb;}float L(vec3 c){return c.r+c.g+c.b;}" +
+    "float cw(vec2 p,float t){for(int i=0;i<3;i++){float f=float(i);vec2 o=p;" +
+    "p+=.5*vec2(sin(o.y*1.1+t*(.4+.1*f)+f),sin(o.x*1.2-t*(.35+.1*f)+2.*f));}" +
+    "return pow(max(0.,1.-abs(sin(p.x)*sin(p.y))*2.2),6.);}" +
+    "void main(){vec3 c0=s(vec2(0.));float h=L(c0),a1=L(s(vec2(1.5,0.))),a0=L(s(vec2(-1.5,0.))),b1=L(s(vec2(0.,1.5))),b0=L(s(vec2(0.,-1.5)));" +
+    "float d=1.-exp(-h*1.4),lap=a1+a0+b1+b0-4.*h;" +
+    "vec2 q=(v-.5)*vec2(TX.y/TX.x,1.),w=q*9.;" +
+    "vec2 rp=vec2(sin(w.y*1.3+T*.9)+sin((w.x+w.y)*.9-T*.7),cos(w.x*1.2-T*.8)+sin((w.x-w.y)*1.1+T*.6))*.03;" +
+    "vec3 n=normalize(vec3(vec2(a0-a1,b0-b1)*1.1+rp*(.4+d),.42));" +
+    "vec2 f=q*12.+n.xy*(.12+.9*d);float k=cw(f,T)*.75+cw(f*1.6+vec2(3.1,1.7),T*1.3)*.35;" +
+    "vec2 e=q*q;float r=sqrt(sqrt(dot(e,e)));" +
+    "vec3 col=mix(vec3(.01,.11,.16),vec3(0.,.02,.05),smoothstep(.1,.5,r))+k*vec3(.2,.7,.75)*(1.-.6*smoothstep(.2,.5,r));" +
+    "vec3 body=vec3(.0325,.2925,.39)+c0*(.7875/max(h,1e-3));" +
+    "col=mix(col,body+k*vec3(.18,.48,.48),d*.85);" +
+    "col+=clamp(-lap*1.8,0.,1.)*vec3(.5,1.,.92)*(.3+d);" +
+    "col+=pow(1.-n.z,2.5)*vec3(.3,.7,.85)*(.3+d);" +
+    "vec3 Lg=normalize(vec3(-.45,.55,.7));col+=pow(max(dot(reflect(-Lg,n),vec3(0.,0.,1.)),0.),64.)*vec3(1.,1.,.95)*(.15+d);" +
+    "float a=1.-smoothstep(.36,.5,r);gl_FragColor=vec4(col*a,a);}";
   /* LED panel: the picture is drawn at low resolution, then each pixel lights one square LED with a dark gap,
      in five brightness steps, and the unlit LEDs stay faintly visible */
   var OUT_LCD_FS = PREC + "uniform sampler2D P;uniform vec2 G;varying vec2 v;" +
@@ -196,10 +218,10 @@
     /* DriftOS: a lit water surface, aqua and ice with a touch of lime, at half resolution */
     water: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .16, .6, .86], draw: "dots", dot: 20, keep: 0.94, guide: 0, gain: 0.16, out: "water", scale: 0.5, markers: false,
       rgb: ["64,240,255", "153,242,255", "197,238,34", "41,153,219"] },
-    /* DriftOS: hdslaveOS's 16 pads drawn in the water look. pad is each pad's size in world units, drawn as a
+    /* DriftOS: hdslaveOS's 16 pads as water in a lit pool (OUT_POOL_FS). pad is each pad's size in world units, drawn as a
        raised rounded square of water that swells when the pad fires; padGain scales how much water it holds */
-    pool: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .85, .45, 1], draw: "dots", dot: 14, keep: 0.9, guide: 0, gain: 0.065, out: "water", scale: 0.5,
-      pad: 0.32, padGain: 0.09, rgb: ["64,240,255", "153,242,255", "197,238,34", "216,115,255"] },
+    pool: { pal: [.25, .94, 1, .6, .95, 1, .77, .93, .13, .85, .45, 1], draw: "dots", dot: 14, keep: 0.9, guide: 0, gain: 0.065, out: "pool", scale: 0.5,
+      pad: 0.32, padGain: 0.12, rgb: ["64,240,255", "153,242,255", "197,238,34", "216,115,255"] },
     /* hdslaveOS: a warm LED dot-matrix panel, amber to red to magenta, like a drum machine's display */
     lcd: { pal: [1, .62, .12, 1, .3, .16, 1, .31, .85, 1, .86, .5], draw: "lines", keep: 0.86, guide: 0.012, gain: 0.5, out: "lcd", cell: 7,
       rgb: ["255,158,31", "255,77,41", "255,79,216", "255,219,128"] }
@@ -392,7 +414,7 @@
   };
 
   /* DriftOS: the hdslaveOS pads, as water */
-  SYSTEMS.pool = function (P) { var s = SYSTEMS.pads(P); s.name = "16 water pads"; s.look = "pool"; s.spin = 0.004; return s; };
+  SYSTEMS.pool = function (P) { var s = SYSTEMS.pads(P); s.name = "16 water pads"; s.look = "pool"; s.spin = 0; s.view = 0; return s; };
 
   function particles(N) {
     var P = { n: N, x: new Float32Array(N), y: new Float32Array(N), ox: new Float32Array(N), oy: new Float32Array(N),
@@ -423,7 +445,7 @@
     P.ox.set(P.x); P.oy.set(P.y); P.fresh.fill(0);
     if (!gl) { st.orbit = "no webgl"; still2d(fig, cv, sys, P, cap, look); return; }
     var ln, mk, dc, out, qb;
-    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, look.out === "water" ? OUT_WATER_FS : look.out === "lcd" ? OUT_LCD_FS : OUT2_FS); qb = quad(gl); }
+    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, look.out === "pool" ? OUT_POOL_FS : look.out === "water" ? OUT_WATER_FS : look.out === "lcd" ? OUT_LCD_FS : OUT2_FS); qb = quad(gl); }
     catch (e) { st.orbit = "shader: " + e.message; return; }
     fig.appendChild(cv);
 
@@ -440,7 +462,7 @@
       pathBuf = { b: gl.createBuffer(), n: ns * 2 };
       gl.bindBuffer(gl.ARRAY_BUFFER, pathBuf.b); gl.bufferData(gl.ARRAY_BUFFER, pv, gl.STATIC_DRAW);
     }
-    var W = 0, H = 0, FW = 0, FH = 0, cell = 1, tex = null, fbo = null, bright = 0.1, dpr = Math.min(window.devicePixelRatio || 1, small ? 1.25 : 1.5), view = -0.35;
+    var W = 0, H = 0, FW = 0, FH = 0, cell = 1, tex = null, fbo = null, bright = 0.1, dpr = Math.min(window.devicePixelRatio || 1, small ? 1.25 : 1.5), view = sys.view != null ? sys.view : -0.35;
     function size() {
       var r = cv.getBoundingClientRect(), w = Math.max(64, Math.round(r.width * dpr)), h = Math.max(64, Math.round(r.height * dpr));
       if (w === W && h === H) return;
