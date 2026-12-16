@@ -2,7 +2,8 @@
    1. A fixed background shader: domain-warped noise drawn as thin iridescent contour lines,
       rendered at a fraction of screen size and capped at 30 frames a second.
    2. The hero: one flow-line engine shared by every page, with a different physical system
-      on each (see SYSTEMS below). Physics runs on the CPU, drawing on the GPU.
+      and its own look on each (see SYSTEMS and LOOKS below): long-exposure streaks on hdslave,
+      glowing ink on DriftOS, an LED dot-matrix on hdslaveOS. Physics runs on the CPU, drawing on the GPU.
    Both stop when the tab is hidden, the hero stops when it is off screen, and with reduced
    motion each draws one still frame. Add ?fxbench to a page to time its frames. */
 (function () {
@@ -148,20 +149,45 @@
        orbit    the figure-eight three-body orbit, with its path traced faintly (hdslave)
        vortex   sixteen point vortices on a ring, kicked by a 16-step sequence (DriftOS, SP-16)
        pads     a 4x4 lattice of attracting pads that fire bursts on a drum pattern (hdslaveOS)
-     The page picks one with data-system on the figure. */
-  var LINE_VS = "attribute vec4 p;uniform vec2 S;uniform mat2 M;uniform float Z;varying vec3 c;" +
+     The page picks one with data-system on the figure, and each system brings its own look (LOOKS). */
+  var LINE_VS = "attribute vec4 p;uniform vec2 S;uniform mat2 M;uniform float Z;uniform vec3 A,B,C,D;varying vec3 c;" +
     "void main(){gl_Position=vec4((M*p.xy)*S,0.,1.);gl_PointSize=Z;" +
-    "vec3 A=vec3(.77,.93,.13),B=vec3(.25,.94,1.),C=vec3(.61,.42,1.),D=vec3(1.,.31,.85);float w=fract(p.z/4.)*4.;" +
+    "float w=fract(p.z/4.)*4.;" +
     "c=(w<1.?mix(A,B,w):w<2.?mix(B,C,w-1.):w<3.?mix(C,D,w-2.):mix(D,A,w-3.))*p.w;}";
   var LINE_FS = PREC + "varying vec3 c;void main(){gl_FragColor=vec4(c,1.);}";
   /* markers: a soft dot, or a rounded square for the pads */
   var MARK_FS = PREC + "uniform float Q;varying vec3 c;void main(){vec2 d=abs(gl_PointCoord-.5);" +
     "float r=Q>.5?max(d.x,d.y):length(d);gl_FragColor=vec4(c*(1.-smoothstep(.2,.5,r))*(Q>.5?.6+.4*smoothstep(.3,.42,r):1.),1.);}";
-  var GUIDE = 0.0058; /* per frame; the fade's floor is 1/255, so this settles near 0.22 */
   var DECAY_FS = PREC + "uniform float K;void main(){gl_FragColor=vec4(K,K,K,0.);}";
+  /* Each page has its own look over the same engine (LOOKS below): this pass is the long-exposure
+     one, with a little chromatic dispersion toward the edges */
   var OUT2_FS = PREC + "uniform sampler2D P;varying vec2 v;void main(){vec2 d=v-.5;vec2 o=d*dot(d,d)*.07;" +
     "vec3 c=vec3(texture2D(P,v+o).r,texture2D(P,v).g,texture2D(P,v-o).b);c=1.-exp(-c*1.8);" +
     "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
+  /* ink: dots that glow into each other, with the brightest parts lifting toward white like liquid chrome */
+  var OUT_INK_FS = PREC + "uniform sampler2D P;uniform vec2 TX;varying vec2 v;vec3 t(vec2 o){return texture2D(P,v+o*TX).rgb;}" +
+    "void main(){vec3 c=t(vec2(0.));vec3 b=(t(vec2(3.,0.))+t(vec2(-3.,0.))+t(vec2(0.,3.))+t(vec2(0.,-3.))+t(vec2(5.,5.))+t(vec2(-5.,-5.))+t(vec2(5.,-5.))+t(vec2(-5.,5.)))*.125;" +
+    "c=1.-exp(-(c*1.7+b*1.5));float l=max(c.r,max(c.g,c.b));c=mix(c,vec3(.94,1.,.98),smoothstep(.55,1.,l)*.55);" +
+    "gl_FragColor=vec4(c,max(c.r,max(c.g,c.b)));}";
+  /* LED panel: the picture is drawn at low resolution, then each pixel lights one square LED with a dark gap,
+     in five brightness steps, and the unlit LEDs stay faintly visible */
+  var OUT_LCD_FS = PREC + "uniform sampler2D P;uniform vec2 G;varying vec2 v;" +
+    "void main(){vec2 g=v*G;vec3 c=texture2D(P,(floor(g)+.5)/G).rgb;c=1.-exp(-c*2.2);c=floor(c*5.+.35)/5.;" +
+    "vec2 f=abs(fract(g)-.5);float led=1.-smoothstep(.3,.42,max(f.x,f.y));" +
+    "vec3 col=(c+vec3(.06,.035,.03))*led;gl_FragColor=vec4(col,max(col.r,max(col.g,col.b)));}";
+  /* the three looks: palette (four colours round the hue wheel), how particles are drawn, how fast trails fade,
+     the faint guide drawing's strength, and the final pass */
+  var LOOKS = {
+    /* hdslave: long-exposure hairline streaks in the full acid palette */
+    streak: { pal: [.77, .93, .13, .25, .94, 1, .61, .42, 1, 1, .31, .85], draw: "lines", keep: 0.991, guide: 0.0058, gain: 1, out: "disp",
+      rgb: ["197,238,34", "64,240,255", "156,107,255", "255,79,216"] },
+    /* DriftOS: glowing dots in aqua, ice and lime that bleed into each other like ink in water */
+    ink: { pal: [.25, .94, 1, .72, 1, .96, .77, .93, .13, .16, .6, .86], draw: "dots", keep: 0.982, guide: 0.0022, gain: 0.55, out: "ink",
+      rgb: ["64,240,255", "184,255,245", "197,238,34", "41,153,219"] },
+    /* hdslaveOS: a warm LED dot-matrix panel, amber to red to magenta, like a drum machine's display */
+    lcd: { pal: [1, .62, .12, 1, .3, .16, 1, .31, .85, 1, .86, .5], draw: "lines", keep: 0.86, guide: 0.012, gain: 0.5, out: "lcd", cell: 7,
+      rgb: ["255,158,31", "255,77,41", "255,79,216", "255,219,128"] }
+  };
 
   function rnd() { return Math.random(); }
   /* a closed polyline as guide segments: x0, y0, x1, y1, hue per segment */
@@ -215,7 +241,7 @@
         P.put(i, x, y, vx, vy, 4 + 10 * rnd());
       }
       return {
-        name: "Figure-eight three-body orbit", half: 1.7, rate: 0.36, h: 0.0045, spin: 0.012, spawn: spawn, guide: guide,
+        name: "Figure-eight three-body orbit", look: "streak", half: 1.7, rate: 0.36, h: 0.0045, spin: 0.012, spawn: spawn, guide: guide,
         step: function (dt) {
           stepBodies(dt); simT += dt; if (simT >= T) { simT -= T; bodies0(); }
           var b0x = bx[0], b0y = bx[1], b1x = bx[2], b1y = bx[3], b2x = bx[4], b2y = bx[5];
@@ -258,7 +284,7 @@
         P.put(i, r * Math.cos(th), r * Math.sin(th), 0, 0, 2.5 + 6 * rnd());
       }
       return {
-        name: "16-step vortex ring", half: 1.45, rate: 1, h: 1 / 120, spin: -0.02, spawn: spawn, guide: guide,
+        name: "16-step vortex ring", look: "ink", half: 1.45, rate: 1, h: 1 / 120, spin: -0.02, spawn: spawn, guide: guide,
         step: function (dt) {
           t += dt;
           var s = Math.floor(t / STEP) % 16;
@@ -320,7 +346,7 @@
         }
       }
       return {
-        name: "4x4 pad lattice", half: 1.45, rate: 1, h: 1 / 120, spin: 0.008, spawn: spawn, square: true, guide: guide,
+        name: "4x4 pad lattice", look: "lcd", half: 1.45, rate: 1, h: 1 / 120, spin: 0.008, spawn: spawn, square: true, guide: guide,
         step: function (dt) {
           t += dt;
           var s = Math.floor(t / STEP) % 16;
@@ -372,13 +398,13 @@
     cv.setAttribute("aria-hidden", "true");
     var gl = ctx(cv);
     var N = small ? 2400 : 6000;
-    var P = particles(N), sys = make(P);
+    var P = particles(N), sys = make(P), look = LOOKS[sys.look] || LOOKS.streak;
     for (var i = 0; i < N; i++) sys.spawn(i);
     simulate(sys, P, 1.5);
     P.ox.set(P.x); P.oy.set(P.y); P.fresh.fill(0);
-    if (!gl) { st.orbit = "no webgl"; still2d(fig, cv, sys, P, cap); return; }
+    if (!gl) { st.orbit = "no webgl"; still2d(fig, cv, sys, P, cap, look); return; }
     var ln, mk, dc, out, qb;
-    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, OUT2_FS); qb = quad(gl); }
+    try { ln = program(gl, LINE_VS, LINE_FS, "p"); mk = program(gl, LINE_VS, MARK_FS, "p"); dc = program(gl, QUAD_VS, DECAY_FS); out = program(gl, QUAD_VS, look.out === "ink" ? OUT_INK_FS : look.out === "lcd" ? OUT_LCD_FS : OUT2_FS); qb = quad(gl); }
     catch (e) { st.orbit = "shader: " + e.message; return; }
     fig.appendChild(cv);
 
@@ -389,26 +415,30 @@
       /* the faint hairline drawing under the streaks; steady because it is redrawn every frame */
       var gs = sys.guide, ns = gs.length / 5, pv = new Float32Array(ns * 8);
       for (i = 0; i < ns; i++) {
-        pv.set([gs[5 * i], gs[5 * i + 1], gs[5 * i + 4], GUIDE, gs[5 * i + 2], gs[5 * i + 3], gs[5 * i + 4], GUIDE], 8 * i);
+        pv.set([gs[5 * i], gs[5 * i + 1], gs[5 * i + 4], look.guide, gs[5 * i + 2], gs[5 * i + 3], gs[5 * i + 4], look.guide], 8 * i);
       }
       pathBuf = { b: gl.createBuffer(), n: ns * 2 };
       gl.bindBuffer(gl.ARRAY_BUFFER, pathBuf.b); gl.bufferData(gl.ARRAY_BUFFER, pv, gl.STATIC_DRAW);
     }
-    var W = 0, H = 0, tex = null, fbo = null, bright = 0.1, dpr = Math.min(window.devicePixelRatio || 1, small ? 1.25 : 1.5), view = -0.35;
+    var W = 0, H = 0, FW = 0, FH = 0, cell = 1, tex = null, fbo = null, bright = 0.1, dpr = Math.min(window.devicePixelRatio || 1, small ? 1.25 : 1.5), view = -0.35;
     function size() {
       var r = cv.getBoundingClientRect(), w = Math.max(64, Math.round(r.width * dpr)), h = Math.max(64, Math.round(r.height * dpr));
       if (w === W && h === H) return;
       W = cv.width = w; H = cv.height = h;
+      /* the LED look draws into a small picture, one pixel per LED */
+      cell = look.cell ? Math.max(4, Math.round(look.cell * dpr)) : 1;
+      FW = Math.ceil(W / cell); FH = Math.ceil(H / cell);
       if (!tex) { tex = gl.createTexture(); fbo = gl.createFramebuffer(); }
       gl.bindTexture(gl.TEXTURE_2D, tex);
-      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, W, H, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
-      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, FW, FH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      var filt = cell > 1 ? gl.NEAREST : gl.LINEAR;
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filt); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filt);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       gl.bindFramebuffer(gl.FRAMEBUFFER, fbo);
       gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, tex, 0);
       gl.clearColor(0, 0, 0, 1); gl.clear(gl.COLOR_BUFFER_BIT);
       /* streaks read the same on any screen: fewer pixels per particle means brighter strokes */
-      bright = Math.min(0.2, 0.075 * Math.sqrt((W * H) / (active * 9)));
+      bright = look.gain * Math.min(0.2, 0.075 * Math.sqrt((FW * FH) / (active * 9)));
     }
     function pack() {
       var X = P.x, Y = P.y, OX = P.ox, OY = P.oy, Hh = P.hue, F = P.fresh;
@@ -421,31 +451,40 @@
         OX[i] = X[i]; OY[i] = Y[i];
       }
     }
+    function colours(pr) { var q = look.pal; gl.uniform3f(pr.u.A, q[0], q[1], q[2]); gl.uniform3f(pr.u.B, q[3], q[4], q[5]); gl.uniform3f(pr.u.C, q[6], q[7], q[8]); gl.uniform3f(pr.u.D, q[9], q[10], q[11]); }
     function attrib(buf) { gl.bindBuffer(gl.ARRAY_BUFFER, buf); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 0, 0); }
     function render() {
       var aspect = W / H, sx = 1 / sys.half, sy = sx * aspect;
       if (aspect > 1) { sy = 1 / sys.half; sx = sy / aspect; }
-      gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.viewport(0, 0, W, H);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, fbo); gl.viewport(0, 0, FW, FH);
       /* fade in place with blending, no texture read: dst*0.94^(1/7) then minus one step so it reaches black */
       gl.enable(gl.BLEND);
       gl.useProgram(dc.p); gl.uniform1f(dc.u.K, 1.0 / 255);
       gl.blendEquation(gl.FUNC_REVERSE_SUBTRACT); gl.blendFuncSeparate(gl.ONE, gl.CONSTANT_COLOR, gl.ZERO, gl.ONE);
-      gl.blendColor(0.991, 0.991, 0.991, 1);
+      gl.blendColor(look.keep, look.keep, look.keep, 1);
       attrib(qb); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
       gl.blendEquation(gl.FUNC_ADD); gl.blendFunc(gl.ONE, gl.ONE);
       var c = Math.cos(view), s = Math.sin(view);
-      gl.useProgram(ln.p);
+      gl.useProgram(ln.p); colours(ln);
       gl.uniformMatrix2fv(ln.u.M, false, [c, s, -s, c]); gl.uniform2f(ln.u.S, sx, sy); gl.uniform1f(ln.u.Z, 1);
       if (pathBuf) { attrib(pathBuf.b); gl.drawArrays(gl.LINES, 0, pathBuf.n); }
-      attrib(vb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, verts.subarray(0, active * 8)); gl.drawArrays(gl.LINES, 0, active * 2);
+      attrib(vb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, verts.subarray(0, active * 8));
+      if (look.draw === "dots") {
+        /* each particle as a soft dot where it is now: the second vertex of its streak */
+        gl.useProgram(mk.p); colours(mk);
+        gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy); gl.uniform1f(mk.u.Z, 2.6 * dpr); gl.uniform1f(mk.u.Q, 0);
+        gl.vertexAttribPointer(0, 4, gl.FLOAT, false, 32, 16); gl.drawArrays(gl.POINTS, 0, active);
+      } else gl.drawArrays(gl.LINES, 0, active * 2);
       var nm = sys.markers(mbuf);
-      gl.useProgram(mk.p);
+      gl.useProgram(mk.p); colours(mk);
       gl.uniformMatrix2fv(mk.u.M, false, [c, s, -s, c]); gl.uniform2f(mk.u.S, sx, sy);
-      gl.uniform1f(mk.u.Z, (sys.square ? 9 : 5) * dpr); gl.uniform1f(mk.u.Q, sys.square ? 1 : 0);
+      gl.uniform1f(mk.u.Z, cell > 1 ? 3 : (sys.square ? 9 : 5) * dpr); gl.uniform1f(mk.u.Q, sys.square ? 1 : 0);
       attrib(mb); gl.bufferSubData(gl.ARRAY_BUFFER, 0, mbuf.subarray(0, nm * 4)); gl.drawArrays(gl.POINTS, 0, nm);
       gl.disable(gl.BLEND);
       gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.viewport(0, 0, W, H);
       gl.useProgram(out.p); gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, tex); gl.uniform1i(out.u.P, 0);
+      if (out.u.TX) gl.uniform2f(out.u.TX, 1 / FW, 1 / FH);
+      if (out.u.G) gl.uniform2f(out.u.G, FW, FH);
       attrib(qb); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0); gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
     }
     function advance(real) {
@@ -505,13 +544,13 @@
   }
 
   /* no WebGL: the same streaks, drawn once on a 2D canvas */
-  function still2d(fig, cv, sys, P, cap) {
+  function still2d(fig, cv, sys, P, cap, look) {
     var c2 = cv.getContext("2d");
     if (!c2) return;
     fig.appendChild(cv);
     var r = cv.getBoundingClientRect(), W = cv.width = Math.max(64, Math.round(r.width)), H = cv.height = Math.max(64, Math.round(r.height));
     var sc = Math.min(W, H) / 2 / sys.half, cx = W / 2, cy = H / 2, cs = Math.cos(-0.35), sn = Math.sin(-0.35);
-    var pal = ["197,238,34", "64,240,255", "156,107,255", "255,79,216"];
+    var pal = look.rgb;
     c2.fillStyle = "#000"; c2.fillRect(0, 0, W, H); c2.globalCompositeOperation = "lighter"; c2.lineWidth = 1;
     var gs = sys.guide || [];
     for (var g = 0; g < gs.length; g += 5) {

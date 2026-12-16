@@ -231,8 +231,6 @@ body { background: transparent; }
 .orbit canvas { opacity: 0; transition: opacity 1.4s ease; }
 .orbit.live canvas { opacity: 1; }
 .orbit.live img { opacity: 0; }
-.orbit figcaption { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; gap: 1rem; color: var(--dim); }
-.orbit figcaption .orbit-n { color: var(--acid); }
 @media (max-width: 860px) {
   .orbit { order: -1; margin: 0 auto; max-width: none; aspect-ratio: 4 / 3; max-height: 340px; }
   .orbit img, .orbit canvas { -webkit-mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 100%); mask-image: radial-gradient(ellipse closest-side, #000 60%, transparent 100%); }
