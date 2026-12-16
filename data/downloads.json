@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-15T22:08:51Z",
+ "updated_at": "2026-12-16T04:18:47Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -90,13 +90,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 49
+       "downloads": 58
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 49
+       "downloads": 58
       }
      ],
      "family": "bootmenu"
@@ -108,24 +108,24 @@
    "description": "Mac app and 16-channel CoreAudio device for recording a TORAIZ SP-16 running DriftOS over SPante.",
    "repo_url": "https://github.com/hdslave/DriftNet",
    "releases_url": "https://github.com/hdslave/DriftNet/releases",
-   "release_count": 5,
+   "release_count": 6,
    "latest": {
-    "name": "DriftNet 0.3.8 \u2014 22 channels and DriftOS 0.0.6-alpha compatibility",
-    "tag": "v0.3.8",
-    "published_at": "2026-12-14T18:36:03Z",
+    "name": "DriftNet 0.4.0 \u2014 16 stereo tracks, dry input and clean driver installs",
+    "tag": "v0.4.0",
+    "published_at": "2026-12-16T02:56:21Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/DriftNet/releases/tag/v0.3.8",
+    "url": "https://github.com/hdslave/DriftNet/releases/tag/v0.4.0",
     "assets": [
      {
-      "name": "DriftNet-0.3.8-macOS-arm64.pkg",
-      "size": 1697601,
-      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.3.8/DriftNet-0.3.8-macOS-arm64.pkg",
-      "downloads": 5
+      "name": "DriftNet-0.4.0-macOS-arm64.pkg",
+      "size": 1755824,
+      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.4.0/DriftNet-0.4.0-macOS-arm64.pkg",
+      "downloads": 3
      },
      {
       "name": "SHA256SUMS.txt",
       "size": 97,
-      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.3.8/SHA256SUMS.txt",
+      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.4.0/SHA256SUMS.txt",
       "downloads": 3
      }
     ],
@@ -212,6 +212,42 @@
    "builds": []
   },
   {
+   "name": "hdslave-Cortex-Filter",
+   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen",
+   "repo_url": "https://github.com/hdslave/hdslave-Cortex-Filter",
+   "releases_url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases",
+   "release_count": 10,
+   "latest": {
+    "name": "hdslave Cortex Filter 0.4.0 (MPC Sample and SP-16)",
+    "tag": "v0.4.0",
+    "published_at": "2026-12-16T00:22:02Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.4.0",
+    "assets": [
+     {
+      "name": "hdslave-Cortex-Filter-freesp16-0.4.0.zip",
+      "size": 367988,
+      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-freesp16-0.4.0.zip",
+      "downloads": 10
+     },
+     {
+      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
+      "size": 1886814,
+      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
+      "downloads": 2
+     },
+     {
+      "name": "SHA256SUMS.txt",
+      "size": 217,
+      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/SHA256SUMS.txt",
+      "downloads": 1
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
    "name": "kerf",
    "description": "Kerf for the SP-16. Ultra-optimized synth experiment.",
    "repo_url": "https://github.com/hdslave/kerf",
@@ -228,7 +264,7 @@
       "name": "hdslave-Kerf-0.6.6-SP16.zip",
       "size": 158349,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip",
-      "downloads": 63
+      "downloads": 72
      }
     ],
     "family": ""
@@ -282,7 +318,7 @@
       "name": "Slink-0.9.28-SP-16.zip",
       "size": 30948639,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip",
-      "downloads": 144
+      "downloads": 153
      },
      {
       "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
@@ -347,42 +383,6 @@
    ]
   },
   {
-   "name": "hdslave-Cortex-Filter",
-   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen",
-   "repo_url": "https://github.com/hdslave/hdslave-Cortex-Filter",
-   "releases_url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases",
-   "release_count": 9,
-   "latest": {
-    "name": "hdslave Cortex Filter 0.3.10 (MPC Sample and SP-16)",
-    "tag": "v0.3.10",
-    "published_at": "2026-12-09T08:23:53Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.3.10",
-    "assets": [
-     {
-      "name": "hdslave-Cortex-Filter-freesp16-0.3.10.zip",
-      "size": 364294,
-      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.3.10/hdslave-Cortex-Filter-freesp16-0.3.10.zip",
-      "downloads": 141
-     },
-     {
-      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.3.10.zip",
-      "size": 1883251,
-      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.3.10/hdslave-Cortex-Filter-MPC-Sample-v0.3.10.zip",
-      "downloads": 35
-     },
-     {
-      "name": "SHA256SUMS.txt",
-      "size": 219,
-      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.3.10/SHA256SUMS.txt",
-      "downloads": 4
-     }
-    ],
-    "family": ""
-   },
-   "builds": []
-  },
-  {
    "name": "hdslave-Anvil-Synth",
    "description": "hdslave Anvil: an 8-step analog-style percussion synthesizer (DFAM/Edge panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Anvil-Synth",
@@ -399,19 +399,19 @@
       "name": "hdslave-Anvil-freesp16-0.11.5.zip",
       "size": 169359,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-freesp16-0.11.5.zip",
-      "downloads": 138
+      "downloads": 148
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.5.zip",
       "size": 1647875,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-MPC-Sample-v0.11.5.zip",
-      "downloads": 26
+      "downloads": 27
      },
      {
       "name": "SHA256SUMS.txt",
       "size": 203,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/SHA256SUMS.txt",
-      "downloads": 6
+      "downloads": 7
      }
     ],
     "family": ""
@@ -464,13 +464,13 @@
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.2.zip",
       "size": 1318933,
       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.2/hdslave-MoonBass-MPC-Sample-v0.2.2.zip",
-      "downloads": 37
+      "downloads": 38
      },
      {
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.2.zip.sha256",
       "size": 105,
       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.2/hdslave-MoonBass-MPC-Sample-v0.2.2.zip.sha256",
-      "downloads": 7
+      "downloads": 8
      }
     ],
     "family": ""
@@ -565,13 +565,13 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 161
+       "downloads": 171
       },
       {
        "name": "SHA256SUMS.txt",
        "size": 98,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/SHA256SUMS.txt",
-       "downloads": 9
+       "downloads": 10
       }
      ],
      "family": "sp16"
@@ -735,13 +735,13 @@
       "name": "hdslave-Psychic-MPC-Sample-v0.3.1.zip",
       "size": 496205,
       "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip",
-      "downloads": 43
+      "downloads": 44
      },
      {
       "name": "hdslave-Psychic-MPC-Sample-v0.3.1.zip.sha256",
       "size": 104,
       "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip.sha256",
-      "downloads": 6
+      "downloads": 7
      }
     ],
     "family": ""
@@ -765,13 +765,13 @@
       "name": "hdslave-Mystik-MPC-Sample-v0.4.1.zip",
       "size": 1066949,
       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.1/hdslave-Mystik-MPC-Sample-v0.4.1.zip",
-      "downloads": 34
+      "downloads": 35
      },
      {
       "name": "hdslave-Mystik-MPC-Sample-v0.4.1.zip.sha256",
       "size": 103,
       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.1/hdslave-Mystik-MPC-Sample-v0.4.1.zip.sha256",
-      "downloads": 6
+      "downloads": 7
      }
     ],
     "family": ""
@@ -795,7 +795,7 @@
       "name": "hdslave-Machine-MPC-Sample-v0.2.1.zip",
       "size": 281806,
       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.1/hdslave-Machine-MPC-Sample-v0.2.1.zip",
-      "downloads": 47
+      "downloads": 48
      },
      {
       "name": "hdslave-Machine-MPC-Sample-v0.2.1.zip.sha256",
@@ -818,13 +818,13 @@
        "name": "Machine-0.2.1-sp16.4-SP-16.zip",
        "size": 918254,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/Machine-0.2.1-sp16.4-SP-16.zip",
-       "downloads": 76
+       "downloads": 86
       },
       {
        "name": "SHA256SUMS.txt",
        "size": 97,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/SHA256SUMS.txt",
-       "downloads": 4
+       "downloads": 5
       }
      ],
      "family": "sp16"
@@ -848,13 +848,13 @@
       "name": "hdslave-Necronomicon-MPC-Sample-v0.3.1.zip",
       "size": 1453355,
       "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.1/hdslave-Necronomicon-MPC-Sample-v0.3.1.zip",
-      "downloads": 37
+      "downloads": 39
      },
      {
       "name": "hdslave-Necronomicon-MPC-Sample-v0.3.1.zip.sha256",
       "size": 109,
       "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.1/hdslave-Necronomicon-MPC-Sample-v0.3.1.zip.sha256",
-      "downloads": 6
+      "downloads": 7
      }
     ],
     "family": ""
@@ -878,133 +878,133 @@
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.7.zip",
       "size": 23653648,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.7.zip",
-      "downloads": 25
+      "downloads": 26
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.7.zip.sha256",
       "size": 139,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.7.zip.sha256",
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.8.zip",
       "size": 23653655,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.8.zip",
-      "downloads": 15
+      "downloads": 16
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.8.zip.sha256",
       "size": 139,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.8.zip.sha256",
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip",
       "size": 22154388,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip",
-      "downloads": 25
+      "downloads": 26
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip.sha256",
       "size": 139,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Reverie-0.6.9.zip.sha256",
-      "downloads": 7
+      "downloads": 8
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Slink-0.9.21.zip",
       "size": 18851285,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Slink-0.9.21.zip",
-      "downloads": 31
+      "downloads": 32
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Slink-0.9.21.zip.sha256",
       "size": 138,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1-Slink-0.9.21.zip.sha256",
-      "downloads": 6
+      "downloads": 7
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1.zip",
       "size": 23626226,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1.zip",
-      "downloads": 16
+      "downloads": 17
      },
      {
       "name": "hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1.zip.sha256",
       "size": 125,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-11-CLAP-Plugins-v0.11.0-hdslave.1.zip.sha256",
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.7-unsigned.zip",
       "size": 118566830,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.7-unsigned.zip",
-      "downloads": 20
+      "downloads": 21
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.7-unsigned.zip.sha256",
       "size": 157,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.7-unsigned.zip.sha256",
-      "downloads": 4
+      "downloads": 5
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.8-unsigned.zip",
       "size": 118566837,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.8-unsigned.zip",
-      "downloads": 17
+      "downloads": 18
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.8-unsigned.zip.sha256",
       "size": 157,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.8-unsigned.zip.sha256",
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
       "size": 117067858,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
-      "downloads": 95
+      "downloads": 96
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip.sha256",
       "size": 157,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip.sha256",
-      "downloads": 13
+      "downloads": 14
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Slink-0.9.21-unsigned.zip",
       "size": 113764579,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Slink-0.9.21-unsigned.zip",
-      "downloads": 61
+      "downloads": 62
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Slink-0.9.21-unsigned.zip.sha256",
       "size": 156,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Slink-0.9.21-unsigned.zip.sha256",
-      "downloads": 9
+      "downloads": 10
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
       "size": 118539360,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
-      "downloads": 14
+      "downloads": 15
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip.sha256",
       "size": 143,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip.sha256",
-      "downloads": 3
+      "downloads": 4
      },
      {
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
       "size": 94909933,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
-      "downloads": 41
+      "downloads": 42
      },
      {
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip.sha256",
       "size": 134,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip.sha256",
-      "downloads": 5
+      "downloads": 6
      }
     ],
     "family": ""
@@ -1058,13 +1058,13 @@
       "name": "hdslave-Foundry-MPC-Sample-v0.7.0.zip",
       "size": 1226627,
       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.0/hdslave-Foundry-MPC-Sample-v0.7.0.zip",
-      "downloads": 66
+      "downloads": 67
      },
      {
       "name": "hdslave-Foundry-MPC-Sample-v0.7.0.zip.sha256",
       "size": 104,
       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.0/hdslave-Foundry-MPC-Sample-v0.7.0.zip.sha256",
-      "downloads": 12
+      "downloads": 13
      }
     ],
     "family": ""
@@ -1088,13 +1088,13 @@
       "name": "hdslave-Nexus-MPC-Sample-v0.1.9.zip",
       "size": 498220,
       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.9/hdslave-Nexus-MPC-Sample-v0.1.9.zip",
-      "downloads": 72
+      "downloads": 74
      },
      {
       "name": "hdslave-Nexus-MPC-Sample-v0.1.9.zip.sha256",
       "size": 102,
       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.9/hdslave-Nexus-MPC-Sample-v0.1.9.zip.sha256",
-      "downloads": 7
+      "downloads": 8
      }
     ],
     "family": ""
