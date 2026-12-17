@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-17T01:32:06Z",
+ "updated_at": "2026-12-17T03:58:28Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -49,7 +49,7 @@
       "name": "DriftOS-Setup-macOS-universal.zip",
       "size": 20435700,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-macOS-universal.zip",
-      "downloads": 10
+      "downloads": 11
      },
      {
       "name": "DriftOS-Setup-Windows-x64.exe",
@@ -90,13 +90,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 78
+       "downloads": 84
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 78
+       "downloads": 84
       }
      ],
      "family": "bootmenu"
@@ -105,7 +105,7 @@
   },
   {
    "name": "DriftNet",
-   "description": "Mac app and 16-channel CoreAudio device for recording a TORAIZ SP-16 running DriftOS over SPante.",
+   "description": "Mac app and 40-channel CoreAudio device for recording a TORAIZ SP-16 running DriftOS over the DriftNet protocol.",
    "repo_url": "https://github.com/hdslave/DriftNet",
    "releases_url": "https://github.com/hdslave/DriftNet/releases",
    "release_count": 7,
@@ -228,7 +228,7 @@
       "name": "hdslave-Cortex-Filter-freesp16-0.4.0.zip",
       "size": 367988,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-freesp16-0.4.0.zip",
-      "downloads": 29
+      "downloads": 35
      },
      {
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
@@ -264,7 +264,7 @@
       "name": "hdslave-Kerf-0.6.6-SP16.zip",
       "size": 158349,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip",
-      "downloads": 93
+      "downloads": 99
      }
     ],
     "family": ""
@@ -318,7 +318,7 @@
       "name": "Slink-0.9.28-SP-16.zip",
       "size": 30948639,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip",
-      "downloads": 177
+      "downloads": 183
      },
      {
       "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
@@ -399,7 +399,7 @@
       "name": "hdslave-Anvil-freesp16-0.11.5.zip",
       "size": 169359,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-freesp16-0.11.5.zip",
-      "downloads": 167
+      "downloads": 173
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.5.zip",
@@ -565,7 +565,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 193
+       "downloads": 199
       },
       {
        "name": "SHA256SUMS.txt",
@@ -818,7 +818,7 @@
        "name": "Machine-0.2.1-sp16.4-SP-16.zip",
        "size": 918254,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/Machine-0.2.1-sp16.4-SP-16.zip",
-       "downloads": 108
+       "downloads": 114
       },
       {
        "name": "SHA256SUMS.txt",
@@ -962,7 +962,7 @@
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
       "size": 117067858,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
-      "downloads": 97
+      "downloads": 99
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip.sha256",
