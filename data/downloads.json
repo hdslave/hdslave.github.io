@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-18T04:38:00Z",
+ "updated_at": "2026-12-18T07:52:57Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -90,13 +90,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 122
+       "downloads": 141
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 122
+       "downloads": 141
       }
      ],
      "family": "bootmenu"
@@ -228,7 +228,7 @@
       "name": "hdslave-Cortex-Filter-freesp16-0.4.0.zip",
       "size": 367988,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-freesp16-0.4.0.zip",
-      "downloads": 75
+      "downloads": 94
      },
      {
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
@@ -264,7 +264,7 @@
       "name": "hdslave-Kerf-0.6.6-SP16.zip",
       "size": 158349,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip",
-      "downloads": 138
+      "downloads": 157
      }
     ],
     "family": ""
@@ -312,25 +312,25 @@
       "name": "Slink-0.9.28-MPC-Sample.zip",
       "size": 7045238,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-MPC-Sample.zip",
-      "downloads": 72
+      "downloads": 74
      },
      {
       "name": "Slink-0.9.28-SP-16.zip",
       "size": 30948639,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip",
-      "downloads": 222
+      "downloads": 241
      },
      {
       "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
       "size": 155040241,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-CLAP.zip",
-      "downloads": 7
+      "downloads": 9
      },
      {
       "name": "Slink-0.9.28-Windows-x64-VST3.zip",
       "size": 156092954,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-VST3.zip",
-      "downloads": 9
+      "downloads": 11
      }
     ],
     "family": ""
@@ -399,7 +399,7 @@
       "name": "hdslave-Anvil-freesp16-0.11.5.zip",
       "size": 169359,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-freesp16-0.11.5.zip",
-      "downloads": 212
+      "downloads": 231
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.5.zip",
@@ -565,7 +565,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 240
+       "downloads": 259
       },
       {
        "name": "SHA256SUMS.txt",
@@ -818,7 +818,7 @@
        "name": "Machine-0.2.1-sp16.4-SP-16.zip",
        "size": 918254,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/Machine-0.2.1-sp16.4-SP-16.zip",
-       "downloads": 154
+       "downloads": 173
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1081,7 +1081,7 @@
        "name": "Foundry-0.7.1-sp16.15-SP-16.zip",
        "size": 598841,
        "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.1-sp16.15/Foundry-0.7.1-sp16.15-SP-16.zip",
-       "downloads": 48
+       "downloads": 67
       },
       {
        "name": "SHA256SUMS.txt",
