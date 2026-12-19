@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-19T06:11:18Z",
+ "updated_at": "2026-12-19T12:01:59Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -49,7 +49,7 @@
       "name": "DriftOS-Setup-macOS-universal.zip",
       "size": 20435700,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-macOS-universal.zip",
-      "downloads": 12
+      "downloads": 13
      },
      {
       "name": "DriftOS-Setup-Windows-x64.exe",
@@ -67,13 +67,13 @@
       "name": "driftos-vhs-bootmenu-source.tar.gz",
       "size": 324117,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu-source.tar.gz",
-      "downloads": 1
+      "downloads": 2
      },
      {
       "name": "driftos-vhs-bootmenu.zip",
       "size": 799217,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu.zip",
-      "downloads": 1
+      "downloads": 2
      }
     ],
     "family": ""
@@ -90,13 +90,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 164
+       "downloads": 192
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 164
+       "downloads": 192
       }
      ],
      "family": "bootmenu"
@@ -228,13 +228,13 @@
       "name": "hdslave-Cortex-Filter-freesp16-0.4.0.zip",
       "size": 367988,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-freesp16-0.4.0.zip",
-      "downloads": 117
+      "downloads": 144
      },
      {
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
       "size": 1886814,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.0/hdslave-Cortex-Filter-MPC-Sample-v0.4.0.zip",
-      "downloads": 19
+      "downloads": 20
      },
      {
       "name": "SHA256SUMS.txt",
@@ -264,7 +264,7 @@
       "name": "hdslave-Kerf-0.6.6-SP16.zip",
       "size": 158349,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.6/hdslave-Kerf-0.6.6-SP16.zip",
-      "downloads": 180
+      "downloads": 207
      }
     ],
     "family": ""
@@ -318,7 +318,7 @@
       "name": "Slink-0.9.28-SP-16.zip",
       "size": 30948639,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-SP-16.zip",
-      "downloads": 265
+      "downloads": 292
      },
      {
       "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
@@ -399,7 +399,7 @@
       "name": "hdslave-Anvil-freesp16-0.11.5.zip",
       "size": 169359,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.5/hdslave-Anvil-freesp16-0.11.5.zip",
-      "downloads": 254
+      "downloads": 281
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.5.zip",
@@ -565,7 +565,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 287
+       "downloads": 314
       },
       {
        "name": "SHA256SUMS.txt",
@@ -765,7 +765,7 @@
       "name": "hdslave-Mystik-MPC-Sample-v0.4.1.zip",
       "size": 1066949,
       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.1/hdslave-Mystik-MPC-Sample-v0.4.1.zip",
-      "downloads": 42
+      "downloads": 43
      },
      {
       "name": "hdslave-Mystik-MPC-Sample-v0.4.1.zip.sha256",
@@ -818,7 +818,7 @@
        "name": "Machine-0.2.1-sp16.4-SP-16.zip",
        "size": 918254,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.1-sp16.4/Machine-0.2.1-sp16.4-SP-16.zip",
-       "downloads": 197
+       "downloads": 224
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1081,7 +1081,7 @@
        "name": "Foundry-0.7.1-sp16.15-SP-16.zip",
        "size": 598841,
        "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.1-sp16.15/Foundry-0.7.1-sp16.15-SP-16.zip",
-       "downloads": 92
+       "downloads": 119
       },
       {
        "name": "SHA256SUMS.txt",
