@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-20T14:32:35Z",
+ "updated_at": "2026-12-20T15:06:22Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -228,7 +228,7 @@
       "name": "hdslave-Slink-MPC-Sample-v0.9.31.zip",
       "size": 269448,
       "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.31/hdslave-Slink-MPC-Sample-v0.9.31.zip",
-      "downloads": 11
+      "downloads": 12
      },
      {
       "name": "hdslave-Slink-MPC-Sample-v0.9.31.zip.sha256",
@@ -251,13 +251,13 @@
        "name": "SHA256SUMS.txt",
        "size": 89,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/SHA256SUMS.txt",
-       "downloads": 3
+       "downloads": 4
       },
       {
        "name": "Slink-0.9.31-SP-16.zip",
        "size": 30945099,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip",
-       "downloads": 4
+       "downloads": 5
       }
      ],
      "family": "sp16"
@@ -345,7 +345,7 @@
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
       "size": 313658,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.2/hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
-      "downloads": 10
+      "downloads": 11
      },
      {
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip.sha256",
@@ -398,7 +398,7 @@
       "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip",
       "size": 242967,
       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.10/hdslave-Echelon-MPC-Sample-v0.4.10.zip",
-      "downloads": 9
+      "downloads": 10
      },
      {
       "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip.sha256",
@@ -451,7 +451,7 @@
       "name": "hdslave-Mystik-MPC-Sample-v0.4.2.zip",
       "size": 199924,
       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.2/hdslave-Mystik-MPC-Sample-v0.4.2.zip",
-      "downloads": 7
+      "downloads": 8
      },
      {
       "name": "hdslave-Mystik-MPC-Sample-v0.4.2.zip.sha256",
@@ -504,7 +504,7 @@
       "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip",
       "size": 315492,
       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.11/hdslave-Nexus-MPC-Sample-v0.1.11.zip",
-      "downloads": 5
+      "downloads": 6
      },
      {
       "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip.sha256",
@@ -663,7 +663,7 @@
       "name": "hdslave-Anvil-MPC-Sample-v0.11.9.zip",
       "size": 198109,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.9/hdslave-Anvil-MPC-Sample-v0.11.9.zip",
-      "downloads": 8
+      "downloads": 9
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.9.zip.sha256",
@@ -686,7 +686,7 @@
        "name": "Anvil-0.11.10-SP-16.zip",
        "size": 179722,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
-       "downloads": 16
+       "downloads": 18
       },
       {
        "name": "SHA256SUMS.txt",
@@ -732,7 +732,7 @@
    "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor",
    "repo_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine",
    "releases_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases",
-   "release_count": 6,
+   "release_count": 7,
    "latest": {
     "name": "hdslave Foundry 0.7.2 (MPC Sample)",
     "tag": "v0.7.2",
@@ -757,23 +757,23 @@
    },
    "builds": [
     {
-     "name": "hdslave Foundry 0.7.2-sp16.1 (SP-16)",
-     "tag": "sp16-v0.7.2-sp16.1",
-     "published_at": "2026-12-19T12:45:11Z",
+     "name": "hdslave Foundry 0.7.2-sp16.3 (SP-16)",
+     "tag": "sp16-v0.7.2-sp16.3",
+     "published_at": "2026-12-20T15:00:24Z",
      "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.1",
+     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.3",
      "assets": [
       {
-       "name": "Foundry-0.7.2-sp16.1-SP-16.zip",
-       "size": 599587,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.1/Foundry-0.7.2-sp16.1-SP-16.zip",
-       "downloads": 101
+       "name": "Foundry-0.7.2-sp16.3-SP-16.zip",
+       "size": 600350,
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.3/Foundry-0.7.2-sp16.3-SP-16.zip",
+       "downloads": 0
       },
       {
        "name": "SHA256SUMS.txt",
        "size": 97,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.1/SHA256SUMS.txt",
-       "downloads": 3
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.3/SHA256SUMS.txt",
+       "downloads": 0
       }
      ],
      "family": "sp16"
