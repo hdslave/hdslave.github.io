@@ -704,7 +704,7 @@ footer p + p{margin-top:8px}
     <li><span class="n">3</span><div><b>It is independent, and unfinished.</b><span>DriftOS is a work in progress, maintained independently of Pioneer DJ and AlphaTheta.</span></div></li>
   </ul>
   <p class="note">On this page, <em>stock</em> means Pioneer DJ firmware 1.60 (October 2019). Pictures marked <em>illustration</em> are drawings of an idea. Pictures marked <em>screenshot</em> show DriftOS itself, most of them in its SP-16 CLASSIC theme.</p>
-  <p class="note">Quest follows the <b>0.0.7 development build</b> on <a href="https://github.com/hdslave/DriftOS/tree/main">main</a>. Check UTILITY › INFORMATION › Version No. on the sampler. If you installed <b>0.0.6-alpha</b> from Releases, use the <a href="https://github.com/hdslave/DriftOS/blob/v0.0.6-alpha/docs/quest/README.md">manual for that release</a>.</p>
+  <p class="note">Quest covers the <a href="https://github.com/hdslave/DriftOS/releases/tag/v0.0.7">DriftOS 0.0.7 release</a>. Check UTILITY › INFORMATION › Version No. on the sampler. If you installed <b>0.0.6-alpha</b> from Releases, use the <a href="https://github.com/hdslave/DriftOS/blob/v0.0.6-alpha/docs/quest/README.md">manual for that release</a>.</p>
   <p class="note">Start with the <a href="#edit-notes-in-the-piano-roll">piano roll</a>, <a href="#check-pitch-and-frequency">meters</a>, <a href="#freeze-an-instrument">FREEZE</a>, <a href="#paced-clap-loading">CLAP loading</a>, <a href="#save-a-take-or-a-selection">sample editing</a>, <a href="#chord-mode">Chord Mode</a>, <a href="#play-the-touch-strip">Touch Arp</a> or <a href="#send-audio-to-a-mac">network audio</a>.</p>
 </section>
 
@@ -791,7 +791,7 @@ footer p + p{margin-top:8px}
   </div>
   <div class="try">
     <span class="lab">Try it · Prepare the stick</span>
-    <p><b>Trying 0.0.7 before release?</b> Sign in to GitHub and download <b>stick-package</b> from a <a href="https://github.com/hdslave/DriftOS/actions/workflows/ci.yml?query=branch%3Amain">successful main build</a>. Extract that archive on your computer. In step 3 choose <b>Use a downloaded ZIP…</b> and select <b>both</b> <code>driftos-0.0.7-stick.zip</code> and <code>driftos-0.0.7.sha256</code> from the same build. Setup’s online list shows published releases.</p>
+    <p><b>Installing offline?</b> Download <code>driftos-0.0.7-stick.zip</code> and <code>driftos-0.0.7.sha256</code> from the <a href="https://github.com/hdslave/DriftOS/releases/tag/v0.0.7">same release</a>. In step 3 choose <b>Use a downloaded ZIP…</b> and select both files.</p>
     <ol>
       <li>Download <b>DriftOS Setup</b> from the <a href="https://github.com/hdslave/DriftOS/releases">DriftOS release page</a>. Choose the download for your computer.<ul>
         <li><b>Mac (Intel or Apple Silicon):</b> <code>DriftOS-Setup-macOS-universal.zip</code></li>
@@ -799,7 +799,7 @@ footer p + p{margin-top:8px}
         <li><b>Linux (x64, compatible desktop):</b> <code>DriftOS-Setup-Linux-x64.tar.gz</code></li>
       </ul></li>
       <li>Insert a FAT32 USB stick in the computer. Back up important files first. Setup never formats a drive.</li>
-      <li>Open Setup (extract the Mac ZIP or Linux archive first). Select your USB stick. Setup selects the latest published release. For a development build, choose the downloaded ZIP and checksum as described above. Choose <b>Review changes</b>, then <b>Install now</b> or <b>Update now</b> and confirm. Projects, samples and settings are kept; overwritten release files are backed up on the computer and stick. No Python or terminal is required.</li>
+      <li>Open Setup (extract the Mac ZIP or Linux archive first). Select your USB stick. Setup selects the latest published release. For an offline install, select the downloaded ZIP and checksum. Choose <b>Review changes</b>, then <b>Install now</b> or <b>Update now</b> and confirm. Projects, samples and settings are kept; overwritten release files are backed up on the computer and stick. No Python or terminal is required.</li>
       <li>Wait for verification, then safely eject the stick. If Setup keeps an unknown boot menu or conflicting files, check compatibility before booting. If an update was interrupted, reconnect the stick and choose <b>Recover update</b> before using it.</li>
       <li>Switch the SP-16 on <em>without</em> the stick and wait for the stock home screen.</li>
       <li>Insert the stick. When the boot menu appears, turn <kbd>SELECT</kbd> to DriftOS and press it. The first start creates your library folders on the stick. Check the version in UTILITY › INFORMATION.</li>
@@ -813,11 +813,10 @@ footer p + p{margin-top:8px}
 ├── autoexec.bin            the boot menu, with the VHS launch
 ├── driftos                 the DriftOS app
 ├── driftos.conf            optional launch settings, one key=value per line
+├── Projects/               saved projects
+├── Samples/                sample library and Recordings/
 ├── driftos-data/
 │   ├── driftos/            your library
-│   │   ├── Projects/       saved projects
-│   │   ├── Samples/        your samples, in any folders you like
-│   │   ├── Recordings/     what you sample
 │   │   ├── RenderedAudio/  what RENDER AUDIO writes
 │   │   ├── Chords/User.tsv optional chord sets for CHORD PADS
 │   │   ├── MIDI/Guides/    your own midi.guide files, one folder per maker
@@ -827,7 +826,7 @@ footer p + p{margin-top:8px}
 ├── Plugins/                CLAP plug-ins and LV2 bundles
 ├── PluginDocs/             the bundled plug-ins' manuals and licences
 └── Presets/Plugins/        your plug-in presets</pre>
-    <p>Add samples on a computer: copy WAV, AIFF, FLAC or MP3 files into <code>driftos-data/driftos/Samples/</code> and find them in <kbd>BROWSE</kbd>. A second stick works too. If it has a <code>PIONEER DJ SAMPLER/Samples</code> folder, DriftOS shows that folder. If not, it looks for <code>TORAIZ/Samples</code>, and if neither is there it shows the whole stick. <kbd>SAVE TO USB</kbd> in SAVE AS writes native projects to <code>driftos-projects/</code> on the stick you choose.</p>
+    <p>Add samples on a computer: copy WAV, AIFF, FLAC or MP3 files into <code>Samples/</code> and find them in <kbd>BROWSE</kbd>. A second stick works too. If it has a <code>PIONEER DJ SAMPLER/Samples</code> folder, DriftOS shows that folder. If not, it looks for <code>TORAIZ/Samples</code>, and if neither is there it shows the whole stick. <kbd>SAVE TO USB</kbd> in SAVE AS writes native projects to <code>Projects/</code> at the root of the stick you choose.</p>
   </div>
   <div class="also">
     <h3>Also new</h3>
@@ -838,7 +837,7 @@ footer p + p{margin-top:8px}
       <li><b>Apps side by side.</b> <small>Each app on a stick keeps its own projects and settings, so DriftOS and freesp16 can share one stick.</small></li>
       <li><b>Coming from hdslaveOS-SP16.</b> <small>Back up the stick before updating. The bundled boot menu can reuse your old library and settings; Setup keeps unrecognized boot menus by default. See the <a href="https://github.com/hdslave/DriftOS#upgrade-an-hdslaveos-sp16-stick">upgrade guide</a>.</small></li>
       <li><b>Updates.</b> <small>If your release includes Setup, open it with the stick connected and review the changes. Setup skips files that already match and keeps conflicting custom files by default.</small></li>
-      <li><b>Plug-ins on the stick.</b> <small>The development stick includes eleven plug-ins. Chapter 05 shows which six also ship with 0.0.6-alpha. Put additional ARM builds in <code>Plugins/</code> as <code>.clap</code> files or whole <code>.lv2</code> bundles. DriftOS builds the list before audio starts. Restart DriftOS to refresh it.</small></li>
+      <li><b>Plug-ins on the stick.</b> <small>The updated 0.0.7 stick includes fourteen plug-ins. Chapter 05 shows which six also ship with 0.0.6-alpha. Put additional ARM builds in <code>Plugins/</code> as <code>.clap</code> files or whole <code>.lv2</code> bundles. DriftOS builds the list before audio starts. Restart DriftOS to refresh it.</small></li>
       <li><b>Stock work comes along.</b> <small>FILES opens the SP-16's internal sampler folder, so projects and samples made with the stock software open in DriftOS.</small></li>
       <li><b>No auto standby with the stick in.</b> <small>The boot stick counts as a connected USB device, so AUTO STANDBY waits while it is inserted.</small></li>
       <li><b>Keep a spare.</b> <small>Your projects, samples and settings live on the stick. Copy the whole stick to a computer from time to time.</small></li>
@@ -877,7 +876,7 @@ footer p + p{margin-top:8px}
       <li><b>Cue pads and inputs in headphones.</b> <small>Tap HEADPHONES in MIXER. Tap pads to hear their playing audio before inserts, mute and faders. Tap IN 1 or IN 2 for mono in both ears, or IN 1-2 for stereo. The input plays alone or with the pads and replaces the sampler monitor in headphones. MAIN stays unchanged. Knob 4 sets the headphone level and the stereo meter shows the result. BACK keeps the selection. Tap a selection again to remove it, or CLEAR CUE to restore the HP CUE source in OUTPUT SETTING.</small></li>
       <li><b>Faders that wait for you.</b> <small>In MIXER and OUTPUT SETTING, the first touch on a fader selects its track. Touch and drag the selected track's fader to change its volume. A tap changes nothing.</small></li>
       <li><b>Icons that move.</b> <small>ANIMATED FX ICONS makes a track's effect icons on TRACK MENU move with the effect while it plays.</small></li>
-      <li><b>Names that scroll.</b> <small>SCROLL NAMES scrolls a sample or plug-in name that is too long for its place.</small></li>
+      <li><b>Names that scroll.</b> <small>SCROLL NAMES scrolls a sample or plug-in name that is too long for its place. In LIVE SAMPLING, only the selected track's name scrolls.</small></li>
       <li><b>Clock display.</b> <small>In UTILITY › SYSTEM › DATE &amp; TIME, set CLOCK DISPLAY to 12-HOUR or 24-HOUR. It starts OFF. Check CLOCK STATUS. On the SP-16, choose a UTC OFFSET and set the time manually or enable NETWORK TIME. SYNC NOW works even when NETWORK TIME is off.</small></li>
       <li><b>Pad colours.</b> <small>NOIR keeps the pad LEDs in colour and shows the selected pad’s colour in TRACK SETTING. The other themes also show the pad colours on Home.</small></li>
     </ul>
@@ -914,7 +913,8 @@ footer p + p{margin-top:8px}
     </ol>
   </div>
   <h3 class="sub">Copy and paste a step</h3>
-  <p class="sub-lead">Hold <kbd>SHIFT</kbd> and tap the step key you want to copy. Keep holding <kbd>SHIFT</kbd> and tap one or more destination keys. Each paste replaces the trigger, velocity, timing, retriggers and parameter locks, including their end modes. Copy a step with no trigger or locks to clear the destination. Release <kbd>SHIFT</kbd> to finish.</p>
+  <p class="sub-lead">A fresh step uses the track settings. Tapping a trigger off clears its timing, velocity, retriggers and step locks. UNDO restores them together.</p>
+  <p>Hold <kbd>SHIFT</kbd> and tap the step key you want to copy. The top bar shows the source step and the last destination. Keep holding <kbd>SHIFT</kbd> and tap one or more destination keys. Each paste replaces the trigger, velocity, timing, retriggers and parameter locks, including their end modes. Copy a step with no trigger or locks to clear the destination. Release <kbd>SHIFT</kbd> to finish.</p>
   <p>For example, copy a snare on step 5 to steps 9 and 13. You can change the bar or selected track between taps. The shortcut works on HOME and SEQUENCE. Exit PATTERN, SCENE or either length mode first. To edit a lock instead of copying, hold the step first and then press SHIFT.</p>
   <h3 class="sub" id="edit-notes-in-the-piano-roll">Edit notes in the piano roll</h3>
   <p class="sub-lead">On a MIDI, External Synth or PLUGIN track, open TRACK MENU › SEQUENCE and tap <kbd>ROLL</kbd>. Tap an empty cell to add a note. Tap a note to see its pitch, bar, step, velocity and length. A step holds up to eight pitches. The AS-1 preset allows one. Press the step key repeatedly to cycle through the notes.</p>
@@ -1172,7 +1172,7 @@ footer p + p{margin-top:8px}
   <h3 class="sub" id="check-pitch-and-frequency">Check pitch and frequency</h3>
   <div class="also">
     <ul>
-      <li><b>Compare two signals.</b> <small>Tap the MASTER meter on HOME or MIXER. Hold SHIFT and turn knob 5 (METER) to choose the signal. Tap PHASE for STEREO IMAGE. Tap the vectorscope to open OSCILLOSCOPE. Choose INPUT 1 and INPUT 2 and turn VIEW to PHASE to compare them in X-Y.</small></li>
+      <li><b>Compare two signals.</b> <small>Tap the MASTER meter on HOME or MIXER. Hold SHIFT and turn knob 5 (METER) to choose the signal. Tap PHASE for STEREO IMAGE. Tap the vectorscope to open OSCILLOSCOPE. Choose INPUT 1 and INPUT 2 and turn VIEW to PHASE to compare them. For oscilloscope art, set INPUT 2 to OFF and turn VIEW one more click to XY. The left channel moves the beam horizontally and the right channel moves it vertically. Both axes share one gain. Tap FLIP X to mirror the picture left to right or FLIP Y to turn upside-down artwork upright. You can also hold SHIFT and turn knob 1 for X or knob 2 for Y. Both settings start off, work during HOLD and stay saved for XY. They leave the audio and PHASE readings unchanged. Turn knob 4 (TRAIL) from 80 ms to 40 or 20 ms for less afterglow. Tap the picture to freeze or resume it.</small></li>
       <li><b>Tune a sample or instrument.</b> <small>Open the MASTER meter on HOME or MIXER and tap TUNER. Turn knob 1 (METER) to choose MAIN OUT, DRIFTNET, a track or EXT IN 1-2. Play one note at a time. Set CHANNEL to isolate the left or right input if needed. A4 defaults to 440 Hz and adjusts from 400 to 480 Hz. Reduce SPAN for a closer look around zero. Knob 6 (LOCK) sets how close to the target the note must be to turn green. Choose 0.1 to 5 cents. The default is 1 cent. The trace below shows recent pitch drift.</small></li>
       <li><b>Fine-tune with the strobe.</b> <small>Tap STROBE or turn VIEW on knob 5. The stripes move left when flat and right when sharp. Adjust the pitch until they stand still. You can still see fine drift inside the green zone. Tap NEEDLE to return.</small></li>
       <li><b>Inspect a mix.</b> <small>Tap SPECTRUM for a logarithmic view from 20 Hz to 20 kHz. The top row shows the strongest peak. Drag across the plot to read a frequency band, its nearest note and its level in dBFS. Turn knob 6 (CURSOR) to step one band at a time. Tap PEAK to follow the loudest frequency again without erasing the peak trace. STEREO averages channel power, so opposite polarities stay visible. RANGE sets the depth of the plot. PEAK HOLD sets how long the upper trace stays.</small></li>
@@ -1203,7 +1203,7 @@ footer p + p{margin-top:8px}
     <span class="lab">Try it</span>
     <ol>
       <li>Set a track's type to <kbd>PLUGIN</kbd>.</li>
-      <li>In TRACK MENU, use <kbd>SELECT PLUGIN</kbd>, then <kbd>OPEN UI</kbd>.</li>
+      <li>In TRACK MENU, use <kbd>SELECT PLUGIN</kbd>, then open the <kbd>PLUGIN</kbd> card. Use <kbd>SET SCALE</kbd> to adjust the pad range. Lower ROOT NOTE by 12 for one octave down.</li>
       <li>For an effect, choose ADD PLUG-IN in the rack editor, or the <kbd>PLUGIN</kbd> group in SELECT FX.</li>
     </ol>
   </div>
@@ -1213,21 +1213,24 @@ footer p + p{margin-top:8px}
   </figure>
   <div class="also">
     <h3>Plug-ins on the stick</h3>
-    <p>The <b>0.0.7 development stick</b> includes all eleven below. <b>0.0.6-alpha</b> includes Anvil, Cortex Filter, Kerf, Machine, Reverie and Slink. Check <code>driftos-data/driftos-docs/PLUGINS.txt</code> on your stick for exact versions and license paths. The <a href="https://github.com/hdslave/DriftOS#install-clap-plug-ins">release table</a> links to individual downloads.</p>
+    <p>The updated <b>0.0.7 stick</b> includes all fourteen below. <b>0.0.6-alpha</b> includes Anvil, Cortex Filter, Kerf, Machine, Reverie and Slink. Check <code>driftos-data/driftos-docs/PLUGINS.txt</code> on your stick for exact versions and license paths. The <a href="https://github.com/hdslave/DriftOS#install-clap-plug-ins">release table</a> links to individual downloads.</p>
     <table class="plug">
       <thead><tr><th scope="col">Plug-in</th><th scope="col">What it is</th></tr></thead>
       <tbody>
         <tr><td><b>Anvil</b></td><td>Percussion synth</td></tr>
         <tr><td><b>Cortex Filter</b></td><td>Stereo filter effect</td></tr>
         <tr><td><b>Echelon</b></td><td>Synth and sequencer</td></tr>
+        <tr><td><b>Fonic</b></td><td>Monophonic drum synth</td></tr>
         <tr><td><b>Foundry</b></td><td>16-voice 808/909/606 drum machine</td></tr>
         <tr><td><b>Kerf</b></td><td>Monophonic subtractive synth</td></tr>
         <tr><td><b>Machine</b></td><td>18-engine synthesizer and drum kit</td></tr>
+        <tr><td><b>Mist</b></td><td>Eight-voice Super Saw synth</td></tr>
         <tr><td><b>MoonBass</b></td><td>Analog-style kick synth</td></tr>
         <tr><td><b>Mystik</b></td><td>Hand percussion synth</td></tr>
         <tr><td><b>Nexus</b></td><td>Macro oscillator synth</td></tr>
         <tr><td><b>Reverie</b></td><td>Pad and chord synth</td></tr>
         <tr><td><b>Slink</b></td><td>Acid bass synth and step sequencer</td></tr>
+        <tr><td><b>Zilla</b></td><td>Vocal harmony instrument and vocoder effect</td></tr>
       </tbody>
     </table>
     <ul>
@@ -1324,6 +1327,8 @@ footer p + p{margin-top:8px}
     <p><b>Renaming later.</b> Connect the sticks containing projects that use the sound. In <b>BROWSE › SAMPLE ACTIONS › RENAME FILE</b>, review the links before tapping <b>APPLY</b>. DriftOS renames the tempo file too. Updating the open project clears its undo history. A stock project or recovery copy that uses the sample blocks the rename.</p>
   </div>
   <h3 class="sub" id="chop">Chop</h3>
+  <p class="sub-lead"><b>Play a loop right away.</b> Load a new sample in BROWSE and press <kbd>SLICE</kbd>. Pads 1–16 play equal sections of the whole sample. A normal reload of the same sound keeps your edits. Choose <b>LOAD TO SLICES</b> to reset the grid.</p>
+  <p>BROWSE enables MASTER TEMPO for tempo-tagged loops and recognises full-file loop markers and the words LOOP, LOOPS or BPM in the file or folder name. For an untagged loop, <b>LOAD TO SLICES</b> also enables sync. DriftOS estimates the tempo from the length when no tempo data is available. Check BAR and BPM in SAMPLING if it guesses the wrong beat count. An existing stretch mode stays selected.</p>
   <p class="sub-lead"><b>From a file.</b> Open <kbd>CHOP</kbd> from FILES or BROWSE and choose how to cut. <kbd>CHOP IN PLACE ON TRACK</kbd> loads the original file and adds its slices to the chosen SAMPLE track. For processed slices, use <kbd>EXPORT TO SAMPLES</kbd>. Set <kbd>AFTER EXPORT</kbd> to <kbd>LOAD TO TRACK</kbd> to join the exports into one sliced sample on the chosen track, or <kbd>MAKE KIT</kbd> to assign the first sixteen exports to tracks 1 to 16, skipping tracks that are set to anything other than SAMPLE.</p>
   <figure class="shot" style="margin-top:16px">
     <img src="img/chop.svg" width="960" height="540" loading="lazy" alt="A waveform is cut into sixteen coloured slices. Sixteen pads below carry the same colours and flash in order as each slice plays.">
@@ -1370,7 +1375,7 @@ footer p + p{margin-top:8px}
     <ul>
       <li><b>Four ways to CHOP.</b> <small>Equal parts, a BPM grid, transients, or slices you place by hand.</small></li>
       <li><b>Edit each slice.</b> <small>In CHOP's EDIT SLICES, apply reverse, pitch, gain, fades, mono or PAUL STRETCH to one slice, the marked ones, or all. PAUL STRETCH takes the place of reverse, pitch and tempo matching while enabled. Export lets you name the folder.</small></li>
-      <li><b>AUTO SLICE.</b> <small>Detects transients in the track's sample. CHOP asks you to confirm the slice count before replacing the grid.</small></li>
+      <li><b>AUTO SLICE.</b> <small>Detects attacks in either channel and skips leading silence. Quiet gaps and the silent tail stay with the preceding hit. If the entire selection is below −60 dBFS, your grid stays in place. CHOP asks you to confirm the slice count before replacing the grid.</small></li>
       <li><b>RANDOMIZE SLICES.</b> <small>Changes steps that have a FULL trigger and a slice. The sample needs at least two slices.</small></li>
       <li><b>RETRO sampling.</b> <small>With RETRO ON in LIVE SAMPLING, REC grabs the latest completed window shown on screen. Short windows advance each beat, and 1-, 2- and 4-bar windows advance each bar. An 8-bar window ends at the next PATTERN QUANTIZE boundary. Audio is recoverable once the live sampler is buffering that source.</small></li>
       <li><b>OVERDUB.</b> <small>At the take’s original tempo, arm OVERDUB on the looping take. The next pass starts at the loop boundary. UNDO LAYER steps back through up to eight versions.</small></li>
@@ -1448,12 +1453,13 @@ footer p + p{margin-top:8px}
   <div class="also">
     <ul>
       <li><b>Shape the chord.</b> <small>Turn <b>Invert</b> to move notes by octaves and <b>Spread</b> to open up the voicing. <b>Voices</b> keeps the source on Auto or sets 2–8 notes. Strum runs low to high for positive values and high to low for negative values. Choose Off or 5–200 ms from first note to last, in 5 ms steps.</small></li>
-      <li><b>Play the pads.</b> <small>Open <b>CHORD PADS</b> and try the built-in First light set. Tap <b>KEEP</b> and a slot from 9 to 16 to keep the voicing and strum for this session. Write it to a step and save the project to keep it after shutdown.</small></li>
-      <li><b>Use the chord again.</b> <small>Under <b>MORE</b>, use <b>COPY NOTES</b> and <b>PASTE NOTES</b> to transfer a voicing between tracks. <b>SET TRACK DEFAULT</b> applies it to triggers without their own notes. Written chords keep their own pitches.</small></li>
+      <li><b>Play while editing the instrument.</b> <small>Focus <b>NOTE</b> on TRACK MENU and switch <b>Chord Lock</b> on with knob 1. Choose a set with knob 2 and transpose it with knob 3. Open the <b>PLUGIN</b> card to edit the sound. Turn the lock off to use regular SCALE pads.</small></li>
+      <li><b>Play the pads.</b> <small>Open <b>CHORD PADS</b> and tap the set name to browse the built-in sets, Reverie’s bundled pad sets, and your own. On a plug-in track, hold a pad to sustain the chord. Tap <b>KEEP</b> and a slot from 9 to 16 to keep the voicing and strum for this session. Write it to a step and save the project to keep it after shutdown.</small></li>
+      <li><b>Use the chord again.</b> <small>Under <b>MORE</b>, use <b>COPY NOTES</b> and <b>PASTE NOTES</b> to transfer a voicing between tracks. <b>SET TRACK DEFAULT</b> applies it to triggers without their own notes. Selecting a step loads its notes without changing pages. Tap <b>BUILD CHORD</b> to edit them, or enable <b>MORE › AUTO BUILD</b> for automatic switching. Pitches, length, velocity and strum stay with the step when you clear automation.</small></li>
       <li><b>Instrument limits.</b> <small>Sample notes share an envelope and must stay within two octaves of C5 after tuning. The AS-1 profile offers Root, Bass or Arp under MORE. THRU and frozen tracks cannot take chord edits.</small></li>
     </ul>
   </div>
-  <p class="sub-lead">For your own sets, create a <code>Chords</code> folder beside <code>Projects</code> in your library. Save <code>User.tsv</code> there before launch. The <a href="https://github.com/hdslave/DriftOS/blob/main/docs/chords.md#chord-pads-and-user-sets">Chord Mode guide</a> includes a sample file and the full control list.</p>
+  <p class="sub-lead">For your own sets, use <code>driftos-data/driftos/Chords/</code>. Save <code>User.tsv</code> there before launch. The <a href="https://github.com/hdslave/DriftOS/blob/main/docs/chords.md#chord-pads-and-user-sets">Chord Mode guide</a> includes a sample file and the full control list.</p>
   <div class="also">
     <h3>Also new</h3>
     <ul>
@@ -1510,6 +1516,7 @@ footer p + p{margin-top:8px}
   <div class="also">
     <h3>Also new</h3>
     <ul>
+      <li><b>Remove a modulation link.</b> <small>With the LFO or AT quick controls selected, hold SHIFT and tap a linked parameter to remove that source from the parameter. UNDO restores the link.</small></li>
       <li><b>LFO rhythm.</b> <small>Both LFO destinations offer STEP PROB and STEP MUTE under SEQUENCE. Fill every step, then try STEP MUTE with FREE mode, SQUARE, SYNC, SPEED 2 steps and DEPTH 127. With phase at zero, even steps play and odd steps rest. A negative DEPTH 2 flips the rhythm. STEP PROB moves the chance around the step lock or track default. On GENERATE, PRE LFO shows the rhythm before live step modulation.</small></li>
       <li><b>Recorded motion.</b> <small>VOLUME, PAN, SEND, PITCH, AMP ENVELOPE, GRAIN and WAVE controls and the insert FX knobs record as lanes, and so do touch-strip moves. On MIDI and External Synth tracks, the PITCH BEND, AFTER TOUCH and CC1–CC4 rows record while ACTIVE. An M badge marks anything that has a lane.</small></li>
       <li><b>Modulation envelope.</b> <small>On a sample track, add a filter, open AMP ENVELOPE and select the filter's CUT OFF with ENV DEST or knob 6. Hold <kbd>SHIFT</kbd> to see the second envelope. Use knobs 1, 2 and 5 or drag A, H and D to shape its attack, hold and decay. Turn knob 6 right for positive depth or left for negative depth. At zero the filter stays put. Set ENV DECAY to AMP to follow the volume envelope.</small></li>
@@ -1637,7 +1644,8 @@ footer p + p{margin-top:8px}
         <li><b>MUTE / SOLO MEMORY.</b> <small>Mutes and solos stay with each pattern, or with the whole scene.</small></li>
         <li><b>Copy a scene.</b> <small>Choose PROJECT › COPY CURRENT SCENE TO. Pick the destination and confirm which scene to replace. Undo restores it in one step. The clipboard stays available.</small></li>
         <li><b>Undo and redo.</b> <small>Hold SHIFT and tap BACK to undo, or tap HOME to redo. You can step through four edits. Close any popup first. A two-second SHIFT + BACK hold returns to the boot menu when available.</small></li>
-        <li><b>Find a project.</b> <small>In PROJECT › OPEN, tap NAME, SIZE, SCENES or LOCATION to sort. Tap the same heading to reverse it. TIME puts the newest first. Tap REFRESH after changing sticks. A moving waveform shows loading progress.</small></li>
+        <li><b>Find a project.</b> <small>In PROJECT › OPEN, tap NAME, TIME, SIZE, SCENES or LOCATION to sort. Tap the same heading to reverse it. TIME puts the newest first. Tap REFRESH after changing sticks. A moving waveform shows loading progress.</small></li>
+        <li><b>Start playback after opening.</b> <small>During OPEN, pressing PLAY once queues the start. DriftOS waits for samples, plug-ins and the audio engine to finish setup. Press STOP to clear a queued start. CANCEL is available until the old project is replaced. If OPEN reports missing samples or a recovery warning, review it before starting playback manually.</small></li>
         <li><b>Sort your samples.</b> <small>In BROWSE and FILES, use SORT for A to Z, Z to A, smallest first, largest first or TIME (newest first). Folders stay at the top.</small></li>
         <li><b>Swap two tracks.</b> <small>TRACK SETTING swaps two tracks in a scene, with their pattern columns and plug-ins, in one undo step.</small></li>
         <li><b>Six or eight REPEAT rates.</b> <small>UTILITY › PADS &amp; STRIP › TOUCH STRIP › REPEAT ZONES offers four rates, six with triplets or eight from 1/2 to 1/64. REPEAT VELOCITY defaults to PRESSURE. Choose FIXED to repeat the first hit’s velocity.</small></li>
@@ -1679,7 +1687,7 @@ footer p + p{margin-top:8px}
         <li><b>CPU TEMP and DSP USAGE.</b> <small>Two optional readouts in the status row: processor temperature, where there is a sensor, and audio load.</small></li>
         <li><b>MUTE LED BRIGHTNESS.</b> <small>A muted track's pad can stay lit, at a level you choose.</small></li>
         <li><b>SLICE PAD COLOR.</b> <small>In UTILITY › PADS &amp; STRIP, TRACK COLOR lights every SLICE pad in the track's colour. PER SLICE, the default, shows each slice's own colour.</small></li>
-        <li><b>PAD TRIG FLASH.</b> <small>In UTILITY › PADS &amp; STRIP, ON flashes a track's pad each time it plays, from a step or a MIDI note as well as a press. It starts OFF.</small></li>
+        <li><b>PAD TRIG FLASH.</b> <small>In UTILITY › PADS &amp; STRIP, ON flashes a track's pad each time it plays, from a step or a MIDI note as well as a press. It starts ON.</small></li>
         <li><b>TRACK TRIG FLASH.</b> <small>In UTILITY › DISPLAY, OFF keeps the track tiles on HOME and TRACK SETTING still when a track plays. It starts ON.</small></li>
         <li><b>MOTION STEP LEDS.</b> <small>Turn this on in UTILITY › PADS &amp; STRIP to see dim white lights for recorded motion, PARAM steps and locks on steps without notes. It starts off. The playhead stays bright white either way.</small></li>
         <li><b>Send hint.</b> <small>When something modulates SEND AMOUNT but the send cannot be heard, a toast names the reason.</small></li>
@@ -1734,9 +1742,9 @@ footer p + p{margin-top:8px}
 <!-- ───────────────────────────── FINISH ───────────────────────────── -->
 <section class="finish glass" id="finish" aria-labelledby="finish-h">
   <h2 id="finish-h"><span class="cr">Get DriftOS</span></h2>
-  <p class="big">Get the 0.0.6-alpha installer or stick ZIP from Releases. For the 0.0.7 development build, follow the GitHub Actions steps in Chapter 01.</p>
+  <p class="big">Get the installer or stick ZIP from the DriftOS 0.0.7 release.</p>
   <div class="cta">
-    <a class="btn main" href="https://github.com/hdslave/DriftOS/releases">Get DriftOS</a>
+    <a class="btn main" href="https://github.com/hdslave/DriftOS/releases/tag/v0.0.7">Get DriftOS</a>
     <a class="btn" href="https://github.com/hdslave/DriftOS#run-on-the-sp-16">Stick setup</a>
     <a class="btn" href="https://github.com/hdslave/DriftOS#readme">Full README</a>
     <a class="btn" href="https://github.com/hdslave/DriftOS/issues">Report a bug</a>

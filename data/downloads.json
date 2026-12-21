@@ -1,79 +1,85 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-21T15:15:25Z",
+ "updated_at": "2026-12-21T22:39:15Z",
  "projects": [
   {
    "name": "DriftOS",
    "description": "DriftOS is an open-source sampler and groovebox for the TORAIZ SP-16 and Linux",
    "repo_url": "https://github.com/hdslave/DriftOS",
    "releases_url": "https://github.com/hdslave/DriftOS/releases",
-   "release_count": 5,
+   "release_count": 6,
    "latest": {
-    "name": "DriftOS 0.0.6-alpha",
-    "tag": "v0.0.6-alpha",
-    "published_at": "2026-12-13T19:50:06Z",
+    "name": "DriftOS 0.0.7",
+    "tag": "v0.0.7",
+    "published_at": "2026-12-21T20:56:57Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/DriftOS/releases/tag/v0.0.6-alpha",
+    "url": "https://github.com/hdslave/DriftOS/releases/tag/v0.0.7",
     "assets": [
      {
       "name": "driftos",
-      "size": 10085524,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos",
-      "downloads": 14
+      "size": 11730408,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos",
+      "downloads": 1
      },
      {
-      "name": "driftos-0.0.6-alpha-source.tar.gz",
-      "size": 35117596,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-source.tar.gz",
-      "downloads": 4
+      "name": "driftos-0.0.7-lv2-notices.txt",
+      "size": 1579,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7-lv2-notices.txt",
+      "downloads": 1
      },
      {
-      "name": "driftos-0.0.6-alpha-stick.zip",
-      "size": 41442909,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-stick.zip",
-      "downloads": 42
+      "name": "driftos-0.0.7-source.tar.gz",
+      "size": 37951722,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7-source.tar.gz",
+      "downloads": 1
      },
      {
-      "name": "driftos-0.0.6-alpha.sha256",
-      "size": 462,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha.sha256",
-      "downloads": 20
+      "name": "driftos-0.0.7-stick.zip",
+      "size": 47773558,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7-stick.zip",
+      "downloads": 0
+     },
+     {
+      "name": "driftos-0.0.7.sha256",
+      "size": 546,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7.sha256",
+      "downloads": 0
      },
      {
       "name": "DriftOS-Setup-Linux-x64.tar.gz",
-      "size": 27890230,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-Linux-x64.tar.gz",
-      "downloads": 2
+      "size": 27890903,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/DriftOS-Setup-Linux-x64.tar.gz",
+      "downloads": 1
      },
      {
       "name": "DriftOS-Setup-macOS-universal.zip",
-      "size": 20435700,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-macOS-universal.zip",
-      "downloads": 13
+      "size": 20436173,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/DriftOS-Setup-macOS-universal.zip",
+      "downloads": 3
      },
      {
       "name": "DriftOS-Setup-Windows-x64.exe",
-      "size": 12896035,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-Windows-x64.exe",
-      "downloads": 3
+      "size": 12895608,
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/DriftOS-Setup-Windows-x64.exe",
+      "downloads": 2
      },
      {
       "name": "driftos-setup.sha256",
       "size": 293,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-setup.sha256",
-      "downloads": 4
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-setup.sha256",
+      "downloads": 2
      },
      {
       "name": "driftos-vhs-bootmenu-source.tar.gz",
       "size": 324117,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu-source.tar.gz",
-      "downloads": 3
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-vhs-bootmenu-source.tar.gz",
+      "downloads": 0
      },
      {
       "name": "driftos-vhs-bootmenu.zip",
       "size": 799217,
-      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu.zip",
-      "downloads": 3
+      "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-vhs-bootmenu.zip",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -90,13 +96,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 309
+       "downloads": 323
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 309
+       "downloads": 323
       }
      ],
      "family": "bootmenu"
@@ -212,6 +218,36 @@
    "builds": []
   },
   {
+   "name": "hdslave-Mist-Synth",
+   "description": "Eight-voice Super Saw trance synthesizer with chord pads, synced gate and XY performance controls for DriftOS on SP-16.",
+   "repo_url": "https://github.com/hdslave/hdslave-Mist-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Mist-Synth/releases",
+   "release_count": 1,
+   "latest": {
+    "name": "Mist 0.6.5 for SP-16",
+    "tag": "sp16-v0.6.5",
+    "published_at": "2026-12-21T22:16:02Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.5",
+    "assets": [
+     {
+      "name": "Mist-0.6.5-SP16.sha256",
+      "size": 86,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.sha256",
+      "downloads": 2
+     },
+     {
+      "name": "Mist-0.6.5-SP16.zip",
+      "size": 2676892,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.zip",
+      "downloads": 2
+     }
+    ],
+    "family": "sp16"
+   },
+   "builds": []
+  },
+  {
    "name": "hdslave-Slink-Synth",
    "description": "Slink is an acid bass synthesizer and generative TB-3PO sequencer for MPC Sample, DriftOS on SP-16, macOS and Windows.",
    "repo_url": "https://github.com/hdslave/hdslave-Slink-Synth",
@@ -257,7 +293,7 @@
        "name": "Slink-0.9.31-SP-16.zip",
        "size": 30945099,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip",
-       "downloads": 19
+       "downloads": 33
       }
      ],
      "family": "sp16"
@@ -291,7 +327,7 @@
    "description": "Syllable \u2014 SP-16/MPC vocoder plug-in (hdslave)",
    "repo_url": "https://github.com/hdslave/Zilla",
    "releases_url": "https://github.com/hdslave/Zilla/releases",
-   "release_count": 1,
+   "release_count": 2,
    "latest": {
     "name": "Zilla 0.4.5",
     "tag": "v0.4.5",
@@ -321,12 +357,41 @@
       "name": "Zilla-SP16-0.4.5.zip",
       "size": 190852,
       "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip",
-      "downloads": 4
+      "downloads": 5
      }
     ],
     "family": ""
    },
-   "builds": []
+   "builds": [
+    {
+     "name": "Zilla Vocalist for SP-16 (0.4.5 preview)",
+     "tag": "sp16-v0.4.5-vocalist-preview",
+     "published_at": "2026-12-21T17:53:32Z",
+     "prerelease": true,
+     "url": "https://github.com/hdslave/Zilla/releases/tag/sp16-v0.4.5-vocalist-preview",
+     "assets": [
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 201,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/SHA256SUMS.txt",
+       "downloads": 2
+      },
+      {
+       "name": "Zilla-Vocalist-cf8a547-source.tar.gz",
+       "size": 970866,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-source.tar.gz",
+       "downloads": 2
+      },
+      {
+       "name": "Zilla-Vocalist-cf8a547-SP16.zip",
+       "size": 206012,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-SP16.zip",
+       "downloads": 10
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
   },
   {
    "name": "hdslave-Cortex-Filter",
@@ -345,7 +410,7 @@
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
       "size": 313658,
       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.2/hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
-      "downloads": 13
+      "downloads": 14
      },
      {
       "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip.sha256",
@@ -368,7 +433,7 @@
        "name": "CortexFilter-0.4.2-SP-16.zip",
        "size": 368159,
        "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
-       "downloads": 118
+       "downloads": 132
       },
       {
        "name": "SHA256SUMS.txt",
@@ -398,7 +463,7 @@
       "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip",
       "size": 242967,
       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.10/hdslave-Echelon-MPC-Sample-v0.4.10.zip",
-      "downloads": 14
+      "downloads": 15
      },
      {
       "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip.sha256",
@@ -421,7 +486,7 @@
        "name": "Echelon-0.4.10-SP-16.zip",
        "size": 234891,
        "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip",
-       "downloads": 116
+       "downloads": 130
       },
       {
        "name": "SHA256SUMS.txt",
@@ -474,7 +539,7 @@
        "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
        "size": 485052,
        "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
-       "downloads": 116
+       "downloads": 130
       },
       {
        "name": "SHA256SUMS.txt",
@@ -504,7 +569,7 @@
       "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip",
       "size": 315492,
       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.11/hdslave-Nexus-MPC-Sample-v0.1.11.zip",
-      "downloads": 6
+      "downloads": 7
      },
      {
       "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip.sha256",
@@ -527,7 +592,7 @@
        "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
        "size": 491311,
        "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
-       "downloads": 116
+       "downloads": 130
       },
       {
        "name": "SHA256SUMS.txt",
@@ -557,7 +622,7 @@
       "name": "hdslave-Machine-MPC-Sample-v0.2.2.zip",
       "size": 178063,
       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.2/hdslave-Machine-MPC-Sample-v0.2.2.zip",
-      "downloads": 9
+      "downloads": 12
      },
      {
       "name": "hdslave-Machine-MPC-Sample-v0.2.2.zip.sha256",
@@ -580,7 +645,7 @@
        "name": "Machine-0.2.2-sp16.1-SP-16.zip",
        "size": 920758,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
-       "downloads": 117
+       "downloads": 131
       },
       {
        "name": "SHA256SUMS.txt",
@@ -610,7 +675,7 @@
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.3.zip",
       "size": 128041,
       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.3/hdslave-MoonBass-MPC-Sample-v0.2.3.zip",
-      "downloads": 9
+      "downloads": 10
      },
      {
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.3.zip.sha256",
@@ -633,7 +698,7 @@
        "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
        "size": 307545,
        "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "downloads": 116
+       "downloads": 130
       },
       {
        "name": "SHA256SUMS.txt",
@@ -686,7 +751,7 @@
        "name": "Anvil-0.11.10-SP-16.zip",
        "size": 179722,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
-       "downloads": 36
+       "downloads": 51
       },
       {
        "name": "SHA256SUMS.txt",
@@ -732,7 +797,7 @@
    "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor",
    "repo_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine",
    "releases_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases",
-   "release_count": 7,
+   "release_count": 8,
    "latest": {
     "name": "hdslave Foundry 0.7.2 (MPC Sample)",
     "tag": "v0.7.2",
@@ -744,7 +809,7 @@
       "name": "hdslave-Foundry-MPC-Sample-v0.7.2.zip",
       "size": 246630,
       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.2/hdslave-Foundry-MPC-Sample-v0.7.2.zip",
-      "downloads": 10
+      "downloads": 11
      },
      {
       "name": "hdslave-Foundry-MPC-Sample-v0.7.2.zip.sha256",
@@ -757,23 +822,23 @@
    },
    "builds": [
     {
-     "name": "hdslave Foundry 0.7.2-sp16.3 (SP-16)",
-     "tag": "sp16-v0.7.2-sp16.3",
-     "published_at": "2026-12-20T15:00:24Z",
+     "name": "hdslave Foundry 0.7.2-sp16.4 (SP-16)",
+     "tag": "sp16-v0.7.2-sp16.4",
+     "published_at": "2026-12-21T17:23:54Z",
      "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.3",
+     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.4",
      "assets": [
       {
-       "name": "Foundry-0.7.2-sp16.3-SP-16.zip",
-       "size": 600350,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.3/Foundry-0.7.2-sp16.3-SP-16.zip",
-       "downloads": 19
+       "name": "Foundry-0.7.2-sp16.4-SP-16.zip",
+       "size": 603626,
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip",
+       "downloads": 13
       },
       {
        "name": "SHA256SUMS.txt",
        "size": 97,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.3/SHA256SUMS.txt",
-       "downloads": 2
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/SHA256SUMS.txt",
+       "downloads": 1
       }
      ],
      "family": "sp16"
@@ -797,7 +862,7 @@
       "name": "hdslave-Kerf-0.6.8-SP16.zip",
       "size": 158677,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
-      "downloads": 119
+      "downloads": 133
      },
      {
       "name": "SHA256SUMS.txt",
@@ -869,7 +934,7 @@
       "name": "Reverie-0.6.9-MPC-Sample.zip",
       "size": 4283133,
       "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.6.9-MPC-Sample.zip",
-      "downloads": 50
+      "downloads": 51
      },
      {
       "name": "SHA256SUMS-individual.txt",
@@ -898,7 +963,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 438
+       "downloads": 454
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1212,7 +1277,7 @@
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
       "size": 117067858,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip",
-      "downloads": 120
+      "downloads": 121
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v0.11.0-hdslave.1-Reverie-0.6.9-unsigned.zip.sha256",
@@ -1248,7 +1313,7 @@
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
       "size": 94909933,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v0.11.0-hdslave.1/hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip",
-      "downloads": 50
+      "downloads": 52
      },
      {
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v0.11.0-hdslave.1-unsigned.zip.sha256",
