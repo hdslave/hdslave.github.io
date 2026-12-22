@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-22T05:56:20Z",
+ "updated_at": "2026-12-22T06:46:02Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -96,13 +96,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 329
+       "downloads": 331
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 329
+       "downloads": 331
       }
      ],
      "family": "bootmenu"
@@ -114,25 +114,25 @@
    "description": "Mac app and 40-channel CoreAudio device for recording a TORAIZ SP-16 running DriftOS over the DriftNet protocol.",
    "repo_url": "https://github.com/hdslave/DriftNet",
    "releases_url": "https://github.com/hdslave/DriftNet/releases",
-   "release_count": 10,
+   "release_count": 11,
    "latest": {
-    "name": "DriftNet 0.6.1",
-    "tag": "v0.6.1",
-    "published_at": "2026-12-22T05:39:09Z",
+    "name": "DriftNet 0.6.2",
+    "tag": "v0.6.2",
+    "published_at": "2026-12-22T06:41:26Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/DriftNet/releases/tag/v0.6.1",
+    "url": "https://github.com/hdslave/DriftNet/releases/tag/v0.6.2",
     "assets": [
      {
-      "name": "DriftNet-0.6.1-macOS-arm64.pkg",
-      "size": 1842889,
-      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.6.1/DriftNet-0.6.1-macOS-arm64.pkg",
-      "downloads": 2
+      "name": "DriftNet-0.6.2-macOS-arm64.pkg",
+      "size": 1842879,
+      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.6.2/DriftNet-0.6.2-macOS-arm64.pkg",
+      "downloads": 0
      },
      {
       "name": "SHA256SUMS.txt",
       "size": 97,
-      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.6.1/SHA256SUMS.txt",
-      "downloads": 2
+      "url": "https://github.com/hdslave/DriftNet/releases/download/v0.6.2/SHA256SUMS.txt",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -240,7 +240,7 @@
       "name": "Mist-0.6.5-SP16.zip",
       "size": 2676892,
       "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.zip",
-      "downloads": 7
+      "downloads": 9
      }
     ],
     "family": "sp16"
@@ -293,7 +293,7 @@
        "name": "Slink-0.9.31-SP-16.zip",
        "size": 30945099,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip",
-       "downloads": 41
+       "downloads": 43
       }
      ],
      "family": "sp16"
@@ -386,7 +386,7 @@
        "name": "Zilla-Vocalist-cf8a547-SP16.zip",
        "size": 206012,
        "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-SP16.zip",
-       "downloads": 16
+       "downloads": 18
       }
      ],
      "family": "sp16"
@@ -433,7 +433,7 @@
        "name": "CortexFilter-0.4.2-SP-16.zip",
        "size": 368159,
        "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
-       "downloads": 138
+       "downloads": 140
       },
       {
        "name": "SHA256SUMS.txt",
@@ -486,7 +486,7 @@
        "name": "Echelon-0.4.10-SP-16.zip",
        "size": 234891,
        "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip",
-       "downloads": 136
+       "downloads": 138
       },
       {
        "name": "SHA256SUMS.txt",
@@ -539,7 +539,7 @@
        "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
        "size": 485052,
        "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
-       "downloads": 136
+       "downloads": 138
       },
       {
        "name": "SHA256SUMS.txt",
@@ -592,7 +592,7 @@
        "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
        "size": 491311,
        "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
-       "downloads": 136
+       "downloads": 138
       },
       {
        "name": "SHA256SUMS.txt",
@@ -645,7 +645,7 @@
        "name": "Machine-0.2.2-sp16.1-SP-16.zip",
        "size": 920758,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
-       "downloads": 137
+       "downloads": 139
       },
       {
        "name": "SHA256SUMS.txt",
@@ -698,7 +698,7 @@
        "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
        "size": 307545,
        "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "downloads": 136
+       "downloads": 138
       },
       {
        "name": "SHA256SUMS.txt",
@@ -751,7 +751,7 @@
        "name": "Anvil-0.11.10-SP-16.zip",
        "size": 179722,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
-       "downloads": 57
+       "downloads": 59
       },
       {
        "name": "SHA256SUMS.txt",
@@ -832,7 +832,7 @@
        "name": "Foundry-0.7.2-sp16.4-SP-16.zip",
        "size": 603626,
        "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip",
-       "downloads": 19
+       "downloads": 21
       },
       {
        "name": "SHA256SUMS.txt",
@@ -862,7 +862,7 @@
       "name": "hdslave-Kerf-0.6.8-SP16.zip",
       "size": 158677,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
-      "downloads": 139
+      "downloads": 141
      },
      {
       "name": "SHA256SUMS.txt",
@@ -963,7 +963,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 462
+       "downloads": 464
       },
       {
        "name": "SHA256SUMS.txt",
