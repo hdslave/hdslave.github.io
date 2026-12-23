@@ -30,8 +30,11 @@ runs every hour, on every push to `main`, and from the Actions tab
 (**Run workflow**) when you want it now. It needs no tokens or secrets.
 
 - `scripts/update_downloads.py` writes `data/downloads.json`: the newest
-  published release of every public hdslave repository that has releases
-  (forks and archived repositories are left out). The home and downloads pages
+  published release of every public hdslave repository that has releases.
+  Archived repositories are left out, and so are forks, except the ones in `FORKS`.
+  A Mac or Windows build that is only in an older release is listed too.
+  `OLD_DESCRIPTIONS` replaces a repository description that is out of date until
+  it is changed on GitHub. The home and downloads pages
   read that file, so a new release appears within about an hour, or right away
   if you run the workflow.
 - `scripts/sync_quest.sh` copies the pages, styles, scripts and pictures in
@@ -45,9 +48,10 @@ runs every hour, on every push to `main`, and from the Actions tab
   Quest and previews, still updates the downloads, and ends as failed with the
   missing file's name. Run it yourself with `python3 scripts/check_links.py`.
 
-The SP-16 screens of Foundry, MoonBass, Mystik and Nexus are in `assets/sp16/`.
-They were copied by hand from those plug-ins' own repositories, because the
-collection has no SP-16 previews of them yet. The workflow doesn't refresh them.
+The SP-16 screens of Foundry, MoonBass, Mystik, Nexus, Echelon, Mist and Fonic are
+in `assets/sp16/`. They came by hand from those plug-ins' own repositories (Echelon's
+was drawn by its host test, `tests/host.cpp`, at 0.4.10), because the collection has
+no SP-16 previews of them yet. The workflow doesn't refresh them.
 
 If `data/downloads.json` can't be read, the pages ask GitHub's public API
 directly, and if that fails the plain Releases links stay on the page.
