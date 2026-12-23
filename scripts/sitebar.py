@@ -50,7 +50,7 @@ SITES = {
             ("Drift Quest", "/DriftOS/quest/", "quest", None, "Manual"),
             ("Features", "#features", None, "features", "Stock vs"),
             ("Plug-ins", "#plugins", None, "plugins", "SP-16"),
-            ("Get DriftOS", "#get", None, "get", "Setup"),
+            ("Get DriftOS", "#get", None, "get", "Stick ZIP"),
             ("DriftNet", "#driftnet", None, "driftnet", "Mac"),
         ],
         "chip": ("Drift Quest", "/DriftOS/quest/"),
