@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-24T04:59:10Z",
+ "updated_at": "2026-12-24T06:07:23Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -19,7 +19,7 @@
       "name": "driftos-0.0.7-stick.zip",
       "size": 47773558,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7-stick.zip",
-      "downloads": 46
+      "downloads": 51
      }
     ],
     "family": ""
@@ -36,13 +36,13 @@
        "name": "driftos-vhs-bootmenu-source.tar.gz",
        "size": 324117,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 439
+       "downloads": 442
       },
       {
        "name": "driftos-vhs-bootmenu.zip",
        "size": 799217,
        "url": "https://github.com/hdslave/DriftOS/releases/download/bootmenu-v1.3.0-driftos-vhs-panel-v2/driftos-vhs-bootmenu.zip",
-       "downloads": 437
+       "downloads": 440
       }
      ],
      "family": "bootmenu"
@@ -158,59 +158,29 @@
    "builds": []
   },
   {
-   "name": "hdslave-Mist-Synth",
-   "description": "Eight-voice Super Saw trance synthesizer with chord pads, synced gate and XY performance controls for DriftOS on SP-16.",
-   "repo_url": "https://github.com/hdslave/hdslave-Mist-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Mist-Synth/releases",
-   "release_count": 1,
-   "latest": {
-    "name": "Mist 0.6.5 for SP-16",
-    "tag": "sp16-v0.6.5",
-    "published_at": "2026-12-21T22:16:02Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.5",
-    "assets": [
-     {
-      "name": "Mist-0.6.5-SP16.sha256",
-      "size": 86,
-      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.sha256",
-      "downloads": 2
-     },
-     {
-      "name": "Mist-0.6.5-SP16.zip",
-      "size": 2676892,
-      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.zip",
-      "downloads": 119
-     }
-    ],
-    "family": "sp16"
-   },
-   "builds": []
-  },
-  {
    "name": "hdslave-Slink-Synth",
    "description": "Slink is an acid bass synthesizer and generative TB-3PO sequencer for MPC Sample, DriftOS on SP-16, macOS and Windows.",
    "repo_url": "https://github.com/hdslave/hdslave-Slink-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Slink-Synth/releases",
-   "release_count": 30,
+   "release_count": 31,
    "latest": {
-    "name": "hdslave Slink 0.9.31 (MPC Sample)",
-    "tag": "v0.9.31",
-    "published_at": "2026-12-20T05:07:07Z",
+    "name": "hdslave Slink 0.9.33 (MPC Sample)",
+    "tag": "v0.9.33",
+    "published_at": "2026-12-24T05:57:56Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.31",
+    "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/tag/v0.9.33",
     "assets": [
      {
-      "name": "hdslave-Slink-MPC-Sample-v0.9.31.zip",
-      "size": 269448,
-      "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.31/hdslave-Slink-MPC-Sample-v0.9.31.zip",
-      "downloads": 29
+      "name": "hdslave-Slink-MPC-Sample-v0.9.33.zip",
+      "size": 311170,
+      "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.33/hdslave-Slink-MPC-Sample-v0.9.33.zip",
+      "downloads": 0
      },
      {
-      "name": "hdslave-Slink-MPC-Sample-v0.9.31.zip.sha256",
+      "name": "hdslave-Slink-MPC-Sample-v0.9.33.zip.sha256",
       "size": 103,
-      "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.31/hdslave-Slink-MPC-Sample-v0.9.31.zip.sha256",
-      "downloads": 6
+      "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.33/hdslave-Slink-MPC-Sample-v0.9.33.zip.sha256",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -233,7 +203,7 @@
        "name": "Slink-0.9.31-SP-16.zip",
        "size": 30945099,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip",
-       "downloads": 158
+       "downloads": 162
       }
      ],
      "family": "sp16"
@@ -283,13 +253,13 @@
        "name": "Slink-0.9.28-macOS-universal-CLAP.zip",
        "size": 312129301,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-CLAP.zip",
-       "downloads": 9
+       "downloads": 10
       },
       {
        "name": "Slink-0.9.28-macOS-universal-VST3.zip",
        "size": 312608031,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-macOS-universal-VST3.zip",
-       "downloads": 11
+       "downloads": 12
       },
       {
        "name": "Slink-0.9.28-MPC-Sample.zip",
@@ -307,13 +277,13 @@
        "name": "Slink-0.9.28-Windows-x64-CLAP.zip",
        "size": 155040241,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-CLAP.zip",
-       "downloads": 12
+       "downloads": 13
       },
       {
        "name": "Slink-0.9.28-Windows-x64-VST3.zip",
        "size": 156092954,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/v0.9.28/Slink-0.9.28-Windows-x64-VST3.zip",
-       "downloads": 14
+       "downloads": 15
       }
      ],
      "family": "Mac and Windows"
@@ -321,666 +291,29 @@
    ]
   },
   {
-   "name": "Fonic",
-   "description": "Microtonic-style monophonic drum synth for DriftOS on SP-16, with 430 presets. A fork of Nicolas Kaniak's Minitonic.",
-   "repo_url": "https://github.com/hdslave/Fonic",
-   "releases_url": "https://github.com/hdslave/Fonic/releases",
-   "release_count": 1,
-   "latest": {
-    "name": "Fonic 0.1.15",
-    "tag": "v0.1.15",
-    "published_at": "2026-12-19T18:28:17Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/Fonic/releases/tag/v0.1.15",
-    "assets": [
-     {
-      "name": "Fonic-0.1.15-CLAP-source.zip",
-      "size": 568614,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.15/Fonic-0.1.15-CLAP-source.zip",
-      "downloads": 3
-     },
-     {
-      "name": "minitonic-0.1.15.zip",
-      "size": 153998,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.15/minitonic-0.1.15.zip",
-      "downloads": 131
-     },
-     {
-      "name": "release-SHA256SUMS.txt",
-      "size": 182,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.15/release-SHA256SUMS.txt",
-      "downloads": 3
-     }
-    ],
-    "family": ""
-   },
-   "builds": []
-  },
-  {
-   "name": "Zilla",
-   "description": "Playable vocal processor and vocoder for DriftOS on SP-16, with a Mac build for Apple silicon.",
-   "repo_url": "https://github.com/hdslave/Zilla",
-   "releases_url": "https://github.com/hdslave/Zilla/releases",
-   "release_count": 2,
-   "latest": {
-    "name": "Zilla 0.4.5",
-    "tag": "v0.4.5",
-    "published_at": "2026-12-19T17:36:23Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/Zilla/releases/tag/v0.4.5",
-    "assets": [
-     {
-      "name": "SHA256SUMS.txt",
-      "size": 268,
-      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/SHA256SUMS.txt",
-      "downloads": 3
-     },
-     {
-      "name": "Zilla-Mac-arm64-0.4.5.zip",
-      "size": 120034,
-      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-Mac-arm64-0.4.5.zip",
-      "downloads": 4
-     },
-     {
-      "name": "Zilla-Source-0.4.5.zip",
-      "size": 489121,
-      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-Source-0.4.5.zip",
-      "downloads": 4
-     },
-     {
-      "name": "Zilla-SP16-0.4.5.zip",
-      "size": 190852,
-      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip",
-      "downloads": 7
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "Zilla Vocalist for SP-16 (0.4.5 preview)",
-     "tag": "sp16-v0.4.5-vocalist-preview",
-     "published_at": "2026-12-21T17:53:32Z",
-     "prerelease": true,
-     "url": "https://github.com/hdslave/Zilla/releases/tag/sp16-v0.4.5-vocalist-preview",
-     "assets": [
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 201,
-       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/SHA256SUMS.txt",
-       "downloads": 2
-      },
-      {
-       "name": "Zilla-Vocalist-cf8a547-source.tar.gz",
-       "size": 970866,
-       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-source.tar.gz",
-       "downloads": 2
-      },
-      {
-       "name": "Zilla-Vocalist-cf8a547-SP16.zip",
-       "size": 206012,
-       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-SP16.zip",
-       "downloads": 127
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Cortex-Filter",
-   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen",
-   "repo_url": "https://github.com/hdslave/hdslave-Cortex-Filter",
-   "releases_url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases",
-   "release_count": 12,
-   "latest": {
-    "name": "hdslave Cortex Filter 0.4.2 (MPC Sample)",
-    "tag": "v0.4.2",
-    "published_at": "2026-12-19T13:09:27Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.4.2",
-    "assets": [
-     {
-      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
-      "size": 313658,
-      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.2/hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip",
-      "downloads": 25
-     },
-     {
-      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip.sha256",
-      "size": 110,
-      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.4.2/hdslave-Cortex-Filter-MPC-Sample-v0.4.2.zip.sha256",
-      "downloads": 6
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Cortex Filter 0.4.2 (SP-16)",
-     "tag": "sp16-v0.4.2",
-     "published_at": "2026-12-19T13:09:18Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/sp16-v0.4.2",
-     "assets": [
-      {
-       "name": "CortexFilter-0.4.2-SP-16.zip",
-       "size": 368159,
-       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
-       "downloads": 253
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 95,
-       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Echelon-Synth",
-   "description": "hdslave Echelon: an eight-oscillator paraphonic CLAP synth for the Akai MPC Sample and the SP-16. Eight oscillators of one model play as a stack or as eight notes, with a percussion voice, two filters, a Drone latch and a spring reverb that feeds back.",
-   "repo_url": "https://github.com/hdslave/hdslave-Echelon-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases",
-   "release_count": 2,
-   "latest": {
-    "name": "hdslave Echelon 0.4.10 (MPC Sample)",
-    "tag": "v0.4.10",
-    "published_at": "2026-12-19T12:59:02Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/tag/v0.4.10",
-    "assets": [
-     {
-      "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip",
-      "size": 242967,
-      "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.10/hdslave-Echelon-MPC-Sample-v0.4.10.zip",
-      "downloads": 28
-     },
-     {
-      "name": "hdslave-Echelon-MPC-Sample-v0.4.10.zip.sha256",
-      "size": 105,
-      "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.10/hdslave-Echelon-MPC-Sample-v0.4.10.zip.sha256",
-      "downloads": 4
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Echelon 0.4.10 (SP-16)",
-     "tag": "sp16-v0.4.10",
-     "published_at": "2026-12-19T12:58:54Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/tag/sp16-v0.4.10",
-     "assets": [
-      {
-       "name": "Echelon-0.4.10-SP-16.zip",
-       "size": 234891,
-       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip",
-       "downloads": 250
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 91,
-       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Mystik-Synth",
-   "description": "hdslave Mystik: a west-coast hand drum (membrane and complex oscillator struck through a modelled vactrol low-pass gate) with a six-mode sequencer, cheap effects and its own screen page, as a CLAP plug-in for the Akai MPC Sample running Melodee",
-   "repo_url": "https://github.com/hdslave/hdslave-Mystik-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases",
-   "release_count": 7,
-   "latest": {
-    "name": "hdslave Mystik 0.4.2 (MPC Sample)",
-    "tag": "v0.4.2",
-    "published_at": "2026-12-19T12:53:25Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/tag/v0.4.2",
-    "assets": [
-     {
-      "name": "hdslave-Mystik-MPC-Sample-v0.4.2.zip",
-      "size": 199924,
-      "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.2/hdslave-Mystik-MPC-Sample-v0.4.2.zip",
-      "downloads": 17
-     },
-     {
-      "name": "hdslave-Mystik-MPC-Sample-v0.4.2.zip.sha256",
-      "size": 103,
-      "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.2/hdslave-Mystik-MPC-Sample-v0.4.2.zip.sha256",
-      "downloads": 13
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Mystik 0.4.2-sp16.1 (SP-16)",
-     "tag": "sp16-v0.4.2-sp16.1",
-     "published_at": "2026-12-19T12:53:16Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/tag/sp16-v0.4.2-sp16.1",
-     "assets": [
-      {
-       "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
-       "size": 485052,
-       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
-       "downloads": 250
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 96,
-       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Nexus-Synth",
-   "description": "hdslave Nexus: Mutable Instruments Plaits' 24 models as a polyphonic CLAP synth (unison, two ADSRs, two LFOs, cycle and random sources, a filter, two modulation matrices, Slide/Tie) with its own screen page, for the Akai MPC Sample running Melodee",
-   "repo_url": "https://github.com/hdslave/hdslave-Nexus-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases",
-   "release_count": 6,
-   "latest": {
-    "name": "hdslave Nexus 0.1.11 (MPC Sample)",
-    "tag": "v0.1.11",
-    "published_at": "2026-12-19T12:52:43Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/tag/v0.1.11",
-    "assets": [
-     {
-      "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip",
-      "size": 315492,
-      "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.11/hdslave-Nexus-MPC-Sample-v0.1.11.zip",
-      "downloads": 17
-     },
-     {
-      "name": "hdslave-Nexus-MPC-Sample-v0.1.11.zip.sha256",
-      "size": 103,
-      "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.11/hdslave-Nexus-MPC-Sample-v0.1.11.zip.sha256",
-      "downloads": 13
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Nexus 0.1.11-sp16.1 (SP-16)",
-     "tag": "sp16-v0.1.11-sp16.1",
-     "published_at": "2026-12-19T12:52:33Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/tag/sp16-v0.1.11-sp16.1",
-     "assets": [
-      {
-       "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
-       "size": 491311,
-       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
-       "downloads": 251
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 96,
-       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Machine",
-   "description": "hdslave Machine: a multi-machine synthesizer in the style of Elektron's machines (4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices, a resonator kick) with its own page on the MPC's screen, as a CLAP plug-in for the Akai MPC Sample running Melodee",
-   "repo_url": "https://github.com/hdslave/hdslave-Machine",
-   "releases_url": "https://github.com/hdslave/hdslave-Machine/releases",
-   "release_count": 7,
-   "latest": {
-    "name": "hdslave Machine 0.2.2 (MPC Sample)",
-    "tag": "v0.2.2",
-    "published_at": "2026-12-19T12:51:33Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Machine/releases/tag/v0.2.2",
-    "assets": [
-     {
-      "name": "hdslave-Machine-MPC-Sample-v0.2.2.zip",
-      "size": 178063,
-      "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.2/hdslave-Machine-MPC-Sample-v0.2.2.zip",
-      "downloads": 22
-     },
-     {
-      "name": "hdslave-Machine-MPC-Sample-v0.2.2.zip.sha256",
-      "size": 104,
-      "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.2/hdslave-Machine-MPC-Sample-v0.2.2.zip.sha256",
-      "downloads": 14
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Machine 0.2.2-sp16.1 (SP-16)",
-     "tag": "sp16-v0.2.2-sp16.1",
-     "published_at": "2026-12-19T12:51:25Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Machine/releases/tag/sp16-v0.2.2-sp16.1",
-     "assets": [
-      {
-       "name": "Machine-0.2.2-sp16.1-SP-16.zip",
-       "size": 920758,
-       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
-       "downloads": 253
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 97,
-       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-MoonBass-Synth",
-   "description": "hdslave MoonBass: an analog-style kick drum synthesizer (Jomox ModBase 09 Mk I/II and MBase 11 style, every parameter paged out) as a CLAP plug-in for the Akai MPC Sample running Melodee",
-   "repo_url": "https://github.com/hdslave/hdslave-MoonBass-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases",
-   "release_count": 8,
-   "latest": {
-    "name": "hdslave MoonBass 0.2.3 (MPC Sample)",
-    "tag": "v0.2.3",
-    "published_at": "2026-12-19T12:47:29Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/tag/v0.2.3",
-    "assets": [
-     {
-      "name": "hdslave-MoonBass-MPC-Sample-v0.2.3.zip",
-      "size": 128041,
-      "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.3/hdslave-MoonBass-MPC-Sample-v0.2.3.zip",
-      "downloads": 21
-     },
-     {
-      "name": "hdslave-MoonBass-MPC-Sample-v0.2.3.zip.sha256",
-      "size": 105,
-      "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.3/hdslave-MoonBass-MPC-Sample-v0.2.3.zip.sha256",
-      "downloads": 14
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave MoonBass 0.2.3-sp16.1 (SP-16)",
-     "tag": "sp16-v0.2.3-sp16.1",
-     "published_at": "2026-12-19T12:47:21Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/tag/sp16-v0.2.3-sp16.1",
-     "assets": [
-      {
-       "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "size": 307545,
-       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "downloads": 251
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 98,
-       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/SHA256SUMS.txt",
-       "downloads": 2
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Anvil-Synth",
-   "description": "hdslave Anvil: an 8-step analog-style percussion synthesizer (DFAM/Edge panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
-   "repo_url": "https://github.com/hdslave/hdslave-Anvil-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases",
-   "release_count": 19,
-   "latest": {
-    "name": "hdslave Anvil 0.11.9 (MPC Sample)",
-    "tag": "v0.11.9",
-    "published_at": "2026-12-19T12:46:53Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.11.9",
-    "assets": [
-     {
-      "name": "hdslave-Anvil-MPC-Sample-v0.11.9.zip",
-      "size": 198109,
-      "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.9/hdslave-Anvil-MPC-Sample-v0.11.9.zip",
-      "downloads": 15
-     },
-     {
-      "name": "hdslave-Anvil-MPC-Sample-v0.11.9.zip.sha256",
-      "size": 103,
-      "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.9/hdslave-Anvil-MPC-Sample-v0.11.9.zip.sha256",
-      "downloads": 5
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Anvil 0.11.10 (SP-16)",
-     "tag": "sp16-v0.11.10",
-     "published_at": "2026-12-20T03:46:18Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/sp16-v0.11.10",
-     "assets": [
-      {
-       "name": "Anvil-0.11.10-SP-16.zip",
-       "size": 179722,
-       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
-       "downloads": 178
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 90,
-       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/SHA256SUMS.txt",
-       "downloads": 4
-      }
-     ],
-     "family": "sp16"
-    },
-    {
-     "name": "hdslave Anvil Desktop 0.6.0 (macOS and Windows)",
-     "tag": "desktop-v0.6.0",
-     "published_at": "2026-12-09T04:10:23Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/desktop-v0.6.0",
-     "assets": [
-      {
-       "name": "hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
-       "size": 245491,
-       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
-       "downloads": 16
-      },
-      {
-       "name": "hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip",
-       "size": 265291,
-       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip",
-       "downloads": 13
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 234,
-       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/SHA256SUMS.txt",
-       "downloads": 7
-      }
-     ],
-     "family": "desktop"
-    }
-   ]
-  },
-  {
-   "name": "hdslave-Foundry-Drum-Machine",
-   "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor",
-   "repo_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine",
-   "releases_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases",
-   "release_count": 8,
-   "latest": {
-    "name": "hdslave Foundry 0.7.2 (MPC Sample)",
-    "tag": "v0.7.2",
-    "published_at": "2026-12-19T12:45:21Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/v0.7.2",
-    "assets": [
-     {
-      "name": "hdslave-Foundry-MPC-Sample-v0.7.2.zip",
-      "size": 246630,
-      "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.2/hdslave-Foundry-MPC-Sample-v0.7.2.zip",
-      "downloads": 19
-     },
-     {
-      "name": "hdslave-Foundry-MPC-Sample-v0.7.2.zip.sha256",
-      "size": 104,
-      "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.2/hdslave-Foundry-MPC-Sample-v0.7.2.zip.sha256",
-      "downloads": 7
-     }
-    ],
-    "family": ""
-   },
-   "builds": [
-    {
-     "name": "hdslave Foundry 0.7.2-sp16.4 (SP-16)",
-     "tag": "sp16-v0.7.2-sp16.4",
-     "published_at": "2026-12-21T17:23:54Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.4",
-     "assets": [
-      {
-       "name": "Foundry-0.7.2-sp16.4-SP-16.zip",
-       "size": 603626,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip",
-       "downloads": 139
-      },
-      {
-       "name": "SHA256SUMS.txt",
-       "size": 97,
-       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/SHA256SUMS.txt",
-       "downloads": 3
-      }
-     ],
-     "family": "sp16"
-    }
-   ]
-  },
-  {
-   "name": "kerf",
-   "description": "Kerf for the SP-16. Ultra-optimized synth experiment.",
-   "repo_url": "https://github.com/hdslave/kerf",
-   "releases_url": "https://github.com/hdslave/kerf/releases",
-   "release_count": 4,
-   "latest": {
-    "name": "hdslave Kerf 0.6.8 (SP-16)",
-    "tag": "v0.6.8",
-    "published_at": "2026-12-19T12:45:20Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/kerf/releases/tag/v0.6.8",
-    "assets": [
-     {
-      "name": "hdslave-Kerf-0.6.8-SP16.zip",
-      "size": 158677,
-      "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
-      "downloads": 255
-     },
-     {
-      "name": "SHA256SUMS.txt",
-      "size": 94,
-      "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/SHA256SUMS.txt",
-      "downloads": 2
-     }
-    ],
-    "family": ""
-   },
-   "builds": []
-  },
-  {
    "name": "hdslave-Reverie-Synth",
    "description": "hdslave Reverie: a pad and chord CLAP synth for the Akai MPC Sample. The pads play jazzy, soulful chord progressions on morphing wavetables with an X/Y Motion path and shimmer reverb.",
    "repo_url": "https://github.com/hdslave/hdslave-Reverie-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases",
-   "release_count": 27,
+   "release_count": 28,
    "latest": {
-    "name": "Reverie 0.6.9 \u00b7 MPC Sample, SP-16, macOS and Windows",
-    "tag": "v0.6.9",
-    "published_at": "2026-12-08T05:44:19Z",
+    "name": "hdslave Reverie 0.6.13 (MPC Sample)",
+    "tag": "v0.6.13",
+    "published_at": "2026-12-24T05:57:46Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/v0.6.9",
+    "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/tag/v0.6.13",
     "assets": [
      {
-      "name": "Reverie-0.3.15-macOS-universal-CLAP.zip",
-      "size": 2165537,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-macOS-universal-CLAP.zip",
-      "downloads": 6
+      "name": "Reverie-0.6.13-MPC-Sample.zip",
+      "size": 1032024,
+      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.13/Reverie-0.6.13-MPC-Sample.zip",
+      "downloads": 0
      },
      {
-      "name": "Reverie-0.3.15-macOS-universal-VST3.zip",
-      "size": 2653875,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-macOS-universal-VST3.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Reverie-0.3.15-macOS-universal.zip",
-      "size": 3915713,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-macOS-universal.zip",
-      "downloads": 4
-     },
-     {
-      "name": "Reverie-0.3.15-Windows-x64-CLAP.zip",
-      "size": 1743366,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-Windows-x64-CLAP.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Reverie-0.3.15-Windows-x64-VST3.zip",
-      "size": 2800007,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-Windows-x64-VST3.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Reverie-0.3.15-Windows-x64.zip",
-      "size": 3616876,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.3.15-Windows-x64.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Reverie-0.4.4-sp16.25-SP-16.zip",
-      "size": 3357774,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.4.4-sp16.25-SP-16.zip",
-      "downloads": 7
-     },
-     {
-      "name": "Reverie-0.6.9-MPC-Sample.zip",
-      "size": 4283133,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/Reverie-0.6.9-MPC-Sample.zip",
-      "downloads": 57
-     },
-     {
-      "name": "SHA256SUMS-individual.txt",
-      "size": 416,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/SHA256SUMS-individual.txt",
-      "downloads": 4
-     },
-     {
-      "name": "SHA256SUMS.txt",
-      "size": 391,
-      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.9/SHA256SUMS.txt",
-      "downloads": 17
+      "name": "Reverie-0.6.13-MPC-Sample.zip.sha256",
+      "size": 96,
+      "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/v0.6.13/Reverie-0.6.13-MPC-Sample.zip.sha256",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -997,7 +330,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 579
+       "downloads": 583
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1019,13 +352,13 @@
        "name": "Reverie-0.3.16-macOS-universal-CLAP.zip",
        "size": 2166436,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-macOS-universal-CLAP.zip",
-       "downloads": 6
+       "downloads": 7
       },
       {
        "name": "Reverie-0.3.16-macOS-universal-VST3.zip",
        "size": 2655043,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-macOS-universal-VST3.zip",
-       "downloads": 5
+       "downloads": 6
       },
       {
        "name": "Reverie-0.3.16-macOS-universal.zip",
@@ -1037,13 +370,13 @@
        "name": "Reverie-0.3.16-Windows-x64-CLAP.zip",
        "size": 1743850,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-Windows-x64-CLAP.zip",
-       "downloads": 6
+       "downloads": 7
       },
       {
        "name": "Reverie-0.3.16-Windows-x64-VST3.zip",
        "size": 2800362,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/desktop-v0.3.16/Reverie-0.3.16-Windows-x64-VST3.zip",
-       "downloads": 8
+       "downloads": 9
       },
       {
        "name": "Reverie-0.3.16-Windows-x64.zip",
@@ -1155,25 +488,25 @@
    "description": "hdslave Psychic: a generative analog-style synthesizer (Labyrinth panel and flow) with two corruptible 8-bit sequencers, as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Psychic-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases",
-   "release_count": 4,
+   "release_count": 5,
    "latest": {
-    "name": "hdslave Psychic 0.3.1 (MPC Sample)",
-    "tag": "v0.3.1",
-    "published_at": "2026-12-05T03:58:06Z",
+    "name": "hdslave Psychic 0.3.3 (MPC Sample)",
+    "tag": "v0.3.3",
+    "published_at": "2026-12-24T05:57:36Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/tag/v0.3.1",
+    "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/tag/v0.3.3",
     "assets": [
      {
-      "name": "hdslave-Psychic-MPC-Sample-v0.3.1.zip",
-      "size": 496205,
-      "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip",
-      "downloads": 62
+      "name": "hdslave-Psychic-MPC-Sample-v0.3.3.zip",
+      "size": 202787,
+      "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.3/hdslave-Psychic-MPC-Sample-v0.3.3.zip",
+      "downloads": 0
      },
      {
-      "name": "hdslave-Psychic-MPC-Sample-v0.3.1.zip.sha256",
+      "name": "hdslave-Psychic-MPC-Sample-v0.3.3.zip.sha256",
       "size": 104,
-      "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.1/hdslave-Psychic-MPC-Sample-v0.3.1.zip.sha256",
-      "downloads": 18
+      "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.3/hdslave-Psychic-MPC-Sample-v0.3.3.zip.sha256",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -1181,29 +514,648 @@
    "builds": []
   },
   {
+   "name": "hdslave-Nexus-Synth",
+   "description": "hdslave Nexus: Mutable Instruments Plaits' 24 models as a polyphonic CLAP synth (unison, two ADSRs, two LFOs, cycle and random sources, a filter, two modulation matrices, Slide/Tie) with its own screen page, for the Akai MPC Sample running Melodee",
+   "repo_url": "https://github.com/hdslave/hdslave-Nexus-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases",
+   "release_count": 7,
+   "latest": {
+    "name": "hdslave Nexus 0.1.12 (MPC Sample)",
+    "tag": "v0.1.12",
+    "published_at": "2026-12-24T05:57:27Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/tag/v0.1.12",
+    "assets": [
+     {
+      "name": "hdslave-Nexus-MPC-Sample-v0.1.12.zip",
+      "size": 341380,
+      "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.12/hdslave-Nexus-MPC-Sample-v0.1.12.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Nexus-MPC-Sample-v0.1.12.zip.sha256",
+      "size": 103,
+      "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/v0.1.12/hdslave-Nexus-MPC-Sample-v0.1.12.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Nexus 0.1.11-sp16.1 (SP-16)",
+     "tag": "sp16-v0.1.11-sp16.1",
+     "published_at": "2026-12-19T12:52:33Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/tag/sp16-v0.1.11-sp16.1",
+     "assets": [
+      {
+       "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
+       "size": 491311,
+       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
+       "downloads": 255
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 96,
+       "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
    "name": "hdslave-Necronomicon-Synth",
    "description": "hdslave Necronomicon: a polyrhythmic subharmonic synthesizer (Subharmonicon panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
    "repo_url": "https://github.com/hdslave/hdslave-Necronomicon-Synth",
    "releases_url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases",
-   "release_count": 5,
+   "release_count": 6,
    "latest": {
-    "name": "hdslave Necronomicon 0.3.1 (MPC Sample)",
-    "tag": "v0.3.1",
-    "published_at": "2026-12-05T03:55:12Z",
+    "name": "hdslave Necronomicon 0.3.3 (MPC Sample)",
+    "tag": "v0.3.3",
+    "published_at": "2026-12-24T05:57:19Z",
     "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/tag/v0.3.1",
+    "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/tag/v0.3.3",
     "assets": [
      {
-      "name": "hdslave-Necronomicon-MPC-Sample-v0.3.1.zip",
-      "size": 1453355,
-      "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.1/hdslave-Necronomicon-MPC-Sample-v0.3.1.zip",
-      "downloads": 58
+      "name": "hdslave-Necronomicon-MPC-Sample-v0.3.3.zip",
+      "size": 525078,
+      "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.3/hdslave-Necronomicon-MPC-Sample-v0.3.3.zip",
+      "downloads": 0
      },
      {
-      "name": "hdslave-Necronomicon-MPC-Sample-v0.3.1.zip.sha256",
+      "name": "hdslave-Necronomicon-MPC-Sample-v0.3.3.zip.sha256",
       "size": 109,
-      "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.1/hdslave-Necronomicon-MPC-Sample-v0.3.1.zip.sha256",
-      "downloads": 19
+      "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.3/hdslave-Necronomicon-MPC-Sample-v0.3.3.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
+   "name": "hdslave-Mystik-Synth",
+   "description": "hdslave Mystik: a west-coast hand drum (membrane and complex oscillator struck through a modelled vactrol low-pass gate) with a six-mode sequencer, cheap effects and its own screen page, as a CLAP plug-in for the Akai MPC Sample running Melodee",
+   "repo_url": "https://github.com/hdslave/hdslave-Mystik-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases",
+   "release_count": 8,
+   "latest": {
+    "name": "hdslave Mystik 0.4.3 (MPC Sample)",
+    "tag": "v0.4.3",
+    "published_at": "2026-12-24T05:57:01Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/tag/v0.4.3",
+    "assets": [
+     {
+      "name": "hdslave-Mystik-MPC-Sample-v0.4.3.zip",
+      "size": 238479,
+      "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.3/hdslave-Mystik-MPC-Sample-v0.4.3.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Mystik-MPC-Sample-v0.4.3.zip.sha256",
+      "size": 103,
+      "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/v0.4.3/hdslave-Mystik-MPC-Sample-v0.4.3.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Mystik 0.4.2-sp16.1 (SP-16)",
+     "tag": "sp16-v0.4.2-sp16.1",
+     "published_at": "2026-12-19T12:53:16Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/tag/sp16-v0.4.2-sp16.1",
+     "assets": [
+      {
+       "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
+       "size": 485052,
+       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
+       "downloads": 254
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 96,
+       "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-Machine",
+   "description": "hdslave Machine: a multi-machine synthesizer in the style of Elektron's machines (4-op FM, seven drum machines, an eight-slot KIT, eight stranger voices, a resonator kick) with its own page on the MPC's screen, as a CLAP plug-in for the Akai MPC Sample running Melodee",
+   "repo_url": "https://github.com/hdslave/hdslave-Machine",
+   "releases_url": "https://github.com/hdslave/hdslave-Machine/releases",
+   "release_count": 8,
+   "latest": {
+    "name": "hdslave Machine 0.2.3 (MPC Sample)",
+    "tag": "v0.2.3",
+    "published_at": "2026-12-24T05:56:50Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Machine/releases/tag/v0.2.3",
+    "assets": [
+     {
+      "name": "hdslave-Machine-MPC-Sample-v0.2.3.zip",
+      "size": 216825,
+      "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.3/hdslave-Machine-MPC-Sample-v0.2.3.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Machine-MPC-Sample-v0.2.3.zip.sha256",
+      "size": 104,
+      "url": "https://github.com/hdslave/hdslave-Machine/releases/download/v0.2.3/hdslave-Machine-MPC-Sample-v0.2.3.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Machine 0.2.2-sp16.1 (SP-16)",
+     "tag": "sp16-v0.2.2-sp16.1",
+     "published_at": "2026-12-19T12:51:25Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Machine/releases/tag/sp16-v0.2.2-sp16.1",
+     "assets": [
+      {
+       "name": "Machine-0.2.2-sp16.1-SP-16.zip",
+       "size": 920758,
+       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
+       "downloads": 257
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 97,
+       "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-Foundry-Drum-Machine",
+   "description": "A 16-voice 808/909/606-style drum machine as a CLAP plug-in for the Akai MPC Sample (Melodee): TR-1000-style controls per voice, 606 mod controls, kick side chain, reverb, delay, bus compressor",
+   "repo_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine",
+   "releases_url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases",
+   "release_count": 9,
+   "latest": {
+    "name": "hdslave Foundry 0.7.3 (MPC Sample)",
+    "tag": "v0.7.3",
+    "published_at": "2026-12-24T05:56:41Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/v0.7.3",
+    "assets": [
+     {
+      "name": "hdslave-Foundry-MPC-Sample-v0.7.3.zip",
+      "size": 290280,
+      "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.3/hdslave-Foundry-MPC-Sample-v0.7.3.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Foundry-MPC-Sample-v0.7.3.zip.sha256",
+      "size": 104,
+      "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/v0.7.3/hdslave-Foundry-MPC-Sample-v0.7.3.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Foundry 0.7.2-sp16.4 (SP-16)",
+     "tag": "sp16-v0.7.2-sp16.4",
+     "published_at": "2026-12-21T17:23:54Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/tag/sp16-v0.7.2-sp16.4",
+     "assets": [
+      {
+       "name": "Foundry-0.7.2-sp16.4-SP-16.zip",
+       "size": 603626,
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip",
+       "downloads": 143
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 97,
+       "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/SHA256SUMS.txt",
+       "downloads": 3
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-Echelon-Synth",
+   "description": "hdslave Echelon: an eight-oscillator paraphonic CLAP synth for the Akai MPC Sample and the SP-16. Eight oscillators of one model play as a stack or as eight notes, with a percussion voice, two filters, a Drone latch and a spring reverb that feeds back.",
+   "repo_url": "https://github.com/hdslave/hdslave-Echelon-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases",
+   "release_count": 3,
+   "latest": {
+    "name": "hdslave Echelon 0.4.13 (MPC Sample)",
+    "tag": "v0.4.13",
+    "published_at": "2026-12-24T05:56:31Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/tag/v0.4.13",
+    "assets": [
+     {
+      "name": "hdslave-Echelon-MPC-Sample-v0.4.13.zip",
+      "size": 269919,
+      "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.13/hdslave-Echelon-MPC-Sample-v0.4.13.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Echelon-MPC-Sample-v0.4.13.zip.sha256",
+      "size": 105,
+      "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.13/hdslave-Echelon-MPC-Sample-v0.4.13.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Echelon 0.4.10 (SP-16)",
+     "tag": "sp16-v0.4.10",
+     "published_at": "2026-12-19T12:58:54Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/tag/sp16-v0.4.10",
+     "assets": [
+      {
+       "name": "Echelon-0.4.10-SP-16.zip",
+       "size": 234891,
+       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip",
+       "downloads": 254
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 91,
+       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-Cortex-Filter",
+   "description": "A stereo 3D morphing filter (CLAP effect) for the Akai MPC Sample running Melodee, with a 3D cube and response readout on the MPC's screen",
+   "repo_url": "https://github.com/hdslave/hdslave-Cortex-Filter",
+   "releases_url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases",
+   "release_count": 13,
+   "latest": {
+    "name": "hdslave Cortex Filter 0.5.1 (MPC Sample)",
+    "tag": "v0.5.1",
+    "published_at": "2026-12-24T05:56:21Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/v0.5.1",
+    "assets": [
+     {
+      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip",
+      "size": 332422,
+      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.5.1/hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip.sha256",
+      "size": 110,
+      "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/v0.5.1/hdslave-Cortex-Filter-MPC-Sample-v0.5.1.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Cortex Filter 0.4.2 (SP-16)",
+     "tag": "sp16-v0.4.2",
+     "published_at": "2026-12-19T13:09:18Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/tag/sp16-v0.4.2",
+     "assets": [
+      {
+       "name": "CortexFilter-0.4.2-SP-16.zip",
+       "size": 368159,
+       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
+       "downloads": 257
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 95,
+       "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-Anvil-Synth",
+   "description": "hdslave Anvil: an 8-step analog-style percussion synthesizer (DFAM/Edge panel and flow) as a CLAP plug-in for the Akai MPC Sample running Melodee",
+   "repo_url": "https://github.com/hdslave/hdslave-Anvil-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases",
+   "release_count": 20,
+   "latest": {
+    "name": "hdslave Anvil 0.11.11 (MPC Sample)",
+    "tag": "v0.11.11",
+    "published_at": "2026-12-24T05:56:11Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/v0.11.11",
+    "assets": [
+     {
+      "name": "hdslave-Anvil-MPC-Sample-v0.11.11.zip",
+      "size": 249782,
+      "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.11/hdslave-Anvil-MPC-Sample-v0.11.11.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-Anvil-MPC-Sample-v0.11.11.zip.sha256",
+      "size": 104,
+      "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.11/hdslave-Anvil-MPC-Sample-v0.11.11.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave Anvil 0.11.10 (SP-16)",
+     "tag": "sp16-v0.11.10",
+     "published_at": "2026-12-20T03:46:18Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/sp16-v0.11.10",
+     "assets": [
+      {
+       "name": "Anvil-0.11.10-SP-16.zip",
+       "size": 179722,
+       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
+       "downloads": 182
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 90,
+       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/SHA256SUMS.txt",
+       "downloads": 4
+      }
+     ],
+     "family": "sp16"
+    },
+    {
+     "name": "hdslave Anvil Desktop 0.6.0 (macOS and Windows)",
+     "tag": "desktop-v0.6.0",
+     "published_at": "2026-12-09T04:10:23Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/tag/desktop-v0.6.0",
+     "assets": [
+      {
+       "name": "hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
+       "size": 245491,
+       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-macOS-universal-CLAP.zip",
+       "downloads": 17
+      },
+      {
+       "name": "hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip",
+       "size": 265291,
+       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/hdslave-Anvil-Desktop-0.6.0-Windows-x64-CLAP.zip",
+       "downloads": 14
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 234,
+       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/desktop-v0.6.0/SHA256SUMS.txt",
+       "downloads": 7
+      }
+     ],
+     "family": "desktop"
+    }
+   ]
+  },
+  {
+   "name": "hdslave-MoonBass-Synth",
+   "description": "hdslave MoonBass: an analog-style kick drum synthesizer (Jomox ModBase 09 Mk I/II and MBase 11 style, every parameter paged out) as a CLAP plug-in for the Akai MPC Sample running Melodee",
+   "repo_url": "https://github.com/hdslave/hdslave-MoonBass-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases",
+   "release_count": 9,
+   "latest": {
+    "name": "hdslave MoonBass 0.2.4 (MPC Sample)",
+    "tag": "v0.2.4",
+    "published_at": "2026-12-24T05:55:57Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/tag/v0.2.4",
+    "assets": [
+     {
+      "name": "hdslave-MoonBass-MPC-Sample-v0.2.4.zip",
+      "size": 163261,
+      "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.4/hdslave-MoonBass-MPC-Sample-v0.2.4.zip",
+      "downloads": 0
+     },
+     {
+      "name": "hdslave-MoonBass-MPC-Sample-v0.2.4.zip.sha256",
+      "size": 105,
+      "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.4/hdslave-MoonBass-MPC-Sample-v0.2.4.zip.sha256",
+      "downloads": 0
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "hdslave MoonBass 0.2.3-sp16.1 (SP-16)",
+     "tag": "sp16-v0.2.3-sp16.1",
+     "published_at": "2026-12-19T12:47:21Z",
+     "prerelease": false,
+     "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/tag/sp16-v0.2.3-sp16.1",
+     "assets": [
+      {
+       "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
+       "size": 307545,
+       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
+       "downloads": 255
+      },
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 98,
+       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/SHA256SUMS.txt",
+       "downloads": 2
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "Fonic",
+   "description": "Microtonic-style monophonic drum synth for DriftOS on SP-16, with 430 presets. A fork of Nicolas Kaniak's Minitonic.",
+   "repo_url": "https://github.com/hdslave/Fonic",
+   "releases_url": "https://github.com/hdslave/Fonic/releases",
+   "release_count": 2,
+   "latest": {
+    "name": "Fonic 0.1.16",
+    "tag": "v0.1.16",
+    "published_at": "2026-12-24T05:43:35Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/Fonic/releases/tag/v0.1.16",
+    "assets": [
+     {
+      "name": "Fonic-0.1.16-CLAP-source.zip",
+      "size": 585291,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.16/Fonic-0.1.16-CLAP-source.zip",
+      "downloads": 1
+     },
+     {
+      "name": "Fonic-0.1.16-SP-16.zip",
+      "size": 127243,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.16/Fonic-0.1.16-SP-16.zip",
+      "downloads": 2
+     },
+     {
+      "name": "release-SHA256SUMS.txt",
+      "size": 184,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.16/release-SHA256SUMS.txt",
+      "downloads": 1
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
+   "name": "hdslave-Mist-Synth",
+   "description": "Eight-voice Super Saw trance synthesizer with chord pads, synced gate and XY performance controls for DriftOS on SP-16.",
+   "repo_url": "https://github.com/hdslave/hdslave-Mist-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Mist-Synth/releases",
+   "release_count": 1,
+   "latest": {
+    "name": "Mist 0.6.5 for SP-16",
+    "tag": "sp16-v0.6.5",
+    "published_at": "2026-12-21T22:16:02Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.5",
+    "assets": [
+     {
+      "name": "Mist-0.6.5-SP16.sha256",
+      "size": 86,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.sha256",
+      "downloads": 2
+     },
+     {
+      "name": "Mist-0.6.5-SP16.zip",
+      "size": 2676892,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.zip",
+      "downloads": 122
+     }
+    ],
+    "family": "sp16"
+   },
+   "builds": []
+  },
+  {
+   "name": "Zilla",
+   "description": "Playable vocal processor and vocoder for DriftOS on SP-16, with a Mac build for Apple silicon.",
+   "repo_url": "https://github.com/hdslave/Zilla",
+   "releases_url": "https://github.com/hdslave/Zilla/releases",
+   "release_count": 2,
+   "latest": {
+    "name": "Zilla 0.4.5",
+    "tag": "v0.4.5",
+    "published_at": "2026-12-19T17:36:23Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/Zilla/releases/tag/v0.4.5",
+    "assets": [
+     {
+      "name": "SHA256SUMS.txt",
+      "size": 268,
+      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/SHA256SUMS.txt",
+      "downloads": 3
+     },
+     {
+      "name": "Zilla-Mac-arm64-0.4.5.zip",
+      "size": 120034,
+      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-Mac-arm64-0.4.5.zip",
+      "downloads": 5
+     },
+     {
+      "name": "Zilla-Source-0.4.5.zip",
+      "size": 489121,
+      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-Source-0.4.5.zip",
+      "downloads": 4
+     },
+     {
+      "name": "Zilla-SP16-0.4.5.zip",
+      "size": 190852,
+      "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.5/Zilla-SP16-0.4.5.zip",
+      "downloads": 8
+     }
+    ],
+    "family": ""
+   },
+   "builds": [
+    {
+     "name": "Zilla Vocalist for SP-16 (0.4.5 preview)",
+     "tag": "sp16-v0.4.5-vocalist-preview",
+     "published_at": "2026-12-21T17:53:32Z",
+     "prerelease": true,
+     "url": "https://github.com/hdslave/Zilla/releases/tag/sp16-v0.4.5-vocalist-preview",
+     "assets": [
+      {
+       "name": "SHA256SUMS.txt",
+       "size": 201,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/SHA256SUMS.txt",
+       "downloads": 2
+      },
+      {
+       "name": "Zilla-Vocalist-cf8a547-source.tar.gz",
+       "size": 970866,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-source.tar.gz",
+       "downloads": 2
+      },
+      {
+       "name": "Zilla-Vocalist-cf8a547-SP16.zip",
+       "size": 206012,
+       "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-SP16.zip",
+       "downloads": 130
+      }
+     ],
+     "family": "sp16"
+    }
+   ]
+  },
+  {
+   "name": "kerf",
+   "description": "Kerf for the SP-16. Ultra-optimized synth experiment.",
+   "repo_url": "https://github.com/hdslave/kerf",
+   "releases_url": "https://github.com/hdslave/kerf/releases",
+   "release_count": 4,
+   "latest": {
+    "name": "hdslave Kerf 0.6.8 (SP-16)",
+    "tag": "v0.6.8",
+    "published_at": "2026-12-19T12:45:20Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/kerf/releases/tag/v0.6.8",
+    "assets": [
+     {
+      "name": "hdslave-Kerf-0.6.8-SP16.zip",
+      "size": 158677,
+      "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
+      "downloads": 259
+     },
+     {
+      "name": "SHA256SUMS.txt",
+      "size": 94,
+      "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/SHA256SUMS.txt",
+      "downloads": 2
      }
     ],
     "family": ""
