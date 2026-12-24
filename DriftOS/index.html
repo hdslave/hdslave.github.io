@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DriftOS · Open-source sampler and groovebox for the TORAIZ SP-16</title>
-<meta name="description" content="DriftOS is an open-source sampler and groovebox for the Pioneer DJ TORAIZ SP-16. Read the Drift Quest, see what it adds to the stock software, get DriftOS Setup and the SP-16 plug-ins, and record all 16 tracks with DriftNet.">
+<meta name="description" content="DriftOS is an open-source sampler and groovebox for the Pioneer DJ TORAIZ SP-16. Read the Drift Quest, see what it adds to the stock software, get the stick ZIP and the SP-16 plug-ins, and record all 16 tracks with DriftNet.">
 <meta name="theme-color" content="#0b0b0c">
 <link rel="canonical" href="https://hdslave.github.io/DriftOS/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Space+Grotesk:wght@400;500&family=JetBrains+Mono&family=Silkscreen&display=swap">
 <link rel="stylesheet" href="/assets/bar.css?v=3v">
-<link rel="stylesheet" href="/assets/rave.css?v=3v">
+<link rel="stylesheet" href="/assets/rave.css?v=3x">
 <link rel="preload" as="image" href="/assets/orbit-still.webp">
 </head>
 <body>
@@ -23,7 +23,7 @@
   <nav class="sb-nav" aria-label="DriftOS"><a href="/DriftOS/quest/">Drift Quest</a><a href="#features" data-sec="features">Features</a><a href="#plugins" data-sec="plugins">Plug-ins</a><a href="#get" data-sec="get">Get DriftOS</a><a href="#driftnet" data-sec="driftnet">DriftNet</a></nav>
   <div class="sb-ext"><a class="sb-site sb-back" href="/"><span aria-hidden="true">←</span> hdslave</a></div>
   <a class="sb-quest" href="/DriftOS/quest/">Drift Quest</a>
-  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="DriftOS menu"><a href="/DriftOS/" aria-current="page">Overview</a><a href="/DriftOS/quest/">Drift Quest<small>Manual</small></a><a href="#features" data-sec="features">Features<small>Stock vs</small></a><a href="#plugins" data-sec="plugins">Plug-ins<small>SP-16</small></a><a href="#get" data-sec="get">Get DriftOS<small>Setup</small></a><a href="#driftnet" data-sec="driftnet">DriftNet<small>Mac</small></a><hr><a href="/">hdslave<small>Home</small></a><a href="/hdslaveOS/">hdslaveOS<small>MPC Sample</small></a><a href="/downloads/">All downloads<small>Latest</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
+  <details class="sb-menu"><summary><span class="sb-burger" aria-hidden="true"></span>Menu</summary><nav class="sb-panel" aria-label="DriftOS menu"><a href="/DriftOS/" aria-current="page">Overview</a><a href="/DriftOS/quest/">Drift Quest<small>Manual</small></a><a href="#features" data-sec="features">Features<small>Stock vs</small></a><a href="#plugins" data-sec="plugins">Plug-ins<small>SP-16</small></a><a href="#get" data-sec="get">Get DriftOS<small>Stick ZIP</small></a><a href="#driftnet" data-sec="driftnet">DriftNet<small>Mac</small></a><hr><a href="/">hdslave<small>Home</small></a><a href="/hdslaveOS/">hdslaveOS<small>MPC Sample</small></a><a href="/downloads/">All downloads<small>Latest</small></a><hr><a href="https://github.com/hdslave">GitHub<small>↗</small></a><a href="https://discord.gg/vUWnj4nGCv">Discord<small>↗</small></a></nav></details>
 </div></header>
 <!-- /sitebar -->
 
@@ -273,20 +273,31 @@
     </section>
 
     <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="get">
-      <div class="sec-head"><span class="num">04</span><h2>Get DriftOS</h2><span class="meta mono">Setup for Mac, Windows and Linux</span></div>
+      <div class="sec-head"><span class="num">04</span><h2>Get DriftOS</h2><span class="meta mono">One ZIP and a USB stick</span></div>
       <div class="cols">
         <div class="prose">
           <h3>Put DriftOS on a stick</h3>
           <ol class="steps">
-            <li><span>Download <b>DriftOS Setup</b> for your computer: Mac (Intel or Apple silicon), Windows (x64) or Linux (x64).</span></li>
-            <li><span>Insert a FAT32 USB stick and back up anything important on it first. Setup never formats a drive.</span></li>
-            <li><span>Open Setup, select the stick, choose <b>Review changes</b>, then <b>Install now</b> or <b>Update now</b> and confirm. Projects, samples and settings are kept.</span></li>
+            <li><span>Download the <a data-asset="DriftOS" data-match="-stick\.zip$" href="https://github.com/hdslave/DriftOS/releases/latest"><b>stick ZIP</b></a> to your computer. It is the only file you need.</span></li>
+            <li><span>Format a USB stick as <b>FAT32</b>. This erases it, so copy off anything you need first. A stick of 32 GB or less is easiest. On Windows, right-click it in This PC and choose <b>Format</b>. On a Mac, open Disk Utility, choose <b>View &gt; Show All Devices</b>, select the stick's top line and <b>Erase</b> it with the scheme <b>Master Boot Record</b> and the format <b>MS-DOS (FAT)</b>.</span></li>
+            <li><span>Extract the ZIP on your computer. Copy everything inside the extracted folder to the stick, not the folder around it. When you open the stick you should see <code>autoexec.bin</code>, <code>driftos</code>, <code>driftos-data</code>, <code>Plugins</code> and <code>PluginDocs</code>. Don't rename anything, then eject the stick.</span></li>
             <li><span>Switch the SP-16 on without the stick and wait for the stock home screen.</span></li>
-            <li><span>Insert the stick. When the boot menu appears, turn <b>SELECT</b> to DriftOS and press it.</span></li>
+            <li><span>Insert the stick. When the boot menu opens, turn <b>SELECT</b> to DriftOS and press it. Leave the stick in while DriftOS runs.</span></li>
           </ol>
+          <p style="margin-top:1.2rem">Nothing is installed on the SP-16 itself. To get back to the stock software, switch it on without the stick.</p>
+
+          <h3 style="margin-top:2.2rem">Update a stick you already use</h3>
+          <p>Your projects are on it, so don't format it. These steps are for DriftOS 0.0.7. If the stick still runs hdslaveOS, use the hdslaveOS guide below instead.</p>
+          <ol class="steps" style="margin-top:1.2rem">
+            <li><span>Copy the whole stick to your computer first. That is your backup.</span></li>
+            <li><span>Copy <code>autoexec.bin</code> and <code>driftos</code> from the extracted ZIP to the stick and replace the old ones, always both.</span></li>
+            <li><span>Copy the rest to the same places: the files inside <code>Plugins</code>, the folders inside <code>PluginDocs</code>, the <code>driftos-docs</code> folder inside <code>driftos-data</code>, and the file <code>driftos-data/driftos/Chords/MIDI.tsv</code>.</span></li>
+          </ol>
+          <p style="margin-top:1.2rem"><b style="color:var(--text)">Never replace the whole <code>driftos-data</code> or <code>Plugins</code> folder.</b> On a Mac, Replace in Finder deletes everything that was in it, including your settings, projects and plug-ins.</p>
           <div class="actions">
-            <a class="btn glassy" href="/DriftOS/quest/#ch-01">Full steps in chapter 01</a>
-            <a class="btn glassy" href="https://github.com/hdslave/DriftOS#upgrade-an-hdslaveos-sp16-stick">Upgrade an older stick</a>
+            <a class="btn glassy" href="https://github.com/hdslave/DriftOS#run-on-the-sp-16">Full guide for Windows, Mac and Linux</a>
+            <a class="btn glassy" href="https://github.com/hdslave/DriftOS#if-driftos-doesnt-start">DriftOS doesn't start?</a>
+            <a class="btn glassy" href="https://github.com/hdslave/DriftOS#upgrade-an-hdslaveos-sp16-stick">Upgrade an hdslaveOS stick</a>
           </div>
         </div>
         <div class="stack">
@@ -295,7 +306,7 @@
             <div id="driftos-latest">
               <p class="release-line">Get the newest version from the <a href="https://github.com/hdslave/DriftOS/releases">DriftOS releases page</a>.</p>
             </div>
-            <p class="note">DriftOS is alpha software. Every file and checksum is on the <a href="https://github.com/hdslave/DriftOS/releases">releases page</a>.</p>
+            <p class="note">DriftOS is alpha software. Every release is on the <a href="https://github.com/hdslave/DriftOS/releases">releases page</a>.</p>
           </div>
           <a class="rack-link glass" href="/downloads/#driftos">
             <div><strong>All downloads</strong><p>Every hdslave project's newest release on one page, checked against GitHub every hour.</p></div>
@@ -360,7 +371,7 @@
   </nav>
 </div></footer>
 
-<script src="/assets/site.js?v=3w" defer></script>
+<script src="/assets/site.js?v=3x" defer></script>
 <script src="/assets/bar.js?v=3v" defer></script>
 <script src="/assets/fx.js?v=5e" defer></script>
 </body>

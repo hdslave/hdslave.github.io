@@ -10,7 +10,7 @@ is listed. Forks are left out, except the ones in FORKS. A repository whose tags
 sp16-v0.4) gets one entry per prefix under "builds"; "latest" is the newest
 release of the main line (plain v1.2.3 tags), or the newest overall if there is none.
 When none of those has a Mac or Windows file but an older release does, the newest of
-those older releases is added as the "Mac and Windows" build.
+those older releases is added as the "Mac and Windows" build, except for NO_DESKTOP.
 """
 import json
 import os
@@ -38,6 +38,8 @@ OLD_DESCRIPTIONS = {
         "Twelve instruments and two effects in one place, with downloads for the SP-16, MPC Sample, "
         "macOS and Windows, control guides and interface galleries."),
 }
+# DriftOS dropped its desktop installers, so an old release that still has them is not listed.
+NO_DESKTOP = {"DriftOS"}
 # Tag prefixes that are not user downloads.
 SKIP_FAMILIES = {"plugin-license"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "downloads.json")
@@ -135,7 +137,7 @@ def main():
             if r is not latest
         ]
         older = next((r for r in releases if desktop(r)), None)
-        if older and not any(desktop(r) for r in newest.values()) and latest is not older:
+        if older and repo["name"] not in NO_DESKTOP and not any(desktop(r) for r in newest.values()) and latest is not older:
             builds.append(dict(slim(older), family="Mac and Windows"))
         projects.append({
             "name": repo["name"],
