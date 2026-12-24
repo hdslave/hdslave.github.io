@@ -5,10 +5,12 @@ Runs in GitHub Actions (see .github/workflows/update-site.yml) with the workflow
 own GITHUB_TOKEN, which can read public releases. Locally it also works without a
 token, within GitHub's anonymous limit of 60 requests an hour.
 
-Every public repository that is not a fork or archived and has at least one
-published release is listed. A repository whose tags have prefixes (desktop-v1.2,
+Every public repository that is not archived and has at least one published release
+is listed. Forks are left out, except the ones in FORKS. A repository whose tags have prefixes (desktop-v1.2,
 sp16-v0.4) gets one entry per prefix under "builds"; "latest" is the newest
 release of the main line (plain v1.2.3 tags), or the newest overall if there is none.
+When none of those has a Mac or Windows file but an older release does, the newest of
+those older releases is added as the "Mac and Windows" build.
 """
 import json
 import os
@@ -20,7 +22,22 @@ from datetime import datetime, timezone
 OWNER = "hdslave"
 SKIP_REPOS = {"hdslave.github.io"}
 # Shown first, in this order; the rest follow by newest release.
-PINNED = ["DriftOS", "DriftNet", "SPante", "hdslave-Synths-and-Drum-Machines"]
+PINNED = ["DriftOS", "DriftNet", "hdslave-Synths-and-Drum-Machines"]
+# Forks to list like hdslave's own projects.
+FORKS = {"Fonic"}
+# Repository descriptions that are out of date, as (start of the old text, text to show).
+# Once the description on GitHub changes, that one is shown again.
+OLD_DESCRIPTIONS = {
+    "Fonic": ("Minitonic Fork",
+              "Microtonic-style monophonic drum synth for DriftOS on SP-16, with 430 presets. "
+              "A fork of Nicolas Kaniak's Minitonic."),
+    "Zilla": ("Syllable",
+              "Playable vocal processor and vocoder for DriftOS on SP-16, with a Mac build for Apple silicon."),
+    "hdslave-Synths-and-Drum-Machines": (
+        "Ten instruments and one stereo effect",
+        "Twelve instruments and two effects in one place, with downloads for the SP-16, MPC Sample, "
+        "macOS and Windows, control guides and interface galleries."),
+}
 # Tag prefixes that are not user downloads.
 SKIP_FAMILIES = {"plugin-license"}
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "downloads.json")
@@ -50,6 +67,19 @@ def clean(desc):
     """Drop the shared ' | hdslave Discord (...): https://...' tail from repo descriptions."""
     parts = [p for p in desc.split(" | ") if "discord" not in p.lower()]
     return " | ".join(parts).strip()
+
+
+def describe(name, desc):
+    """The repository's description, or the text in OLD_DESCRIPTIONS while it is out of date."""
+    desc = clean(desc)
+    old, new = OLD_DESCRIPTIONS.get(name, (None, None))
+    return new if old and desc.startswith(old) else desc
+
+
+def desktop(rel):
+    """True when the release has a Mac or Windows file ("Machine" is not a Mac)."""
+    return any(re.search(r"macos|\bmac\b|darwin|\.dmg$|\.pkg$|windows|\.exe$|\.msi$", a["name"], re.I)
+               for a in rel.get("assets", []))
 
 
 def slim(rel):
@@ -82,7 +112,7 @@ def main():
 
     projects = []
     for repo in repos:
-        if repo["fork"] or repo["archived"] or repo["private"] or repo["name"] in SKIP_REPOS:
+        if (repo["fork"] and repo["name"] not in FORKS) or repo["archived"] or repo["private"] or repo["name"] in SKIP_REPOS:
             continue
         try:
             releases = get(f"/repos/{OWNER}/{repo['name']}/releases?per_page=50")
@@ -104,9 +134,12 @@ def main():
             for fam, r in newest.items()
             if r is not latest
         ]
+        older = next((r for r in releases if desktop(r)), None)
+        if older and not any(desktop(r) for r in newest.values()) and latest is not older:
+            builds.append(dict(slim(older), family="Mac and Windows"))
         projects.append({
             "name": repo["name"],
-            "description": clean(repo.get("description") or ""),
+            "description": describe(repo["name"], repo.get("description") or ""),
             "repo_url": repo["html_url"],
             "releases_url": repo["html_url"] + "/releases",
             "release_count": len(releases),

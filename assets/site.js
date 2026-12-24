@@ -5,7 +5,7 @@
 (function () {
   "use strict";
   var OWNER = "hdslave";
-  var FALLBACK_REPOS = ["DriftOS", "DriftNet", "SPante", "hdslave-Synths-and-Drum-Machines"];
+  var FALLBACK_REPOS = ["DriftOS", "DriftNet", "hdslaveOS", "hdslave-Synths-and-Drum-Machines"];
   var EXTRA = /sha256|checksum|\.sig$|\.asc$|source|src\.(zip|tar)/i;
 
   function el(tag, attrs, kids) {
@@ -33,7 +33,7 @@
   function show(text) { return text || ""; }
   function platform(name) {
     if (/stick.*\.zip$/i.test(name)) return "USB stick ZIP";
-    if (/mac|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac";
+    if (/macos|\bmac\b|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac"; // not "Machine"
     if (/windows|win64|win-x64|\.exe$|\.msi$/i.test(name)) return "Windows";
     if (/linux|appimage|\.deb$/i.test(name)) return "Linux";
     return "";

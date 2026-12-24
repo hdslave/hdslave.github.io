@@ -31,6 +31,15 @@ jobs:
       - name: Sync the plug-in previews from the rack repo
         run: bash scripts/sync_previews.sh
 
+      # A bad copy is put back to the last committed one, so the downloads list still updates.
+      - name: Check that no page points at a missing file
+        run: |
+          if ! python3 scripts/check_links.py; then
+            echo "LINKS_BROKEN=1" >> "$GITHUB_ENV"
+            git restore DriftOS/quest assets/previews
+            git clean -fdq DriftOS/quest assets/previews
+          fi
+
       - name: Refresh the downloads list
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -47,3 +56,9 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update downloads, Quest and plug-in previews from latest releases"
           git push
+
+      - name: Report missing files
+        if: env.LINKS_BROKEN == '1'
+        run: |
+          echo "::error::A page points at a missing file. The check step above names it."
+          exit 1
