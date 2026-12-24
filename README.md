@@ -32,7 +32,8 @@ runs every hour, on every push to `main`, and from the Actions tab
 - `scripts/update_downloads.py` writes `data/downloads.json`: the newest
   published release of every public hdslave repository that has releases.
   Archived repositories are left out, and so are forks, except the ones in `FORKS`.
-  A Mac or Windows build that is only in an older release is listed too.
+  A Mac or Windows build that is only in an older release is listed too, except
+  for the projects in `NO_DESKTOP`.
   `OLD_DESCRIPTIONS` replaces a repository description that is out of date until
   it is changed on GitHub. The home and downloads pages
   read that file, so a new release appears within about an hour, or right away

@@ -153,20 +153,16 @@
   function renderDriftOS(root, data) {
     var p = data.projects.filter(function (x) { return x.name === "DriftOS"; })[0];
     if (!p) return;
-    var rel = p.latest, picks = [];
-    [["Mac", /^DriftOS-Setup-macOS/i], ["Windows", /^DriftOS-Setup-Windows/i], ["Linux", /^DriftOS-Setup-Linux/i], ["USB stick ZIP", /-stick\.zip$/i]]
-      .forEach(function (want) {
-        var a = rel.assets.filter(function (x) { return want[1].test(x.name); })[0];
-        if (a) picks.push(el("a", { cls: "btn" + (picks.length ? "" : " primary"), href: a.url }, [
-          want[0] === "USB stick ZIP" ? "Stick ZIP " : "Setup for " + want[0] + " ", el("small", { text: size(a.size) })
-        ]));
-      });
+    var rel = p.latest;
+    var zip = rel.assets.filter(function (x) { return /-stick\.zip$/i.test(x.name); })[0];
     root.textContent = "";
     root.appendChild(el("p", { cls: "release-line" }, [
       "Latest: ", el("a", { href: rel.url, text: show(rel.name) }), " · " + date(rel.published_at),
       rel.prerelease ? " (pre-release)" : ""
     ]));
-    if (picks.length) root.appendChild(el("div", { cls: "btns" }, picks));
+    if (zip) root.appendChild(el("div", { cls: "btns" }, [
+      el("a", { cls: "btn primary", href: zip.url }, ["Download the stick ZIP ", el("small", { text: size(zip.size) })])
+    ]));
   }
 
   function stamp(data) {
