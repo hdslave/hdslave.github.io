@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-24T04:53:10Z",
+ "updated_at": "2026-12-24T04:59:10Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -19,7 +19,7 @@
       "name": "driftos-0.0.7-stick.zip",
       "size": 47773558,
       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.7/driftos-0.0.7-stick.zip",
-      "downloads": 45
+      "downloads": 46
      }
     ],
     "family": ""
@@ -46,76 +46,6 @@
       }
      ],
      "family": "bootmenu"
-    },
-    {
-     "name": "DriftOS 0.0.6-alpha",
-     "tag": "v0.0.6-alpha",
-     "published_at": "2026-12-13T19:50:06Z",
-     "prerelease": false,
-     "url": "https://github.com/hdslave/DriftOS/releases/tag/v0.0.6-alpha",
-     "assets": [
-      {
-       "name": "driftos",
-       "size": 10085524,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos",
-       "downloads": 15
-      },
-      {
-       "name": "driftos-0.0.6-alpha-source.tar.gz",
-       "size": 35117596,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-source.tar.gz",
-       "downloads": 4
-      },
-      {
-       "name": "driftos-0.0.6-alpha-stick.zip",
-       "size": 41442909,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha-stick.zip",
-       "downloads": 46
-      },
-      {
-       "name": "driftos-0.0.6-alpha.sha256",
-       "size": 462,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-0.0.6-alpha.sha256",
-       "downloads": 21
-      },
-      {
-       "name": "DriftOS-Setup-Linux-x64.tar.gz",
-       "size": 27890230,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-Linux-x64.tar.gz",
-       "downloads": 2
-      },
-      {
-       "name": "DriftOS-Setup-macOS-universal.zip",
-       "size": 20435700,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-macOS-universal.zip",
-       "downloads": 14
-      },
-      {
-       "name": "DriftOS-Setup-Windows-x64.exe",
-       "size": 12896035,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/DriftOS-Setup-Windows-x64.exe",
-       "downloads": 3
-      },
-      {
-       "name": "driftos-setup.sha256",
-       "size": 293,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-setup.sha256",
-       "downloads": 4
-      },
-      {
-       "name": "driftos-vhs-bootmenu-source.tar.gz",
-       "size": 324117,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu-source.tar.gz",
-       "downloads": 3
-      },
-      {
-       "name": "driftos-vhs-bootmenu.zip",
-       "size": 799217,
-       "url": "https://github.com/hdslave/DriftOS/releases/download/v0.0.6-alpha/driftos-vhs-bootmenu.zip",
-       "downloads": 3
-      }
-     ],
-     "family": "Mac and Windows"
     }
    ]
   },
@@ -250,7 +180,7 @@
       "name": "Mist-0.6.5-SP16.zip",
       "size": 2676892,
       "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.5/Mist-0.6.5-SP16.zip",
-      "downloads": 118
+      "downloads": 119
      }
     ],
     "family": "sp16"
@@ -303,7 +233,7 @@
        "name": "Slink-0.9.31-SP-16.zip",
        "size": 30945099,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.31/Slink-0.9.31-SP-16.zip",
-       "downloads": 157
+       "downloads": 158
       }
      ],
      "family": "sp16"
@@ -413,7 +343,7 @@
       "name": "minitonic-0.1.15.zip",
       "size": 153998,
       "url": "https://github.com/hdslave/Fonic/releases/download/v0.1.15/minitonic-0.1.15.zip",
-      "downloads": 130
+      "downloads": 131
      },
      {
       "name": "release-SHA256SUMS.txt",
@@ -490,7 +420,7 @@
        "name": "Zilla-Vocalist-cf8a547-SP16.zip",
        "size": 206012,
        "url": "https://github.com/hdslave/Zilla/releases/download/sp16-v0.4.5-vocalist-preview/Zilla-Vocalist-cf8a547-SP16.zip",
-       "downloads": 126
+       "downloads": 127
       }
      ],
      "family": "sp16"
@@ -537,7 +467,7 @@
        "name": "CortexFilter-0.4.2-SP-16.zip",
        "size": 368159,
        "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
-       "downloads": 252
+       "downloads": 253
       },
       {
        "name": "SHA256SUMS.txt",
@@ -590,7 +520,7 @@
        "name": "Echelon-0.4.10-SP-16.zip",
        "size": 234891,
        "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.10/Echelon-0.4.10-SP-16.zip",
-       "downloads": 249
+       "downloads": 250
       },
       {
        "name": "SHA256SUMS.txt",
@@ -643,7 +573,7 @@
        "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
        "size": 485052,
        "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
-       "downloads": 249
+       "downloads": 250
       },
       {
        "name": "SHA256SUMS.txt",
@@ -696,7 +626,7 @@
        "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
        "size": 491311,
        "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
-       "downloads": 250
+       "downloads": 251
       },
       {
        "name": "SHA256SUMS.txt",
@@ -749,7 +679,7 @@
        "name": "Machine-0.2.2-sp16.1-SP-16.zip",
        "size": 920758,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
-       "downloads": 252
+       "downloads": 253
       },
       {
        "name": "SHA256SUMS.txt",
@@ -802,7 +732,7 @@
        "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
        "size": 307545,
        "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "downloads": 250
+       "downloads": 251
       },
       {
        "name": "SHA256SUMS.txt",
@@ -855,7 +785,7 @@
        "name": "Anvil-0.11.10-SP-16.zip",
        "size": 179722,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.10/Anvil-0.11.10-SP-16.zip",
-       "downloads": 177
+       "downloads": 178
       },
       {
        "name": "SHA256SUMS.txt",
@@ -936,7 +866,7 @@
        "name": "Foundry-0.7.2-sp16.4-SP-16.zip",
        "size": 603626,
        "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.7.2-sp16.4/Foundry-0.7.2-sp16.4-SP-16.zip",
-       "downloads": 138
+       "downloads": 139
       },
       {
        "name": "SHA256SUMS.txt",
@@ -966,7 +896,7 @@
       "name": "hdslave-Kerf-0.6.8-SP16.zip",
       "size": 158677,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
-      "downloads": 254
+      "downloads": 255
      },
      {
       "name": "SHA256SUMS.txt",
@@ -1067,7 +997,7 @@
        "name": "Reverie-0.4.4-sp16.29-SP-16.zip",
        "size": 3364396,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.29/Reverie-0.4.4-sp16.29-SP-16.zip",
-       "downloads": 578
+       "downloads": 579
       },
       {
        "name": "SHA256SUMS.txt",
