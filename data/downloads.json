@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-27T00:45:36Z",
+ "updated_at": "2026-12-27T02:47:02Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -81,7 +81,7 @@
   },
   {
    "name": "hdslave-Synths-and-Drum-Machines",
-   "description": "Twelve instruments and two effects in one place, with downloads for the SP-16, MPC Sample, macOS and Windows, control guides and interface galleries.",
+   "description": "Thirteen instruments and two effects in one place, with downloads for the SP-16, MPC Sample, macOS and Windows, control guides and interface galleries.",
    "repo_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines",
    "releases_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases",
    "release_count": 12,
@@ -103,6 +103,42 @@
       "size": 117,
       "url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v1.1.0-hdslave.3/hdslave-MPC-Sample-12-Plugins-v1.1.0-hdslave.3.zip.sha256",
       "downloads": 1
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
+   "name": "Fonic",
+   "description": "Monophonic drum synth for DriftOS on SP-16 with 462 presets and two panel skins. A fork of Nicolas Kaniak's Minitonic.",
+   "repo_url": "https://github.com/hdslave/Fonic",
+   "releases_url": "https://github.com/hdslave/Fonic/releases",
+   "release_count": 5,
+   "latest": {
+    "name": "Fonic 0.2.1",
+    "tag": "v0.2.1",
+    "published_at": "2026-12-27T02:45:38Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/Fonic/releases/tag/v0.2.1",
+    "assets": [
+     {
+      "name": "Fonic-0.2.1-CLAP-source.zip",
+      "size": 810272,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.1/Fonic-0.2.1-CLAP-source.zip",
+      "downloads": 0
+     },
+     {
+      "name": "Fonic-0.2.1-SP-16.zip",
+      "size": 237009,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.1/Fonic-0.2.1-SP-16.zip",
+      "downloads": 0
+     },
+     {
+      "name": "release-SHA256SUMS.txt",
+      "size": 182,
+      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.1/release-SHA256SUMS.txt",
+      "downloads": 0
      }
     ],
     "family": ""
@@ -133,48 +169,6 @@
       "size": 89,
       "url": "https://github.com/hdslave/Cirrus/releases/download/v0.1.0/SHA256SUMS.txt",
       "downloads": 4
-     }
-    ],
-    "family": ""
-   },
-   "builds": []
-  },
-  {
-   "name": "Fonic",
-   "description": "Microtonic-style monophonic drum synth for DriftOS on SP-16, with 430 presets. A fork of Nicolas Kaniak's Minitonic.",
-   "repo_url": "https://github.com/hdslave/Fonic",
-   "releases_url": "https://github.com/hdslave/Fonic/releases",
-   "release_count": 4,
-   "latest": {
-    "name": "Fonic 0.2.0",
-    "tag": "v0.2.0",
-    "published_at": "2026-12-26T20:37:33Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/Fonic/releases/tag/v0.2.0",
-    "assets": [
-     {
-      "name": "Fonic-0.2.0-CLAP-source.zip",
-      "size": 678141,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.0/Fonic-0.2.0-CLAP-source.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Fonic-0.2.0-Flux-VST3-presets.zip",
-      "size": 28964,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.0/Fonic-0.2.0-Flux-VST3-presets.zip",
-      "downloads": 2
-     },
-     {
-      "name": "Fonic-0.2.0-SP-16.zip",
-      "size": 214257,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.0/Fonic-0.2.0-SP-16.zip",
-      "downloads": 10
-     },
-     {
-      "name": "release-SHA256SUMS.txt",
-      "size": 282,
-      "url": "https://github.com/hdslave/Fonic/releases/download/v0.2.0/release-SHA256SUMS.txt",
-      "downloads": 2
      }
     ],
     "family": ""

@@ -29,13 +29,13 @@ FORKS = {"Fonic"}
 # Once the description on GitHub changes, that one is shown again.
 OLD_DESCRIPTIONS = {
     "Fonic": ("Minitonic Fork",
-              "Microtonic-style monophonic drum synth for DriftOS on SP-16, with 430 presets. "
+              "Monophonic drum synth for DriftOS on SP-16 with 462 presets and two panel skins. "
               "A fork of Nicolas Kaniak's Minitonic."),
     "Zilla": ("Syllable",
               "Playable vocal processor and vocoder for DriftOS on SP-16, with a Mac build for Apple silicon."),
     "hdslave-Synths-and-Drum-Machines": (
         "Ten instruments and one stereo effect",
-        "Twelve instruments and two effects in one place, with downloads for the SP-16, MPC Sample, "
+        "Thirteen instruments and two effects in one place, with downloads for the SP-16, MPC Sample, "
         "macOS and Windows, control guides and interface galleries."),
 }
 # DriftOS dropped its desktop installers, so an old release that still has them is not listed.

@@ -49,10 +49,11 @@ runs every hour, on every push to `main`, and from the Actions tab
   Quest and previews, still updates the downloads, and ends as failed with the
   missing file's name. Run it yourself with `python3 scripts/check_links.py`.
 
-The SP-16 screens of Foundry, MoonBass, Mystik, Nexus, Echelon, Mist and Fonic are
-in `assets/sp16/`. They came by hand from those plug-ins' own repositories (Echelon's
-was drawn by its host test, `tests/host.cpp`, at 0.4.10), because the collection has
-no SP-16 previews of them yet. The workflow doesn't refresh them.
+The SP-16 screens of Foundry, MoonBass, Mystik, Nexus, Echelon and Mist in
+`assets/sp16/` came from those plug-ins' own repositories (Echelon's was drawn
+by its host test at 0.4.10). The workflow doesn't refresh these manual copies.
+Fonic uses the synced tour in `assets/previews/sp-16/fonic.webp` and a still of
+the Classic panel in `assets/sp16/fonic.webp` for visitors who prefer reduced motion.
 
 If `data/downloads.json` can't be read, the pages ask GitHub's public API
 directly, and if that fails the plain Releases links stay on the page.
