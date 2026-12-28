@@ -29,8 +29,8 @@
     return new Date(iso).toLocaleDateString(undefined, { year: "numeric", month: "short", day: "numeric" });
   }
   function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
-  // Names are shown as the repos and releases give them.
-  function show(text) { return text || ""; }
+  // The SP-16 instrument retains its original repository for project history.
+  function show(text) { return text === "PRO8-SP16" ? "PRO1" : text || ""; }
   function platform(name) {
     if (/stick.*\.zip$/i.test(name)) return "USB stick ZIP";
     if (/macos|\bmac\b|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac"; // not "Machine"

@@ -24,7 +24,7 @@ SKIP_REPOS = {"hdslave.github.io"}
 # Shown first, in this order; the rest follow by newest release.
 PINNED = ["DriftOS", "DriftNet", "hdslave-Synths-and-Drum-Machines"]
 # Forks to list like hdslave's own projects.
-FORKS = {"Fonic"}
+FORKS = {"Fonic", "PRO8-SP16"}
 # Repository descriptions that are out of date, as (start of the old text, text to show).
 # Once the description on GitHub changes, that one is shown again.
 OLD_DESCRIPTIONS = {
@@ -35,7 +35,7 @@ OLD_DESCRIPTIONS = {
               "Playable vocal processor and vocoder for DriftOS on SP-16, with a Mac build for Apple silicon."),
     "hdslave-Synths-and-Drum-Machines": (
         "Ten instruments and one stereo effect",
-        "Thirteen instruments and two effects in one place, with downloads for the SP-16, MPC Sample, "
+        "Fourteen instruments and four effects in one place, with downloads for the SP-16, MPC Sample, "
         "macOS and Windows, control guides and interface galleries."),
 }
 # DriftOS dropped its desktop installers, so an old release that still has them is not listed.

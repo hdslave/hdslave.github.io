@@ -52,6 +52,7 @@ runs every hour, on every push to `main`, and from the Actions tab
 The SP-16 screens of Foundry, MoonBass, Mystik, Nexus, Echelon and Mist in
 `assets/sp16/` came from those plug-ins' own repositories (Echelon's was drawn
 by its host test at 0.4.10). The workflow doesn't refresh these manual copies.
+PRO1 uses the synced SP-16 tour and a still of its Voice bank for reduced motion.
 Fonic uses the synced tour in `assets/previews/sp-16/fonic.webp` and a still of
 the Classic panel in `assets/sp16/fonic.webp` for visitors who prefer reduced motion.
 

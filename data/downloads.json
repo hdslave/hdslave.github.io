@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-27T23:51:12Z",
+ "updated_at": "2026-12-28T04:01:01Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -81,7 +81,7 @@
   },
   {
    "name": "hdslave-Synths-and-Drum-Machines",
-   "description": "Thirteen instruments and two effects in one place, with downloads for the SP-16, MPC Sample, macOS and Windows, control guides and interface galleries.",
+   "description": "Fourteen instruments and four effects in one place, with downloads for the SP-16, MPC Sample, macOS and Windows, control guides and interface galleries.",
    "repo_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines",
    "releases_url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases",
    "release_count": 12,
@@ -103,6 +103,36 @@
       "size": 117,
       "url": "https://github.com/hdslave/hdslave-Synths-and-Drum-Machines/releases/download/v1.1.0-hdslave.3/hdslave-MPC-Sample-12-Plugins-v1.1.0-hdslave.3.zip.sha256",
       "downloads": 1
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
+   "name": "PRO8-SP16",
+   "description": "PRO1 for DriftOS on SP-16. A mono synth with up to four voices, based on mtzvfilm\u2019s PRO8.",
+   "repo_url": "https://github.com/hdslave/PRO8-SP16",
+   "releases_url": "https://github.com/hdslave/PRO8-SP16/releases",
+   "release_count": 1,
+   "latest": {
+    "name": "PRO1 1.2.0 for SP-16",
+    "tag": "v1.2.0",
+    "published_at": "2026-12-28T03:57:54Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/PRO8-SP16/releases/tag/v1.2.0",
+    "assets": [
+     {
+      "name": "PRO1-1.2.0-SP-16.zip",
+      "size": 253138,
+      "url": "https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/PRO1-1.2.0-SP-16.zip",
+      "downloads": 0
+     },
+     {
+      "name": "SHA256SUMS.txt",
+      "size": 87,
+      "url": "https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/SHA256SUMS.txt",
+      "downloads": 0
      }
     ],
     "family": ""
