@@ -1,6 +1,6 @@
 {
  "owner": "hdslave",
- "updated_at": "2026-12-28T04:02:00Z",
+ "updated_at": "2026-12-28T06:26:59Z",
  "projects": [
   {
    "name": "DriftOS",
@@ -110,6 +110,66 @@
    "builds": []
   },
   {
+   "name": "hdslave-Mist-Synth",
+   "description": "Eight-voice Super Saw trance synthesizer with chord pads, synced gate and XY performance controls for DriftOS on SP-16.",
+   "repo_url": "https://github.com/hdslave/hdslave-Mist-Synth",
+   "releases_url": "https://github.com/hdslave/hdslave-Mist-Synth/releases",
+   "release_count": 3,
+   "latest": {
+    "name": "Mist 0.7.0 for SP-16",
+    "tag": "sp16-v0.7.0",
+    "published_at": "2026-12-28T05:57:05Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.7.0",
+    "assets": [
+     {
+      "name": "Mist-0.7.0-SP-16.sha256",
+      "size": 87,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.7.0/Mist-0.7.0-SP-16.sha256",
+      "downloads": 3
+     },
+     {
+      "name": "Mist-0.7.0-SP-16.zip",
+      "size": 3824058,
+      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.7.0/Mist-0.7.0-SP-16.zip",
+      "downloads": 3
+     }
+    ],
+    "family": "sp16"
+   },
+   "builds": []
+  },
+  {
+   "name": "hdslave-Spirals",
+   "description": "An echo with a frequency shifter in its feedback: repeats that climb, sink, swirl or turn to metal. For DriftOS on SP-16",
+   "repo_url": "https://github.com/hdslave/hdslave-Spirals",
+   "releases_url": "https://github.com/hdslave/hdslave-Spirals/releases",
+   "release_count": 3,
+   "latest": {
+    "name": "Spirals 0.2.0 for the SP-16",
+    "tag": "v0.2.0",
+    "published_at": "2026-12-28T05:11:43Z",
+    "prerelease": false,
+    "url": "https://github.com/hdslave/hdslave-Spirals/releases/tag/v0.2.0",
+    "assets": [
+     {
+      "name": "SHA256SUMS.txt",
+      "size": 90,
+      "url": "https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.0/SHA256SUMS.txt",
+      "downloads": 3
+     },
+     {
+      "name": "Spirals-0.2.0-SP-16.zip",
+      "size": 183387,
+      "url": "https://github.com/hdslave/hdslave-Spirals/releases/download/v0.2.0/Spirals-0.2.0-SP-16.zip",
+      "downloads": 3
+     }
+    ],
+    "family": ""
+   },
+   "builds": []
+  },
+  {
    "name": "PRO8-SP16",
    "description": "PRO1 for DriftOS on SP-16. A mono synth with up to four voices, based on mtzvfilm\u2019s PRO8.",
    "repo_url": "https://github.com/hdslave/PRO8-SP16",
@@ -126,76 +186,16 @@
       "name": "PRO1-1.2.0-SP-16.zip",
       "size": 253138,
       "url": "https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/PRO1-1.2.0-SP-16.zip",
-      "downloads": 0
+      "downloads": 5
      },
      {
       "name": "SHA256SUMS.txt",
       "size": 87,
       "url": "https://github.com/hdslave/PRO8-SP16/releases/download/v1.2.0/SHA256SUMS.txt",
-      "downloads": 0
+      "downloads": 2
      }
     ],
     "family": ""
-   },
-   "builds": []
-  },
-  {
-   "name": "hdslave-Spirals",
-   "description": "An echo with a frequency shifter in its feedback: repeats that climb, sink, swirl or turn to metal. For DriftOS on SP-16",
-   "repo_url": "https://github.com/hdslave/hdslave-Spirals",
-   "releases_url": "https://github.com/hdslave/hdslave-Spirals/releases",
-   "release_count": 2,
-   "latest": {
-    "name": "Spirals 0.1.1 for the SP-16",
-    "tag": "v0.1.1",
-    "published_at": "2026-12-28T01:44:12Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Spirals/releases/tag/v0.1.1",
-    "assets": [
-     {
-      "name": "SHA256SUMS.txt",
-      "size": 90,
-      "url": "https://github.com/hdslave/hdslave-Spirals/releases/download/v0.1.1/SHA256SUMS.txt",
-      "downloads": 4
-     },
-     {
-      "name": "Spirals-0.1.1-SP-16.zip",
-      "size": 183103,
-      "url": "https://github.com/hdslave/hdslave-Spirals/releases/download/v0.1.1/Spirals-0.1.1-SP-16.zip",
-      "downloads": 4
-     }
-    ],
-    "family": ""
-   },
-   "builds": []
-  },
-  {
-   "name": "hdslave-Mist-Synth",
-   "description": "Eight-voice Super Saw trance synthesizer with chord pads, synced gate and XY performance controls for DriftOS on SP-16.",
-   "repo_url": "https://github.com/hdslave/hdslave-Mist-Synth",
-   "releases_url": "https://github.com/hdslave/hdslave-Mist-Synth/releases",
-   "release_count": 2,
-   "latest": {
-    "name": "Mist 0.6.6 for SP-16",
-    "tag": "sp16-v0.6.6",
-    "published_at": "2026-12-27T15:31:04Z",
-    "prerelease": false,
-    "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/tag/sp16-v0.6.6",
-    "assets": [
-     {
-      "name": "Mist-0.6.6-SP-16.sha256",
-      "size": 87,
-      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.6/Mist-0.6.6-SP-16.sha256",
-      "downloads": 4
-     },
-     {
-      "name": "Mist-0.6.6-SP-16.zip",
-      "size": 2924557,
-      "url": "https://github.com/hdslave/hdslave-Mist-Synth/releases/download/sp16-v0.6.6/Mist-0.6.6-SP-16.zip",
-      "downloads": 8
-     }
-    ],
-    "family": "sp16"
    },
    "builds": []
   },
@@ -216,7 +216,7 @@
       "name": "re-encode-0.1.0-SP-16.zip",
       "size": 346385,
       "url": "https://github.com/hdslave/hdslave-re-encode/releases/download/v0.1.0/re-encode-0.1.0-SP-16.zip",
-      "downloads": 18
+      "downloads": 20
      },
      {
       "name": "SHA256SUMS.txt",
@@ -294,7 +294,7 @@
       "name": "Zilla-0.4.6-SP-16.zip",
       "size": 834732,
       "url": "https://github.com/hdslave/Zilla/releases/download/v0.4.6/Zilla-0.4.6-SP-16.zip",
-      "downloads": 19
+      "downloads": 21
      }
     ],
     "family": ""
@@ -381,7 +381,7 @@
       "name": "Cirrus-0.1.0-SP-16.zip",
       "size": 304860,
       "url": "https://github.com/hdslave/Cirrus/releases/download/v0.1.0/Cirrus-0.1.0-SP-16.zip",
-      "downloads": 23
+      "downloads": 25
      },
      {
       "name": "SHA256SUMS.txt",
@@ -417,7 +417,7 @@
       "name": "hdslaveOS-MPC-Sample-12-CLAP-Plugins-v1.1.0-hdslave.3.zip.sha256",
       "size": 124,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v1.1.0-hdslave.3/hdslaveOS-MPC-Sample-12-CLAP-Plugins-v1.1.0-hdslave.3.zip.sha256",
-      "downloads": 2
+      "downloads": 3
      },
      {
       "name": "hdslaveOS-MPC-Sample-Complete-SD-Card-Install-v1.1.0-hdslave.3-unsigned.zip",
@@ -435,7 +435,7 @@
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v1.1.0-hdslave.3-unsigned.zip",
       "size": 159110375,
       "url": "https://github.com/hdslave/hdslaveOS/releases/download/v1.1.0-hdslave.3/hdslaveOS-MPC-Sample-SD-Card-Install-v1.1.0-hdslave.3-unsigned.zip",
-      "downloads": 14
+      "downloads": 15
      },
      {
       "name": "hdslaveOS-MPC-Sample-SD-Card-Install-v1.1.0-hdslave.3-unsigned.zip.sha256",
@@ -494,7 +494,7 @@
        "name": "Slink-0.9.33-SP-16.zip",
        "size": 31137921,
        "url": "https://github.com/hdslave/hdslave-Slink-Synth/releases/download/sp16-v0.9.33/Slink-0.9.33-SP-16.zip",
-       "downloads": 4
+       "downloads": 6
       }
      ],
      "family": "sp16"
@@ -621,7 +621,7 @@
        "name": "Reverie-0.4.4-sp16.35-SP-16.zip",
        "size": 2848851,
        "url": "https://github.com/hdslave/hdslave-Reverie-Synth/releases/download/sp16-v0.4.4-sp16.35/Reverie-0.4.4-sp16.35-SP-16.zip",
-       "downloads": 7
+       "downloads": 9
       },
       {
        "name": "SHA256SUMS.txt",
@@ -791,7 +791,7 @@
       "name": "hdslave-Psychic-MPC-Sample-v0.3.3.zip",
       "size": 202787,
       "url": "https://github.com/hdslave/hdslave-Psychic-Synth/releases/download/v0.3.3/hdslave-Psychic-MPC-Sample-v0.3.3.zip",
-      "downloads": 9
+      "downloads": 11
      },
      {
       "name": "hdslave-Psychic-MPC-Sample-v0.3.3.zip.sha256",
@@ -844,7 +844,7 @@
        "name": "Nexus-0.1.11-sp16.1-SP-16.zip",
        "size": 491311,
        "url": "https://github.com/hdslave/hdslave-Nexus-Synth/releases/download/sp16-v0.1.11-sp16.1/Nexus-0.1.11-sp16.1-SP-16.zip",
-       "downloads": 353
+       "downloads": 355
       },
       {
        "name": "SHA256SUMS.txt",
@@ -874,7 +874,7 @@
       "name": "hdslave-Necronomicon-MPC-Sample-v0.3.3.zip",
       "size": 525078,
       "url": "https://github.com/hdslave/hdslave-Necronomicon-Synth/releases/download/v0.3.3/hdslave-Necronomicon-MPC-Sample-v0.3.3.zip",
-      "downloads": 11
+      "downloads": 12
      },
      {
       "name": "hdslave-Necronomicon-MPC-Sample-v0.3.3.zip.sha256",
@@ -927,7 +927,7 @@
        "name": "Mystik-0.4.2-sp16.1-SP-16.zip",
        "size": 485052,
        "url": "https://github.com/hdslave/hdslave-Mystik-Synth/releases/download/sp16-v0.4.2-sp16.1/Mystik-0.4.2-sp16.1-SP-16.zip",
-       "downloads": 353
+       "downloads": 355
       },
       {
        "name": "SHA256SUMS.txt",
@@ -980,7 +980,7 @@
        "name": "Machine-0.2.2-sp16.1-SP-16.zip",
        "size": 920758,
        "url": "https://github.com/hdslave/hdslave-Machine/releases/download/sp16-v0.2.2-sp16.1/Machine-0.2.2-sp16.1-SP-16.zip",
-       "downloads": 355
+       "downloads": 357
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1039,7 +1039,7 @@
        "name": "Foundry-0.8.0-sp16.3-SP-16.zip",
        "size": 781907,
        "url": "https://github.com/hdslave/hdslave-Foundry-Drum-Machine/releases/download/sp16-v0.8.0-sp16.3/Foundry-0.8.0-sp16.3-SP-16.zip",
-       "downloads": 4
+       "downloads": 6
       }
      ],
      "family": "sp16"
@@ -1063,7 +1063,7 @@
       "name": "hdslave-Echelon-MPC-Sample-v0.4.13.zip",
       "size": 269919,
       "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/v0.4.13/hdslave-Echelon-MPC-Sample-v0.4.13.zip",
-      "downloads": 15
+      "downloads": 16
      },
      {
       "name": "hdslave-Echelon-MPC-Sample-v0.4.13.zip.sha256",
@@ -1092,7 +1092,7 @@
        "name": "Echelon-0.4.13-SP-16.zip",
        "size": 186177,
        "url": "https://github.com/hdslave/hdslave-Echelon-Synth/releases/download/sp16-v0.4.13/Echelon-0.4.13-SP-16.zip",
-       "downloads": 4
+       "downloads": 6
       }
      ],
      "family": "sp16"
@@ -1139,7 +1139,7 @@
        "name": "CortexFilter-0.4.2-SP-16.zip",
        "size": 368159,
        "url": "https://github.com/hdslave/hdslave-Cortex-Filter/releases/download/sp16-v0.4.2/CortexFilter-0.4.2-SP-16.zip",
-       "downloads": 356
+       "downloads": 358
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1169,7 +1169,7 @@
       "name": "hdslave-Anvil-MPC-Sample-v0.11.11.zip",
       "size": 249782,
       "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/v0.11.11/hdslave-Anvil-MPC-Sample-v0.11.11.zip",
-      "downloads": 13
+      "downloads": 16
      },
      {
       "name": "hdslave-Anvil-MPC-Sample-v0.11.11.zip.sha256",
@@ -1198,7 +1198,7 @@
        "name": "Anvil-0.11.12-SP-16.zip",
        "size": 707900,
        "url": "https://github.com/hdslave/hdslave-Anvil-Synth/releases/download/sp16-v0.11.12/Anvil-0.11.12-SP-16.zip",
-       "downloads": 4
+       "downloads": 6
       }
      ],
      "family": "sp16"
@@ -1250,7 +1250,7 @@
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.4.zip",
       "size": 163261,
       "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/v0.2.4/hdslave-MoonBass-MPC-Sample-v0.2.4.zip",
-      "downloads": 26
+      "downloads": 27
      },
      {
       "name": "hdslave-MoonBass-MPC-Sample-v0.2.4.zip.sha256",
@@ -1273,7 +1273,7 @@
        "name": "MoonBass-0.2.3-sp16.1-SP-16.zip",
        "size": 307545,
        "url": "https://github.com/hdslave/hdslave-MoonBass-Synth/releases/download/sp16-v0.2.3-sp16.1/MoonBass-0.2.3-sp16.1-SP-16.zip",
-       "downloads": 354
+       "downloads": 356
       },
       {
        "name": "SHA256SUMS.txt",
@@ -1303,7 +1303,7 @@
       "name": "hdslave-Kerf-0.6.8-SP16.zip",
       "size": 158677,
       "url": "https://github.com/hdslave/kerf/releases/download/v0.6.8/hdslave-Kerf-0.6.8-SP16.zip",
-      "downloads": 357
+      "downloads": 359
      },
      {
       "name": "SHA256SUMS.txt",
