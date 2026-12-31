@@ -124,12 +124,11 @@ section.sec { padding: clamp(3.5rem, 9vw, 6.5rem) 0 0; scroll-margin-top: 58px; 
 #driftos-latest { margin-top: 1.6rem; }
 #driftos-latest .release-line { font-family: var(--mono); font-size: .74rem; letter-spacing: .06em; color: var(--muted); margin-bottom: .8rem; }
 #driftos-latest .release-line a { color: var(--text); }
-#driftos-latest .btns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }
+#driftos-latest .btns { display: grid; grid-template-columns: minmax(0, 1fr); gap: .6rem; }
 #driftos-latest .btns a { display: flex; justify-content: space-between; align-items: center; gap: .6rem; font-family: var(--mono); font-size: .74rem; letter-spacing: .08em; text-transform: uppercase; text-decoration: none; padding: .9rem 1rem; border: 1px solid var(--line-2); border-radius: 12px; }
 #driftos-latest .btns a:hover { border-color: var(--text); }
 #driftos-latest .btns a.primary { background: var(--acid); color: var(--acid-ink); border-color: var(--acid); }
 #driftos-latest .btns small { text-transform: none; letter-spacing: 0; opacity: .7; }
-@media (max-width: 420px) { #driftos-latest .btns { grid-template-columns: minmax(0, 1fr); } }
 
 /* 03 DriftNet figures */
 .figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); overflow: hidden; margin-top: 1.4rem; }
