@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Write data/downloads.json: the newest release of every public hdslave project.
+"""Write data/downloads.json: latest releases for hdslave and the shared SP-16 projects.
 
 Runs in GitHub Actions (see .github/workflows/update-site.yml) with the workflow's
 own GITHUB_TOKEN, which can read public releases. Locally it also works without a
 token, within GitHub's anonymous limit of 60 requests an hour.
 
-Every public repository that is not archived and has at least one published release
-is listed. Forks are left out, except the ones in FORKS. A repository whose tags have prefixes (desktop-v1.2,
+List public hdslave repositories and the projects shared with PimpMySP16.
+Skip archived repositories and projects without published releases.
+Forks are left out, except the ones in FORKS. A repository whose tags have prefixes (desktop-v1.2,
 sp16-v0.4) gets one entry per prefix under "builds"; "latest" is the newest
 release of the main line (plain v1.2.3 tags), or the newest overall if there is none.
 When none of those has a Mac or Windows file but an older release does, the newest of
@@ -20,6 +21,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 OWNER = "hdslave"
+SHARED_REPOS = ("sp16-bootloader", "sp16plugins", "sp16-projects")
 SKIP_REPOS = {"hdslave.github.io"}
 # Shown first, in this order; the rest follow by newest release.
 PINNED = ["DriftOS", "DriftNet", "hdslave-Synths-and-Drum-Machines"]
@@ -112,12 +114,16 @@ def main():
             break
         page += 1
 
+    # Query the transferred projects directly so future org projects stay separate.
+    repos = [repo for repo in repos if repo["name"] not in SHARED_REPOS]
+    repos.extend(get(f"/repos/PimpMySP16/{name}") for name in SHARED_REPOS)
+
     projects = []
     for repo in repos:
         if (repo["fork"] and repo["name"] not in FORKS) or repo["archived"] or repo["private"] or repo["name"] in SKIP_REPOS:
             continue
         try:
-            releases = get(f"/repos/{OWNER}/{repo['name']}/releases?per_page=50")
+            releases = get(f"/repos/{repo['full_name']}/releases?per_page=50")
         except Exception as exc:  # one bad repo must not stop the rest
             print(f"skip {repo['name']}: {exc}", file=sys.stderr)
             continue
