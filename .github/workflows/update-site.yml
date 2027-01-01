@@ -1,7 +1,7 @@
 name: Update downloads and Quest
 
 # Keeps the site current with no tokens to manage:
-# - data/downloads.json lists the newest release of every public hdslave project
+# - data/downloads.json lists the newest release of public hdslave and shared SP-16 projects
 # - DriftOS/quest/ is a copy of docs/quest from DriftOS main
 # - assets/previews/ holds the plug-in screens from hdslave-Synths-and-Drum-Machines
 # Runs every hour, on any push to main, and from the Actions tab (Run workflow).
@@ -39,6 +39,9 @@ jobs:
             git restore DriftOS/quest assets/previews
             git clean -fdq DriftOS/quest assets/previews
           fi
+
+      - name: Check shared project download links
+        run: python3 -B scripts/test_update_downloads.py
 
       - name: Refresh the downloads list
         env:

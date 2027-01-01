@@ -30,7 +30,8 @@ runs every hour, on every push to `main`, and from the Actions tab
 (**Run workflow**) when you want it now. It needs no tokens or secrets.
 
 - `scripts/update_downloads.py` writes `data/downloads.json`: the newest
-  published release of every public hdslave repository that has releases.
+  published release of every public hdslave repository that has releases,
+  plus the three transferred projects in `PimpMySP16` listed in `SHARED_REPOS`.
   Archived repositories are left out, and so are forks, except the ones in `FORKS`.
   A Mac or Windows build that is only in an older release is listed too, except
   for the projects in `NO_DESKTOP`.
