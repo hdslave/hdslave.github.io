@@ -121,10 +121,10 @@
 
     <section class="sec" data-reveal=":scope > :not(.group):not(.rows)" id="plugins">
       <div class="sec-head"><span class="num">03</span><h2>Plug-ins</h2><span class="meta mono">CLAP instruments and effects for the SP-16</span></div>
-      <p class="lead">Fourteen hdslave plug-ins come on the DriftOS 0.0.7 stick, each with its own page on the SP-16 screen. Download PRO1 separately for 0.0.7. Each one links to its source, builds and release notes.</p>
+      <p class="lead">Twenty-two plug-ins come in the DriftOS 0.0.8 ZIP. Seventeen are shown here. The other five are Cirrus, Late Night FM, re:encode, Smooth Drive and Spirals. Each one here links to its source, builds and release notes.</p>
 
       <div class="group" data-reveal=":scope > .group-head, :scope > .plugs > .plug">
-        <div class="group-head"><h3>On the DriftOS stick</h3><span class="mono">Fourteen plug-ins, ready on the SP-16</span></div>
+        <div class="group-head"><h3>On the DriftOS stick</h3><span class="mono">Fourteen that came with 0.0.7 too</span></div>
         <div class="plugs">
         <a class="plug" href="https://github.com/hdslave/hdslave-Slink-Synth">
           <figure class="screen r-wide"><div class="well"><img src="/assets/previews/sp-16/slink.webp" alt="Slink's interface on the SP-16" loading="lazy" decoding="async"></div></figure>
@@ -248,7 +248,7 @@
       </div>
 
       <div class="group" style="margin-top:clamp(1.6rem,4vw,2.6rem)" data-reveal=":scope > .group-head, :scope > .lead, :scope > .plugs > .plug">
-        <div class="group-head"><h3>Separate download</h3><span class="mono">For DriftOS 0.0.7</span></div>
+        <div class="group-head"><h3>New with DriftOS 0.0.8</h3><span class="mono">PRO1 is in the ZIP now</span></div>
         <div class="plugs">
         <a class="plug" href="https://github.com/hdslave/PRO8-SP16/releases/latest">
           <figure class="screen r-wide"><div class="well">
@@ -267,15 +267,15 @@
       </div>
 
       <div class="group" style="margin-top:clamp(1.6rem,4vw,2.6rem)" data-reveal=":scope > .group-head, :scope > .lead, :scope > .plugs > .plug">
-        <div class="group-head"><h3>In progress: SP-16 versions</h3><span class="mono">Two MPC Sample plug-ins on their way to DriftOS</span></div>
-        <p class="lead">These two run on the Akai MPC Sample today. Their SP-16 versions are written but haven't been tried on the hardware, so there is no download yet and they are not on the DriftOS stick.</p>
+        <div class="group-head"><h3>Psychic and Necronomicon</h3><span class="mono">New in the DriftOS 0.0.8 ZIP</span></div>
+        <p class="lead">These two run on the Akai MPC Sample as well. The pictures show them there.</p>
         <div class="plugs">
         <a class="plug" href="https://github.com/hdslave/hdslave-Psychic-Synth">
           <figure class="screen r-4x3"><div class="well"><img src="/assets/previews/mpc/psychic.webp" alt="Psychic's interface on the MPC Sample" loading="lazy" decoding="async"></div></figure>
           <div class="top"><span class="mono">16</span><span class="ver" data-latest="hdslave-Psychic-Synth"></span></div>
           <h4>Psychic</h4>
           <p>A generative analog-style synthesizer with a Labyrinth panel and flow and two corruptible 8-bit sequencers.</p>
-          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 in progress</span></div>
+          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         <a class="plug" href="https://github.com/hdslave/hdslave-Necronomicon-Synth">
@@ -283,7 +283,7 @@
           <div class="top"><span class="mono">17</span><span class="ver" data-latest="hdslave-Necronomicon-Synth"></span></div>
           <h4>Necronomicon</h4>
           <p>A polyrhythmic subharmonic synthesizer with a Subharmonicon panel and flow.</p>
-          <div class="tags"><span class="on">MPC Sample</span><span>SP-16 in progress</span></div>
+          <div class="tags"><span class="on">SP-16</span><span>MPC Sample</span></div>
           <span class="go">View on GitHub →</span>
         </a>
         </div>
@@ -303,23 +303,24 @@
           <h3>Put DriftOS on a new stick</h3>
           <ol class="steps">
             <li><span>Download the <a data-asset="DriftOS" data-match="^driftos-\d+(\.\d+)*(-[a-z]+\.?\d+)?(-stick)?\.zip$" href="https://github.com/hdslave/DriftOS/releases/latest"><b>DriftOS ZIP</b></a> to your computer. It is the only file you need. The one that ends in <code>-docs.zip</code> has the manuals, for reading on the computer.</span></li>
-            <li><span>Format a USB stick as <b>FAT32</b>, with one partition. This erases it, so copy off anything you need first. A stick of 32 GB or less is easiest. On Windows, right-click it in This PC and choose <b>Format</b>. On a Mac, open Disk Utility, choose <b>View &gt; Show All Devices</b>, select the stick's top line and <b>Erase</b> it with the scheme <b>Master Boot Record</b>, not GUID, and the format <b>MS-DOS (FAT)</b>.</span></li>
+            <li><span>Format a USB stick as <b>FAT32</b>, with one partition. This erases it, so copy off anything you need first. A stick of 32 GB or less is easiest. You can skip this if the stick is already FAT32 <a href="https://github.com/hdslave/DriftOS#check-that-the-stick-has-one-partition">with one partition</a> and has no <code>autoexec.bin</code> and no <code>Plugins</code> folder. On Windows, right-click it in This PC and choose <b>Format</b>. On a Mac, open Disk Utility, choose <b>View &gt; Show All Devices</b>, select the stick's top line and <b>Erase</b> it with the scheme <b>Master Boot Record</b>, not GUID, and the format <b>MS-DOS (FAT)</b>.</span></li>
             <li><span>Unpack the ZIP on your computer. Drag everything inside the unpacked folder onto the stick, not the folder around it. At the top of the stick you should see <code>package.txt</code>, <code>autoexec.bin</code>, <code>app</code> and <code>plugins</code>. Don't rename anything, then eject the stick.</span></li>
-            <li><span>Switch the SP-16 on without the stick and wait for the stock home screen.</span></li>
-            <li><span>Insert the stick. The first start takes a little longer, because every file is checked and put in its place. DriftOS then starts by itself. If the stick has other programs too, a menu opens: turn <b>SELECT</b> to DriftOS and press it. Leave the stick in while DriftOS runs.</span></li>
+            <li><span>Turn your speakers down. Switch the SP-16 on <b>without the stick</b> and wait for the stock home screen.</span></li>
+            <li><span>Insert the stick. The first start takes a little longer, because every file is checked and put in its place. Then the menu <b>Choose a program</b> opens: turn <b>SELECT</b> to DriftOS and press it, or touch its row. Leave the stick in while DriftOS runs.</span></li>
           </ol>
+          <p style="margin-top:1.2rem"><b style="color:var(--text)">From then on the stick can stay in when you switch the SP-16 on.</b> If the stock home screen comes up all the same, pull the stick, wait three seconds and insert it again.</p>
           <p style="margin-top:1.2rem">Nothing is installed on the SP-16 itself. To get back to the stock software, switch it on without the stick.</p>
-          <p style="margin-top:1.2rem">Does DriftOS start at some times and not at others? The stick may have a second, hidden partition, which Format on Windows leaves in place. In Disk Management the stick should show one block.</p>
+          <p style="margin-top:1.2rem">Does DriftOS start at some times and not at others? The stick may have a second, hidden partition, which Format on Windows leaves in place. <a href="https://github.com/hdslave/DriftOS#check-that-the-stick-has-one-partition">How to check it on Windows, Mac and Linux</a>.</p>
 
           <h3 style="margin-top:2.2rem">Update a stick you already use</h3>
           <p>Your projects are on it, so don't format it. If the stick still runs hdslaveOS, use the hdslaveOS guide below instead.</p>
           <ol class="steps" style="margin-top:1.2rem">
             <li><span>Copy the whole stick to your computer first. That is your backup.</span></li>
             <li><span>Put the new ZIP in the folder <code>updates</code> on the stick. Don't unpack it. If Safari has unpacked it, put the folder that it made there.</span></li>
-            <li><span><b>Only when you come from 0.0.7 or earlier:</b> make the folder <code>updates</code> at the top of the stick yourself. Then unpack the ZIP on your computer and copy one file from it, <code>autoexec.bin</code>, to the top of the stick, over the old one.</span></li>
-            <li><span>Eject the stick and start the SP-16 with it as above. Check the new number in <b>UTILITY &gt; INFORMATION</b>.</span></li>
+            <li><span><b>Only for a stick with DriftOS 0.0.7 or earlier, EMBER16 or another start menu, and only once:</b> make the folder <code>updates</code> at the top of the stick yourself. Then unpack the ZIP on your computer too and copy one file from it, <code>autoexec.bin</code>, to the top of the stick, over the old one. Not sure? Do it anyway, it works on every stick.</span></li>
+            <li><span>Eject the stick. Switch the SP-16 on without it, wait for the stock home screen, insert the stick and choose DriftOS in the menu. Check the new number in <b>UTILITY &gt; INFORMATION</b>.</span></li>
           </ol>
-          <p style="margin-top:1.2rem">Your projects, samples, settings and own plug-ins stay as they are.</p>
+          <p style="margin-top:1.2rem">Your projects, samples, settings and own plug-ins stay. To go back to 0.0.7, use your backup.</p>
           <p style="margin-top:1.2rem"><b style="color:var(--text)">Never unpack the ZIP onto a stick you already use.</b> On a Mac, Replace in Finder deletes everything that was in the old folder, so your whole <code>Plugins</code> folder would be gone.</p>
           <div class="actions">
             <a class="btn glassy" href="https://github.com/hdslave/DriftOS#run-on-the-sp-16">Full guide for Windows, Mac and Linux</a>
@@ -352,7 +353,7 @@
           <ul class="ticks">
             <li>40 inputs in your DAW at 48 kHz: 16 stereo tracks, then the master and three more stereo pairs</li>
             <li>Stereo preview on Mac speakers or headphones</li>
-            <li>Opens the SP-16 screen in a browser with Web Display. DriftOS 0.0.7 asks for an eight-digit code first</li>
+            <li>Opens the SP-16 screen in a browser with Web Display. Since DriftOS 0.0.8 it connects without a code, so use it only on a network that you trust</li>
             <li>DriftNet is a preview for Apple silicon and macOS 14 or newer. The installer is unsigned, and recording an SP-16 into a DAW still needs more testing</li>
           </ul>
           <div class="actions">
