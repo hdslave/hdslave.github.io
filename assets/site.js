@@ -31,8 +31,11 @@
   function slug(name) { return name.toLowerCase().replace(/[^a-z0-9]+/g, "-"); }
   // The SP-16 instrument retains its original repository for project history.
   function show(text) { return text === "PRO8-SP16" ? "PRO1" : text || ""; }
+  // The ZIP for the SP-16: driftos-0.0.8.zip, or driftos-0.0.7-stick.zip up to 0.0.7. Not -docs or -without-launcher.
+  var STICK_ZIP = /^driftos-\d+(\.\d+)*(-[a-z]+\.?\d+)?(-stick)?\.zip$/i;
+
   function platform(name) {
-    if (/stick.*\.zip$/i.test(name)) return "USB stick ZIP";
+    if (STICK_ZIP.test(name)) return "USB stick ZIP";
     if (/macos|\bmac\b|darwin|\.dmg$|\.pkg$/i.test(name)) return "Mac"; // not "Machine"
     if (/windows|win64|win-x64|\.exe$|\.msi$/i.test(name)) return "Windows";
     if (/linux|appimage|\.deb$/i.test(name)) return "Linux";
@@ -154,14 +157,14 @@
     var p = data.projects.filter(function (x) { return x.name === "DriftOS"; })[0];
     if (!p) return;
     var rel = p.latest;
-    var zip = rel.assets.filter(function (x) { return /-stick\.zip$/i.test(x.name); })[0];
+    var zip = rel.assets.filter(function (x) { return STICK_ZIP.test(x.name); })[0];
     root.textContent = "";
     root.appendChild(el("p", { cls: "release-line" }, [
       "Latest: ", el("a", { href: rel.url, text: show(rel.name) }), " · " + date(rel.published_at),
       rel.prerelease ? " (pre-release)" : ""
     ]));
     if (zip) root.appendChild(el("div", { cls: "btns" }, [
-      el("a", { cls: "btn primary", href: zip.url }, ["Download the stick ZIP ", el("small", { text: size(zip.size) })])
+      el("a", { cls: "btn primary", href: zip.url }, ["Download the DriftOS ZIP ", el("small", { text: size(zip.size) })])
     ]));
   }
 
